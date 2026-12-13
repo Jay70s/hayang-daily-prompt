@@ -1,0 +1,48 @@
+name: Daily Prompt Generator (사유하는 하양이)
+
+on:
+  schedule:
+    # 매일 한국시간(KST) 오전 6시 00분 자동 실행 (UTC 21:00)
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '오늘 날짜 에디션이 이미 있어도 강제로 1편 추가 생성'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  generate-daily-prompt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate new daily prompt & behind-the-scenes story
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+          FORCE_GENERATE: ${{ github.event.inputs.force || 'false' }}
+        run: python3 scripts/generate_daily_prompt.py
+
+      - name: Commit and push updated prompts.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/prompts.json data/social_drafts
+          if git diff --staged --quiet; then
+            echo "변경 사항 없음 — 커밋 생략"
+          else
+            git commit -m "feat: add daily prompt edition ($(TZ=Asia/Seoul date +'%Y-%m-%d'))"
+            git pull --rebase origin main
+            git push
+          fi

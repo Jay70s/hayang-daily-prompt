@@ -1,0 +1,94 @@
+{
+  "_guide": "이 파일만 수정하면 index.html 코드를 고치지 않고도 Story&Record 브랜드 안내·문의 링크·캠페인 문구를 바로 교체할 수 있습니다.",
+  "version": "1.0",
+  "updatedAt": "2026-12-14",
+  "post_copy": {
+    "active": true,
+    "disclosureLabel": "Story&Record 오리지널",
+    "headline": "프롬프트가 복사되었어요! 우리 팀에도 '생각하는 AI 활용법'이 필요하신가요?",
+    "description": "ChatGPT·Gemini에 바로 붙여 넣어 보세요. Story&Record는 기업·조직 맞춤형 AI 사고력 워크숍과 AI 자동화 시스템을 설계합니다.",
+    "ctaText": "AI 워크숍·컨설팅 문의하기",
+    "ctaUrl": "mailto:jaykim@storyandrecord.com?subject=%5B%EC%82%AC%EC%9C%A0%ED%95%98%EB%8A%94%20%ED%95%98%EC%96%91%EC%9D%B4%5D%20AI%20%EC%9B%8C%ED%81%AC%EC%88%8D%C2%B7%EC%BB%A8%EC%84%A4%ED%8C%85%20%EB%AC%B8%EC%9D%98",
+    "utm": {
+      "source": "hayang",
+      "medium": "post_copy_toast",
+      "campaign": "sr_workshop_inquiry"
+    }
+  },
+  "edition_colophon": [
+    {
+      "id": "sr-ai-os-automation",
+      "active": true,
+      "disclosureLabel": "Story&Record 오리지널",
+      "targetCategories": ["socratic", "narrative"],
+      "priority": 10,
+      "eyebrow": "AI OS & 자동화 시스템 구축",
+      "headline": "이 매거진은 매일 새벽 6시, 단 한 줄의 수작업 없이 AI가 원전을 찾고 발행합니다",
+      "description": "질문 설계력부터 매일 멈추지 않는 AI 콘텐츠·업무 파이프라인까지, Story&Record가 내 비즈니스에 맞는 AI OS를 직접 설계해 드립니다.",
+      "ctaText": "Story&Record AI OS 상담하기",
+      "ctaUrl": "mailto:jaykim@storyandrecord.com?subject=%5B%EC%82%AC%EC%9C%A0%ED%95%98%EB%8A%94%20%ED%95%98%EC%96%91%EC%9D%B4%5D%20AI%20OS%20%EA%B5%AC%EC%B6%95%20%EC%83%81%EB%8B%B4",
+      "utm": {
+        "source": "hayang",
+        "medium": "edition_colophon",
+        "campaign": "sr_ai_os_consulting"
+      }
+    },
+    {
+      "id": "sr-thinking-workshop",
+      "active": true,
+      "disclosureLabel": "Story&Record 오리지널",
+      "targetCategories": ["psychology", "philosophy"],
+      "priority": 10,
+      "eyebrow": "기업 AI 리터러시 · 리더십 워크숍",
+      "headline": "AI 시대의 경쟁력은 툴 사용법이 아니라 '질문하는 힘'에서 나옵니다",
+      "description": "임직원이 뻔한 답 대신 깊은 통찰을 끌어내도록 돕는 인문·심리 기반 AI 실무 특강 및 워크숍을 운영합니다.",
+      "ctaText": "기업 특강·워크숍 문의하기",
+      "ctaUrl": "mailto:jaykim@storyandrecord.com?subject=%5B%EC%82%AC%EC%9C%A0%ED%95%98%EB%8A%94%20%ED%95%98%EC%96%91%EC%9D%B4%5D%20%EA%B8%B0%EC%97%85%20AI%20%EA%B5%90%EC%9C%A1%20%EB%AC%B8%EC%9D%98",
+      "utm": {
+        "source": "hayang",
+        "medium": "edition_colophon",
+        "campaign": "sr_enterprise_workshop"
+      }
+    },
+    {
+      "id": "sr-brand-default",
+      "active": true,
+      "disclosureLabel": "Story&Record 오리지널",
+      "targetCategories": ["all"],
+      "priority": 1,
+      "eyebrow": "Built by Story&Record",
+      "headline": "캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 경험을 자동화합니다",
+      "description": "AI 교육, 컨설팅, AI OS 구축 및 브랜드 캐릭터 IP 협업 문의를 받고 있습니다.",
+      "ctaText": "협업 및 프로젝트 문의하기",
+      "ctaUrl": "https://storyandrecord.com",
+      "utm": {
+        "source": "hayang",
+        "medium": "edition_colophon",
+        "campaign": "sr_brand_hub"
+      }
+    }
+  ],
+  "footer_hub": {
+    "brandName": "Story&Record",
+    "brandUrl": "https://storyandrecord.com",
+    "tagline": "캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 사유를 자동화하는 크리에이티브 스튜디오",
+    "links": [
+      {
+        "label": "Story&Record 홈",
+        "url": "https://storyandrecord.com"
+      },
+      {
+        "label": "기업 AI 교육 · 워크숍 문의",
+        "url": "mailto:jaykim@storyandrecord.com?subject=%5BStory%26Record%5D%20AI%20%EA%B5%90%EC%9C%A1%C2%B7%EC%9B%8C%ED%81%AC%EC%88%8D%20%EB%AC%B8%EC%9D%98"
+      },
+      {
+        "label": "AI OS 구축 · 컨설팅 상담",
+        "url": "mailto:jaykim@storyandrecord.com?subject=%5BStory%26Record%5D%20AI%20OS%20%EA%B5%AC%EC%B6%95%20%EC%83%81%EB%8B%B4"
+      },
+      {
+        "label": "캐릭터 IP · 스폰서 협업 제안",
+        "url": "mailto:jaykim@storyandrecord.com?subject=%5B%EC%82%AC%EC%9C%A0%ED%95%98%EB%8A%94%20%ED%95%98%EC%96%91%EC%9D%B4%5D%20IP%C2%B7%EC%8A%A4%ED%8F%B0%EC%84%9C%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98"
+      }
+    ]
+  }
+}

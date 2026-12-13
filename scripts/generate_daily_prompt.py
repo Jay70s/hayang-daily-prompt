@@ -1,0 +1,276 @@
+#!/usr/bin/env python3
+"""
+매일 새로운 철학·심리 AI 프롬프트와 원전 비하인드 스토리를 생성해
+data/prompts.json 맨 앞에 누적하고, SNS 배포 초안(data/social_drafts/)을
+함께 저장하는 자동화 스크립트입니다.
+외부 패키지 없이 Python 표준 라이브러리만 사용합니다.
+"""
+import datetime
+import json
+import os
+import re
+import time
+import urllib.error
+import urllib.request
+
+DATA_PATH = os.path.join("data", "prompts.json")
+SOCIAL_DIR = os.path.join("data", "social_drafts")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+FORCE_GENERATE = os.environ.get("FORCE_GENERATE", "false").lower() == "true"
+
+VALID_CATEGORIES = {"psychology", "philosophy", "socratic", "narrative"}
+MAX_RETRIES = 3
+
+
+def get_kst_today() -> str:
+    """한국 표준시(KST) 기준 오늘 날짜를 YYYY.MM.DD 형식으로 반환합니다."""
+    kst = datetime.timezone(datetime.timedelta(hours=9))
+    return datetime.datetime.now(kst).strftime("%Y.%m.%d")
+
+
+def load_prompts() -> list:
+    """기존 data/prompts.json 목록을 불러옵니다."""
+    if not os.path.exists(DATA_PATH):
+        return []
+    with open(DATA_PATH, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def strip_json_fence(raw_text: str) -> str:
+    """모델 응답에 마크다운 코드 펜스가 포함된 경우 제거합니다."""
+    cleaned = raw_text.strip()
+    cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\s*```$", "", cleaned)
+    return cleaned.strip()
+
+
+def validate_entry(entry: dict) -> dict:
+    """생성된 에디션 JSON의 필수 필드와 배열 타입을 검증합니다."""
+    required_strings = [
+        "category",
+        "title",
+        "thinker",
+        "book",
+        "year",
+        "prompt",
+        "storyHeadline",
+        "storyQuote",
+        "whyItWorks",
+    ]
+    for key in required_strings:
+        val = entry.get(key)
+        if not isinstance(val, str) or not val.strip():
+            raise ValueError(f"생성된 JSON에 필수 문자열 필드 누락 또는 빈 값: {key}")
+
+    for list_key in ("storyParagraphs", "followUps"):
+        items = entry.get(list_key)
+        if (
+            not isinstance(items, list)
+            or len(items) < 2
+            or any(not isinstance(item, str) or not item.strip() for item in items)
+        ):
+            raise ValueError(f"생성된 JSON의 배열 필드 형식 오류(최소 2개 문장 필요): {list_key}")
+
+    if entry["category"] not in VALID_CATEGORIES:
+        entry["category"] = "philosophy"
+
+    return entry
+
+
+def call_gemini(existing_prompts: list, today_str: str) -> dict:
+    """Gemini API를 호출해 중복 없는 새 에디션(및 선택적 SNS 초안)을 생성합니다."""
+    if not API_KEY:
+        raise RuntimeError("GEMINI_API_KEY 환경 변수가 설정되지 않았습니다.")
+
+    # 기존 최근 200편까지 중복 방지 목록에 포함합니다.
+    used_thinkers = [
+        f"{p.get('thinker', '')} - {p.get('book', '')} ({p.get('title', '')})"
+        for p in existing_prompts[:200]
+    ]
+    used_list_text = "\n".join(f"- {item}" for item in used_thinkers) if used_thinkers else "- (없음)"
+
+    system_prompt = (
+        "당신은 '사유하는 하양이' 웹 매거진의 수석 에디터입니다. "
+        "매일 독자에게 AI(ChatGPT/Gemini 등)에게 던져볼 수 있는 심오하고 재미있는 자기 성찰 프롬프트 1개와, "
+        "그 질문에 영감을 준 실존 철학자·심리학자·작가 및 실제 저서의 정확한 비하인드 스토리를 큐레이션합니다. "
+        "반드시 실존하는 인물과 실제 출간된 저서·연도만 사용하며, 거짓 일화를 지어내지 마세요."
+    )
+
+    user_prompt = f"""오늘 날짜({today_str})의 새로운 에디션 1편을 JSON 객체로 생성해 주세요.
+
+[이미 다룬 사상가/주제 — 절대 중복 금지]
+{used_list_text}
+
+[요구 조건]
+1. 위 목록과 겹치지 않는 새로운 철학자·심리학자·사상가·문학가와 실제 저서를 선정하세요.
+2. category는 반드시 다음 4개 중 하나여야 합니다: "psychology", "philosophy", "socratic", "narrative"
+3. prompt는 사용자가 복사해 AI에게 바로 붙여 넣을 수 있는 자연스럽고 몰입감 있는 한국어 프롬프트(2~4문장)로 작성하세요.
+4. storyParagraphs는 흥미롭고 사실에 기반한 비하인드 스토리 3문단(문자열 배열)으로 작성하세요.
+5. followUps는 답변을 더 깊게 파고드는 2차 꼬리 질문 2개(문자열 배열)로 작성하세요.
+6. socialDrafts에는 오늘 에디션을 알릴 스레드 3타래 요약(threads)과 링크드인 B2B 사고 리더십 포스트 초안(linkedin)을 함께 담아 주세요.
+
+반드시 아래 JSON 스키마만 출력하세요:
+{{
+  "category": "psychology | philosophy | socratic | narrative",
+  "title": "짧고 흡입력 있는 한국어 제목",
+  "thinker": "인물 한국어 이름 (영문 이름)",
+  "book": "『실제 저서명』",
+  "year": "출간 연도 또는 시대",
+  "prompt": "AI에게 바로 붙여 넣는 심오한 프롬프트",
+  "storyHeadline": "비하인드 스토리 소제목",
+  "storyQuote": "핵심 통찰을 담은 짧은 인용/요약 한 문장",
+  "storyParagraphs": ["문단 1", "문단 2", "문단 3"],
+  "whyItWorks": "이 프롬프트가 왜 잘 먹히는지 하양이의 사유 포인트 1~2문장",
+  "followUps": ["꼬리 질문 1", "꼬리 질문 2"],
+  "socialDrafts": {{
+    "threads": "스레드 3타래 초안 (줄바꿈으로 구분)",
+    "linkedin": "링크드인용 B2B 인사이트 초안 (본문만, 링크는 첫 댓글 안내 포함)"
+  }}
+}}
+"""
+
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    payload = {
+        "system_instruction": {"parts": [{"text": system_prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+        "generationConfig": {
+            "temperature": 0.65,
+            "responseMimeType": "application/json",
+        },
+    }
+
+    last_error = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": API_KEY,
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+
+            candidates = body.get("candidates") or []
+            if not candidates:
+                raise ValueError(f"Gemini 응답에 candidates가 비어 있습니다: {body}")
+
+            parts = candidates[0].get("content", {}).get("parts") or []
+            if not parts or "text" not in parts[0]:
+                raise ValueError("Gemini 응답에 텍스트 파트가 없습니다.")
+
+            raw_text = strip_json_fence(parts[0]["text"])
+            entry = json.loads(raw_text)
+            return validate_entry(entry)
+
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            last_error = RuntimeError(f"Gemini API HTTP {e.code}: {err_body}")
+            # 429 또는 5xx 일시 오류인 경우에만 재시도합니다.
+            if e.code not in (429, 500, 502, 503, 504):
+                raise last_error from e
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as e:
+            last_error = e
+
+        if attempt < MAX_RETRIES:
+            wait_sec = 2 ** attempt
+            print(f"[RETRY {attempt}/{MAX_RETRIES}] {wait_sec}초 후 재시도합니다: {last_error}")
+            time.sleep(wait_sec)
+
+    raise RuntimeError(f"Gemini API 호출 최종 실패 ({MAX_RETRIES}회 시도): {last_error}")
+
+
+def save_social_draft(edition: dict, social_drafts: dict, today_str: str) -> None:
+    """선택 필드인 SNS 배포 초안이 존재할 경우 마크다운 파일로 저장합니다."""
+    if not isinstance(social_drafts, dict):
+        return
+    threads_text = str(social_drafts.get("threads", "")).strip()
+    linkedin_text = str(social_drafts.get("linkedin", "")).strip()
+    if not threads_text and not linkedin_text:
+        return
+
+    os.makedirs(SOCIAL_DIR, exist_ok=True)
+    file_date = today_str.replace(".", "-")
+    draft_path = os.path.join(SOCIAL_DIR, f"{file_date}.md")
+    edition_url = f"https://prompt.storyandrecord.com/?id={edition['id']}"
+
+    lines = [
+        f"# {today_str} SNS 배포 초안 — {edition['title']}",
+        "",
+        f"- 사상가/저서: {edition['thinker']} / {edition['book']}",
+        f"- 에디션 링크: {edition_url}",
+        "",
+    ]
+    if threads_text:
+        lines.extend([
+            "## 스레드 (Threads)",
+            "",
+            threads_text,
+            "",
+            f"👉 오늘의 프롬프트 복사하기: {edition_url}?utm_source=threads",
+            "",
+        ])
+    if linkedin_text:
+        lines.extend([
+            "## 링크드인 (LinkedIn)",
+            "",
+            linkedin_text,
+            "",
+            f"[첫 댓글용 링크] {edition_url}?utm_source=linkedin",
+            "",
+        ])
+
+    with open(draft_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+    print(f"[OK] SNS 배포 초안 저장 완료: {draft_path}")
+
+
+def main():
+    """메인 실행 함수: 오늘 에디션 생성 및 prompts.json 맨 앞 누적."""
+    today_str = get_kst_today()
+    prompts = load_prompts()
+
+    if not FORCE_GENERATE and any(p.get("date") == today_str for p in prompts):
+        print(f"[SKIP] {today_str} 에디션이 이미 존재합니다.")
+        return
+
+    new_item = call_gemini(prompts, today_str)
+
+    # 기존 '오늘의 에디션' 라벨을 '아카이브'로 전환합니다.
+    for p in prompts:
+        if p.get("editionLabel") == "오늘의 에디션":
+            p["editionLabel"] = "아카이브"
+
+    slug_num = len(prompts) + 1
+    full_entry = {
+        "id": f"edition-{slug_num}-{today_str.replace('.', '')}",
+        "date": today_str,
+        "editionLabel": "오늘의 에디션",
+        "category": new_item["category"],
+        "title": new_item["title"],
+        "thinker": new_item["thinker"],
+        "book": new_item["book"],
+        "year": str(new_item["year"]),
+        "prompt": new_item["prompt"],
+        "storyHeadline": new_item["storyHeadline"],
+        "storyQuote": new_item["storyQuote"],
+        "storyParagraphs": new_item["storyParagraphs"],
+        "whyItWorks": new_item["whyItWorks"],
+        "followUps": new_item["followUps"],
+    }
+
+    prompts.insert(0, full_entry)
+    os.makedirs(os.path.dirname(DATA_PATH), exist_ok=True)
+    with open(DATA_PATH, "w", encoding="utf-8") as f:
+        json.dump(prompts, f, ensure_ascii=False, indent=2)
+
+    save_social_draft(full_entry, new_item.get("socialDrafts"), today_str)
+    print(f"[OK] 새 에디션 추가 완료 ({today_str}): {full_entry['title']} ({full_entry['thinker']})")
+
+
+if __name__ == "__main__":
+    main()
