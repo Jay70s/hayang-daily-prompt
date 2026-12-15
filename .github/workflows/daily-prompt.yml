@@ -17,20 +17,21 @@ permissions:
 
 jobs:
   generate-daily-prompt:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
       - name: Generate new daily prompt & behind-the-scenes story
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           FORCE_GENERATE: ${{ github.event.inputs.force || 'false' }}
         run: python3 scripts/generate_daily_prompt.py
 
@@ -38,7 +39,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/prompts.json data/social_drafts
+          git add -- data/prompts.json
+          if [ -d data/social_drafts ]; then
+            git add -- data/social_drafts
+          fi
           if git diff --staged --quiet; then
             echo "변경 사항 없음 — 커밋 생략"
           else

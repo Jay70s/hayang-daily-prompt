@@ -1,0 +1,59 @@
+name: Publish Hayang to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'images/**'
+      - 'data/prompts.json'
+      - 'data/promos.json'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Daily Prompt Generator (사유하는 하양이)']
+    branches: [main]
+    types: [completed]
+
+concurrency:
+  group: hayang-github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: >-
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository) ||
+      (github.event_name != 'workflow_run' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Stage only public site assets
+        run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp -R images _site/
+          cp data/prompts.json data/promos.json _site/data/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

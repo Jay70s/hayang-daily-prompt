@@ -15,7 +15,7 @@ import urllib.request
 
 DATA_PATH = os.path.join("data", "prompts.json")
 SOCIAL_DIR = os.path.join("data", "social_drafts")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 FORCE_GENERATE = os.environ.get("FORCE_GENERATE", "false").lower() == "true"
 
@@ -135,7 +135,6 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
         "system_instruction": {"parts": [{"text": system_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {
-            "temperature": 0.65,
             "responseMimeType": "application/json",
         },
     }
@@ -157,19 +156,19 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
 
             candidates = body.get("candidates") or []
             if not candidates:
-                raise ValueError(f"Gemini 응답에 candidates가 비어 있습니다: {body}")
+                raise ValueError("Gemini 응답에 candidates가 비어 있습니다.")
 
             parts = candidates[0].get("content", {}).get("parts") or []
-            if not parts or "text" not in parts[0]:
-                raise ValueError("Gemini 응답에 텍스트 파트가 없습니다.")
+            text_parts = [part["text"] for part in parts if "text" in part and not part.get("thought")]
+            if not text_parts:
+                raise ValueError("Gemini 응답에 최종 텍스트가 없습니다.")
 
-            raw_text = strip_json_fence(parts[0]["text"])
+            raw_text = strip_json_fence("".join(text_parts))
             entry = json.loads(raw_text)
             return validate_entry(entry)
 
         except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")
-            last_error = RuntimeError(f"Gemini API HTTP {e.code}: {err_body}")
+            last_error = RuntimeError(f"Gemini API HTTP {e.code}")
             # 429 또는 5xx 일시 오류인 경우에만 재시도합니다.
             if e.code not in (429, 500, 502, 503, 504):
                 raise last_error from e
