@@ -1314,7 +1314,7 @@
             <video
               id="hero-main-video"
               class="hero-video"
-              src="./images/hayang-hero.mp4"
+              src="./images/hayang-hero.mp4?v=2"
               poster="./images/hayang-hero-poster.jpg"
               autoplay
               loop
@@ -1323,7 +1323,8 @@
               preload="metadata"
               aria-label="해변에 앉아 사유하는 하양이 영상"
             ></video>
-            <button type="button" class="video-sound-btn" id="hero-sound-btn" aria-pressed="false">🔇 소리 켜기</button>
+            <audio id="hero-bgm-audio" src="./images/hayang-bgm.mp3" loop preload="none"></audio>
+            <button type="button" class="video-sound-btn" id="hero-sound-btn" aria-pressed="false">🔇 배경음 켜기</button>
           </div>
           <div class="film-stamp-bar">
             <span class="film-stamp-issue" id="film-stamp-issue">NO. 011 · EDITION</span>
@@ -1512,8 +1513,8 @@
           editionLabelArchive: '아카이브',
           todayTag: 'TODAY',
           disclaimer: '본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.',
-          soundOffLabel: '🔇 소리 켜기',
-          soundOnLabel: '🔊 소리 끄기',
+          soundOffLabel: '🔇 배경음 켜기',
+          soundOnLabel: '🔊 배경음 끄기',
           loadErrorTitle: '에디션 데이터를 불러오지 못했습니다.',
           loadErrorBody: '잠시 후 새로고침하거나 로컬 웹 서버 환경(http://localhost)에서 실행해 주세요.'
         },
@@ -1560,7 +1561,7 @@
           editionLabelArchive: 'Archive',
           todayTag: 'TODAY',
           disclaimer: 'Thinking Hayang is a humanities-inspired self-reflection tool and does not replace medical or psychological therapy.',
-          soundOffLabel: '🔇 Sound',
+          soundOffLabel: '🔇 Music',
           soundOnLabel: '🔊 Mute',
           loadErrorTitle: 'Unable to load editions.',
           loadErrorBody: 'Please refresh in a moment or serve this site over HTTP.'
@@ -1639,7 +1640,8 @@
         currentEdition: null,
         selectedCategory: 'all',
         searchQuery: '',
-        boosterOn: false
+        boosterOn: false,
+        bgmPlaying: false
       };
 
       // DOM 요소 참조
@@ -1661,6 +1663,7 @@
         filmStampIssue: document.getElementById('film-stamp-issue'),
         filmStampDate: document.getElementById('film-stamp-date'),
         heroMainVideo: document.getElementById('hero-main-video'),
+        heroBgmAudio: document.getElementById('hero-bgm-audio'),
         heroSoundBtn: document.getElementById('hero-sound-btn'),
         promptCard: document.getElementById('prompt-card'),
         promptHeading: document.getElementById('prompt-heading'),
@@ -1828,11 +1831,10 @@
       }
 
       function updateSoundBtnLabel() {
-        if (!els.heroSoundBtn || !els.heroMainVideo) return;
+        if (!els.heroSoundBtn) return;
         const copy = t();
-        const isMuted = els.heroMainVideo.muted;
-        els.heroSoundBtn.textContent = isMuted ? copy.soundOffLabel : copy.soundOnLabel;
-        els.heroSoundBtn.setAttribute('aria-pressed', String(!isMuted));
+        els.heroSoundBtn.textContent = state.bgmPlaying ? copy.soundOnLabel : copy.soundOffLabel;
+        els.heroSoundBtn.setAttribute('aria-pressed', String(state.bgmPlaying));
       }
 
       function getActivePromptText() {
@@ -2160,14 +2162,26 @@
         els.langToggleKo.addEventListener('click', () => switchLanguage('ko'));
         els.langToggleEn.addEventListener('click', () => switchLanguage('en'));
 
-        // 히어로 영상 소리 켜기/끄기 토글
-        if (els.heroSoundBtn && els.heroMainVideo) {
-          els.heroSoundBtn.addEventListener('click', () => {
-            els.heroMainVideo.muted = !els.heroMainVideo.muted;
-            if (!els.heroMainVideo.muted) {
-              els.heroMainVideo.play().catch(() => {});
+        // 히어로 전용 배경음(Sitting on the beach) 켜기/끄기 토글 (영상 자체 트랙은 항상 무음 유지)
+        if (els.heroSoundBtn && els.heroBgmAudio) {
+          els.heroBgmAudio.volume = 0.75;
+          els.heroSoundBtn.addEventListener('click', async () => {
+            if (els.heroMainVideo) {
+              els.heroMainVideo.muted = true;
             }
-            updateSoundBtnLabel();
+            if (state.bgmPlaying) {
+              els.heroBgmAudio.pause();
+              state.bgmPlaying = false;
+              updateSoundBtnLabel();
+            } else {
+              try {
+                await els.heroBgmAudio.play();
+                state.bgmPlaying = true;
+              } catch (err) {
+                state.bgmPlaying = false;
+              }
+              updateSoundBtnLabel();
+            }
           });
         }
 
