@@ -396,11 +396,38 @@
       background: var(--bg-warm-tint);
     }
 
-    .hero-media img {
+    .hero-media img,
+    .hero-media video {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .video-sound-btn {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: rgba(20, 30, 43, 0.68);
+      backdrop-filter: blur(6px);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .video-sound-btn:hover {
+      background: rgba(20, 30, 43, 0.88);
+      border-color: rgba(255, 255, 255, 0.6);
     }
 
     .film-stamp-bar {
@@ -1284,7 +1311,19 @@
         </div>
         <div class="hero-frame-mat">
           <div class="hero-media">
-            <img src="./images/hayang-hero.jpg?v=2" alt="서재 책상 앞에서 사유하는 하양이" id="hero-main-img" />
+            <video
+              id="hero-main-video"
+              class="hero-video"
+              src="./images/hayang-hero.mp4"
+              poster="./images/hayang-hero-poster.jpg"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="metadata"
+              aria-label="해변에 앉아 사유하는 하양이 영상"
+            ></video>
+            <button type="button" class="video-sound-btn" id="hero-sound-btn" aria-pressed="false">🔇 소리 켜기</button>
           </div>
           <div class="film-stamp-bar">
             <span class="film-stamp-issue" id="film-stamp-issue">NO. 011 · EDITION</span>
@@ -1473,6 +1512,8 @@
           editionLabelArchive: '아카이브',
           todayTag: 'TODAY',
           disclaimer: '본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.',
+          soundOffLabel: '🔇 소리 켜기',
+          soundOnLabel: '🔊 소리 끄기',
           loadErrorTitle: '에디션 데이터를 불러오지 못했습니다.',
           loadErrorBody: '잠시 후 새로고침하거나 로컬 웹 서버 환경(http://localhost)에서 실행해 주세요.'
         },
@@ -1519,6 +1560,8 @@
           editionLabelArchive: 'Archive',
           todayTag: 'TODAY',
           disclaimer: 'Thinking Hayang is a humanities-inspired self-reflection tool and does not replace medical or psychological therapy.',
+          soundOffLabel: '🔇 Sound',
+          soundOnLabel: '🔊 Mute',
           loadErrorTitle: 'Unable to load editions.',
           loadErrorBody: 'Please refresh in a moment or serve this site over HTTP.'
         }
@@ -1617,6 +1660,8 @@
         randomEditionLabel: document.getElementById('random-edition-label'),
         filmStampIssue: document.getElementById('film-stamp-issue'),
         filmStampDate: document.getElementById('film-stamp-date'),
+        heroMainVideo: document.getElementById('hero-main-video'),
+        heroSoundBtn: document.getElementById('hero-sound-btn'),
         promptCard: document.getElementById('prompt-card'),
         promptHeading: document.getElementById('prompt-heading'),
         honestyBoosterToggle: document.getElementById('honesty-booster-toggle'),
@@ -1779,6 +1824,15 @@
         });
 
         els.footerDisclaimer.textContent = copy.disclaimer;
+        updateSoundBtnLabel();
+      }
+
+      function updateSoundBtnLabel() {
+        if (!els.heroSoundBtn || !els.heroMainVideo) return;
+        const copy = t();
+        const isMuted = els.heroMainVideo.muted;
+        els.heroSoundBtn.textContent = isMuted ? copy.soundOffLabel : copy.soundOnLabel;
+        els.heroSoundBtn.setAttribute('aria-pressed', String(!isMuted));
       }
 
       function getActivePromptText() {
@@ -2105,6 +2159,17 @@
         // 언어 전환 버튼
         els.langToggleKo.addEventListener('click', () => switchLanguage('ko'));
         els.langToggleEn.addEventListener('click', () => switchLanguage('en'));
+
+        // 히어로 영상 소리 켜기/끄기 토글
+        if (els.heroSoundBtn && els.heroMainVideo) {
+          els.heroSoundBtn.addEventListener('click', () => {
+            els.heroMainVideo.muted = !els.heroMainVideo.muted;
+            if (!els.heroMainVideo.muted) {
+              els.heroMainVideo.play().catch(() => {});
+            }
+            updateSoundBtnLabel();
+          });
+        }
 
         // 우연한 사유 한 장 뽑기
         els.randomEditionBtn.addEventListener('click', () => {
