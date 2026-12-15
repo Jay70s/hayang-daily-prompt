@@ -187,6 +187,18 @@
       border-color: var(--accent-navy);
     }
 
+    .header-brand-btn {
+      background: var(--accent-navy);
+      border-color: var(--accent-navy);
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .header-brand-btn:hover {
+      background: var(--accent-navy-hover);
+      border-color: var(--accent-navy-hover);
+    }
+
     /* 히어로 배너 */
     .hero-section {
       padding: 28px 0 18px;
@@ -561,6 +573,19 @@
       color: var(--accent-navy);
       text-decoration: underline;
       text-underline-offset: 4px;
+    }
+
+    .post-copy-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .colophon-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
     /* 2차 꼬리 질문 */
@@ -946,6 +971,15 @@
         display: none;
       }
 
+      .brand-sub {
+        display: none;
+      }
+
+      .header-nav-btn {
+        padding: 0 10px;
+        font-size: 0.78rem;
+      }
+
       .card {
         padding: 18px;
         border-radius: 16px;
@@ -978,6 +1012,13 @@
       </a>
       <div class="header-actions">
         <span class="pill-badge" id="edition-count-badge">총 0편 아카이브</span>
+        <a
+          href="https://www.storyandrecord.com?utm_source=hayang&utm_medium=header"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header-nav-btn header-brand-btn"
+          id="header-official-link"
+        >Story&amp;Record ↗</a>
         <a href="#archive-section" class="header-nav-btn">아카이브</a>
       </div>
     </div>
@@ -1043,7 +1084,10 @@
               <button type="button" class="close-mini-btn" id="close-post-copy-btn" aria-label="안내 닫기">✕</button>
             </div>
             <p class="post-copy-desc" id="post-copy-desc"></p>
-            <a href="#" target="_blank" rel="noopener noreferrer" class="cta-inline-link" id="post-copy-cta"></a>
+            <div class="post-copy-actions">
+              <a href="#" target="_blank" rel="noopener noreferrer" class="cta-inline-link" id="post-copy-cta"></a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="cta-inline-link" id="post-copy-secondary-cta" style="display: none;"></a>
+            </div>
           </div>
         </section>
 
@@ -1076,7 +1120,10 @@
           <p class="section-eyebrow" id="colophon-eyebrow" style="margin-top: 4px;"></p>
           <h2 class="colophon-headline" id="colophon-headline"></h2>
           <p class="colophon-desc" id="colophon-desc"></p>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="colophon-cta"></a>
+          <div class="colophon-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="colophon-cta"></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="colophon-secondary-cta" style="display: none;"></a>
+          </div>
         </section>
       </div>
 
@@ -1151,8 +1198,10 @@
           disclosureLabel: 'Story&Record 오리지널',
           headline: '프롬프트가 복사되었어요! 우리 팀에도 생각하는 AI 활용법이 필요하신가요?',
           description: 'ChatGPT·Gemini에 바로 붙여 넣어 보세요. Story&Record는 기업 AI 워크숍과 자동화 시스템을 설계합니다.',
-          ctaText: 'AI 워크숍·컨설팅 문의하기',
-          ctaUrl: 'mailto:jaykim@storyandrecord.com'
+          ctaText: 'Story&Record 공식 페이지 보기',
+          ctaUrl: 'https://www.storyandrecord.com',
+          secondaryCtaText: '카카오톡 빠른 문의',
+          secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat'
         },
         edition_colophon: [
           {
@@ -1164,16 +1213,20 @@
             eyebrow: 'Built by Story&Record',
             headline: '캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 경험을 자동화합니다',
             description: 'AI 교육, 실무 워크숍, AI OS 구축 및 브랜드 캐릭터 IP 협업 문의를 받고 있습니다.',
-            ctaText: 'Story&Record 문의하기',
-            ctaUrl: 'https://storyandrecord.com'
+            ctaText: '프로젝트 의뢰서 작성하기',
+            ctaUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform',
+            secondaryCtaText: '카카오톡 1:1 상담',
+            secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat'
           }
         ],
         footer_hub: {
           brandName: 'By Story&Record',
           tagline: '캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 사유를 자동화하는 크리에이티브 스튜디오',
           links: [
-            { label: 'Story&Record 홈', url: 'https://storyandrecord.com' },
-            { label: '기업 AI 교육 · 워크숍 문의', url: 'mailto:jaykim@storyandrecord.com' }
+            { label: 'Story&Record 공식 홈페이지', url: 'https://www.storyandrecord.com' },
+            { label: '프로젝트 의뢰서 작성', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform' },
+            { label: '카카오톡 1:1 문의', url: 'https://pf.kakao.com/_gxcZaX/chat' },
+            { label: 'Jay Kim 디지털 명함', url: 'https://jay-web-card.pages.dev/' }
           ]
         }
       };
@@ -1206,6 +1259,7 @@
         postCopyTitle: document.getElementById('post-copy-title'),
         postCopyDesc: document.getElementById('post-copy-desc'),
         postCopyCta: document.getElementById('post-copy-cta'),
+        postCopySecondaryCta: document.getElementById('post-copy-secondary-cta'),
         closePostCopyBtn: document.getElementById('close-post-copy-btn'),
         followupList: document.getElementById('followup-list'),
         storyHeading: document.getElementById('story-heading'),
@@ -1218,6 +1272,7 @@
         colophonHeadline: document.getElementById('colophon-headline'),
         colophonDesc: document.getElementById('colophon-desc'),
         colophonCta: document.getElementById('colophon-cta'),
+        colophonSecondaryCta: document.getElementById('colophon-secondary-cta'),
         archiveSearch: document.getElementById('archive-search'),
         searchClearBtn: document.getElementById('search-clear-btn'),
         filterChips: document.querySelectorAll('.filter-chip'),
@@ -1267,19 +1322,17 @@
         return ok;
       }
 
-      // URL에 UTM 파라미터 및 에디션 출처를 자연스럽게 추가합니다.
+      // URL에 UTM 파라미터 및 에디션 출처를 자연스럽게 추가합니다. (utm 설정이 없는 경우 원문 URL 유지)
       function buildTrackingUrl(baseUrl, utm, editionId) {
         if (!baseUrl) return '#';
-        if (baseUrl.startsWith('mailto:') || baseUrl.startsWith('#')) {
+        if (!utm || baseUrl.startsWith('mailto:') || baseUrl.startsWith('#')) {
           return baseUrl;
         }
         try {
           const parsed = new URL(baseUrl);
-          if (utm) {
-            if (utm.source) parsed.searchParams.set('utm_source', utm.source);
-            if (utm.medium) parsed.searchParams.set('utm_medium', utm.medium);
-            if (utm.campaign) parsed.searchParams.set('utm_campaign', utm.campaign);
-          }
+          if (utm.source) parsed.searchParams.set('utm_source', utm.source);
+          if (utm.medium) parsed.searchParams.set('utm_medium', utm.medium);
+          if (utm.campaign) parsed.searchParams.set('utm_campaign', utm.campaign);
           if (editionId) {
             parsed.searchParams.set('utm_content', editionId);
           }
@@ -1345,6 +1398,13 @@
         els.colophonDesc.textContent = matched.description || '';
         els.colophonCta.textContent = matched.ctaText || '자세히 보기';
         els.colophonCta.href = buildTrackingUrl(matched.ctaUrl, matched.utm, edition.id);
+        if (matched.secondaryCtaText && matched.secondaryCtaUrl) {
+          els.colophonSecondaryCta.textContent = matched.secondaryCtaText;
+          els.colophonSecondaryCta.href = buildTrackingUrl(matched.secondaryCtaUrl, matched.secondaryUtm, edition.id);
+          els.colophonSecondaryCta.style.display = 'inline-flex';
+        } else {
+          els.colophonSecondaryCta.style.display = 'none';
+        }
       }
 
       function renderFooter() {
@@ -1533,6 +1593,13 @@
         els.postCopyDesc.textContent = offer.description || '';
         els.postCopyCta.textContent = `${offer.ctaText || '자세히 보기'} →`;
         els.postCopyCta.href = buildTrackingUrl(offer.ctaUrl, offer.utm, state.currentEdition.id);
+        if (offer.secondaryCtaText && offer.secondaryCtaUrl) {
+          els.postCopySecondaryCta.textContent = `${offer.secondaryCtaText} →`;
+          els.postCopySecondaryCta.href = buildTrackingUrl(offer.secondaryCtaUrl, offer.secondaryUtm, state.currentEdition.id);
+          els.postCopySecondaryCta.style.display = 'inline-flex';
+        } else {
+          els.postCopySecondaryCta.style.display = 'none';
+        }
         els.postCopyBanner.classList.add('is-visible');
       }
 
