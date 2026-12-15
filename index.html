@@ -9,49 +9,51 @@
 
   <!-- SNS 공유용 Open Graph / Twitter 카드 -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="사유하는 하양이" />
-  <meta property="og:title" content="사유하는 하양이 — 매일 아침 6시, 나를 읽는 철학·심리 AI 프롬프트" />
-  <meta property="og:description" content="원클릭 복사 프롬프트, 솔직함 부스터, 철학·심리 원전 비하인드 스토리까지." />
+  <meta property="og:site_name" content="사유하는 하양이 | Thinking Hayang" />
+  <meta property="og:title" content="사유하는 하양이 (Thinking Hayang) — 매일 아침 6시, 나를 읽는 철학·심리 AI 프롬프트" />
+  <meta property="og:description" content="원클릭 복사 프롬프트, 솔직함 부스터, 철학·심리 원전 비하인드 스토리까지. (KO / EN)" />
   <meta property="og:url" content="https://prompt.storyandrecord.com/" />
   <meta property="og:image" content="https://prompt.storyandrecord.com/images/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="사유하는 하양이 — 매일 만나는 철학·심리 AI 프롬프트" />
-  <meta name="twitter:description" content="매일 오전 6시 KST 자동 발행. AI에게 건네는 진짜 질문." />
+  <meta name="twitter:title" content="사유하는 하양이 (Thinking Hayang)" />
+  <meta name="twitter:description" content="Daily philosophy & psychology AI prompts at 6:00 AM KST." />
   <meta name="twitter:image" content="https://prompt.storyandrecord.com/images/og-image.jpg" />
 
   <link rel="icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- 웹 폰트: Pretendard & Noto Serif KR -->
+  <!-- 웹 폰트: Noto Serif KR, Newsreader(영문 세리프), JetBrains Mono(호수 스탬프), Pretendard -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
 
   <style>
-    /* 따뜻한 아침 서재(Warm Literary Editorial) 디자인 토큰 */
+    /* 35mm 서재 필름 저널(Cinema Study Folio) 디자인 토큰 */
     :root {
-      --bg-paper: #FAF7F2;
-      --bg-card: #FFFFFF;
-      --bg-warm-tint: #F4EFE6;
-      --bg-navy-soft: #EEF2F7;
-      --bg-terracotta-soft: #FDF3EE;
-      --ink-primary: #1F1D1A;
-      --ink-secondary: #57524A;
-      --ink-muted: #847D73;
-      --accent-navy: #1E3A5F;
-      --accent-navy-hover: #152B47;
-      --accent-terracotta: #C46A3B;
-      --accent-terracotta-hover: #A9572D;
-      --border-soft: #E8E0D4;
-      --border-strong: #D4C8B8;
+      --bg-paper: #F5EFE6;
+      --bg-card: #FFFCF7;
+      --bg-warm-tint: #ECE3D4;
+      --bg-navy-soft: #E9EFF6;
+      --bg-terracotta-soft: #FCEFE8;
+      --ink-primary: #1E1C19;
+      --ink-secondary: #544E45;
+      --ink-muted: #7E766B;
+      --accent-navy: #1B314C;
+      --accent-navy-hover: #122338;
+      --accent-brass: #B89254;
+      --accent-terracotta: #B95D31;
+      --accent-terracotta-hover: #9C4B24;
+      --border-soft: #E2D7C5;
+      --border-strong: #CBBBA2;
       --success: #2A6F4E;
-      --shadow-card: 0 10px 30px rgba(31, 29, 26, 0.05);
-      --shadow-float: 0 16px 40px rgba(30, 58, 95, 0.14);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
+      --shadow-card: 0 12px 32px rgba(27, 49, 76, 0.06);
+      --shadow-float: 0 16px 40px rgba(27, 49, 76, 0.18);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 9px;
       --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-      --font-serif: 'Noto Serif KR', Georgia, serif;
+      --font-serif: 'Newsreader', 'Noto Serif KR', Georgia, serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
     * {
@@ -66,12 +68,26 @@
     body {
       margin: 0;
       padding: 0;
+      position: relative;
       background-color: var(--bg-paper);
+      background-image: radial-gradient(circle at 18% 8%, rgba(184, 146, 84, 0.08), transparent 46%),
+                        radial-gradient(circle at 86% 24%, rgba(27, 49, 76, 0.05), transparent 42%);
       color: var(--ink-primary);
       font-family: var(--font-sans);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
+    }
+
+    /* 은은한 아날로그 종이 질감 오버레이 */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 100;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
     }
 
     a {
@@ -85,33 +101,33 @@
 
     .container {
       width: 100%;
-      max-width: 1080px;
+      max-width: 1096px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* 상단 헤더 */
+    /* 상단 헤더 (이중 황동선 포인트) */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(250, 247, 242, 0.92);
+      background: rgba(245, 239, 230, 0.93);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-soft);
+      border-bottom: 3px double var(--border-strong);
     }
 
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      min-height: 64px;
+      gap: 10px;
+      min-height: 66px;
     }
 
     .brand-lockup {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       min-width: 0;
     }
 
@@ -120,7 +136,7 @@
       height: 40px;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid var(--border-strong);
+      border: 2px solid var(--accent-brass);
       flex-shrink: 0;
     }
 
@@ -130,15 +146,18 @@
 
     .brand-name {
       font-family: var(--font-serif);
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: var(--ink-primary);
       margin: 0;
       line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .brand-sub {
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       color: var(--ink-muted);
       margin: 2px 0 0;
       white-space: nowrap;
@@ -153,32 +172,62 @@
       flex-shrink: 0;
     }
 
+    /* KO / EN 세그먼트 언어 토글 */
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--bg-warm-tint);
+      border: 1px solid var(--border-strong);
+    }
+
+    .lang-btn {
+      min-height: 36px;
+      padding: 0 11px;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s, color 0.2s;
+    }
+
+    .lang-btn.is-active {
+      background: var(--accent-navy);
+      color: #FFFFFF;
+    }
+
     .pill-badge {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
-      background: var(--bg-warm-tint);
+      background: var(--bg-card);
       color: var(--accent-navy);
-      border: 1px solid var(--border-soft);
+      border: 1px solid var(--border-strong);
     }
 
     .header-nav-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 0 14px;
+      min-height: 42px;
+      padding: 0 13px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       background: var(--bg-card);
       border: 1px solid var(--border-strong);
       color: var(--ink-primary);
       cursor: pointer;
+      white-space: nowrap;
       transition: background-color 0.2s, border-color 0.2s;
     }
 
@@ -191,7 +240,6 @@
       background: var(--accent-navy);
       border-color: var(--accent-navy);
       color: #FFFFFF;
-      white-space: nowrap;
     }
 
     .header-brand-btn:hover {
@@ -199,21 +247,22 @@
       border-color: var(--accent-navy-hover);
     }
 
-    /* 히어로 배너 */
+    /* 히어로 배너 (35mm 필름 저널 액자) */
     .hero-section {
-      padding: 28px 0 18px;
+      padding: 26px 0 18px;
     }
 
     .hero-card {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 28px;
       align-items: center;
       background: var(--bg-card);
-      border: 1px solid var(--border-soft);
+      border: 1px solid var(--border-strong);
       border-radius: var(--radius-lg);
       padding: 28px;
       box-shadow: var(--shadow-card);
+      position: relative;
     }
 
     .hero-meta-row {
@@ -227,9 +276,9 @@
     .edition-pill {
       display: inline-flex;
       align-items: center;
-      padding: 4px 11px;
+      padding: 4px 12px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 700;
       background: var(--accent-navy);
       color: #FFFFFF;
@@ -244,25 +293,26 @@
     .category-pill {
       display: inline-flex;
       align-items: center;
-      padding: 4px 11px;
+      padding: 4px 12px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
       background: var(--bg-terracotta-soft);
       color: var(--accent-terracotta);
     }
 
     .date-text {
-      font-size: 0.84rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
       color: var(--ink-muted);
       font-weight: 500;
     }
 
     .hero-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      font-size: clamp(1.5rem, 2.9vw, 2.15rem);
       font-weight: 700;
-      line-height: 1.34;
+      line-height: 1.32;
       margin: 0 0 12px;
       letter-spacing: -0.02em;
       color: var(--ink-primary);
@@ -270,32 +320,78 @@
     }
 
     .hero-thinker {
-      margin: 0 0 14px;
+      margin: 0 0 18px;
       font-size: 0.96rem;
       color: var(--ink-secondary);
       font-weight: 500;
+      padding-bottom: 14px;
+      border-bottom: 3px double var(--border-soft);
     }
 
     .hero-thinker strong {
       color: var(--accent-navy);
     }
 
+    .hero-bottom-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
     .hero-schedule-note {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: var(--radius-sm);
-      background: var(--bg-warm-tint);
-      font-size: 0.84rem;
+      background: var(--bg-paper);
+      border: 1px solid var(--border-soft);
+      font-size: 0.82rem;
       color: var(--ink-secondary);
+    }
+
+    /* 우연한 사유 한 장 뽑기 버튼 */
+    .draw-card-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent-brass);
+      background: linear-gradient(180deg, #FFFDF8 0%, #F4ECDD 100%);
+      color: var(--accent-navy);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .draw-card-btn:hover {
+      border-color: var(--accent-navy);
+      box-shadow: 0 4px 12px rgba(184, 146, 84, 0.22);
+    }
+
+    .draw-card-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* 35mm 필름 스틸컷 액자 매트 */
+    .hero-frame-mat {
+      background: #F4EDE0;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 10px 10px 9px;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.7), 0 8px 20px rgba(30, 28, 25, 0.08);
     }
 
     .hero-media {
       position: relative;
-      border-radius: var(--radius-md);
+      border-radius: 8px;
       overflow: hidden;
-      border: 1px solid var(--border-soft);
+      border: 1px solid rgba(30, 28, 25, 0.12);
       aspect-ratio: 16 / 9;
       background: var(--bg-warm-tint);
     }
@@ -305,6 +401,24 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .film-stamp-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 0 2px;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+
+    .film-stamp-issue {
+      color: var(--accent-navy);
     }
 
     /* 메인 2단 레이아웃 */
@@ -326,9 +440,10 @@
     }
 
     .section-eyebrow {
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--accent-terracotta);
       margin: 0 0 8px;
@@ -336,22 +451,91 @@
 
     .section-heading {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
+      font-size: 1.26rem;
       font-weight: 700;
       margin: 0 0 14px;
-      line-height: 1.4;
+      line-height: 1.38;
       word-break: keep-all;
     }
 
-    /* 프롬프트 박스 + 솔직함 부스터 */
+    /* 프롬프트 박스 + 솔직함 부스터 다크 잉크 서재 변신 */
     .prompt-card {
       border: 1.5px solid var(--border-strong);
-      transition: border-color 0.25s, background-color 0.25s;
+      transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
     }
 
     .prompt-card.booster-active {
-      border-color: var(--accent-terracotta);
-      background: linear-gradient(180deg, #FFFDFB 0%, #FFFFFF 100%);
+      background: #172230;
+      border-color: #C8A260;
+      color: #F4EDE0;
+      box-shadow: 0 18px 42px rgba(15, 24, 36, 0.28);
+    }
+
+    .prompt-card.booster-active .section-eyebrow {
+      color: #E2BE7C;
+    }
+
+    .prompt-card.booster-active .section-heading {
+      color: #FFFFFF;
+    }
+
+    .prompt-card.booster-active .prompt-box {
+      background: #0F1824;
+      border-color: rgba(200, 162, 96, 0.4);
+      color: #F4EDE0;
+    }
+
+    .prompt-card.booster-active .booster-addon {
+      border-top-color: rgba(200, 162, 96, 0.55);
+      color: #F0CB85;
+    }
+
+    .prompt-card.booster-active .btn-primary {
+      background: #C8A260;
+      color: #141E2B;
+    }
+
+    .prompt-card.booster-active .btn-primary:hover {
+      background: #D8B474;
+    }
+
+    .prompt-card.booster-active .btn-primary.is-copied {
+      background: #3A9468;
+      color: #FFFFFF;
+    }
+
+    .prompt-card.booster-active .btn-secondary,
+    .prompt-card.booster-active .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #F4EDE0;
+    }
+
+    .prompt-card.booster-active .btn-secondary:hover,
+    .prompt-card.booster-active .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #C8A260;
+      color: #FFFFFF;
+    }
+
+    .prompt-card.booster-active .post-copy-banner {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(200, 162, 96, 0.4);
+    }
+
+    .prompt-card.booster-active .promo-disclosure {
+      background: rgba(200, 162, 96, 0.22);
+      color: #F0CB85;
+    }
+
+    .prompt-card.booster-active .post-copy-title,
+    .prompt-card.booster-active .cta-inline-link {
+      color: #FFFFFF;
+    }
+
+    .prompt-card.booster-active .post-copy-desc,
+    .prompt-card.booster-active .close-mini-btn {
+      color: #D7CFC2;
     }
 
     .prompt-top-bar {
@@ -371,19 +555,19 @@
       padding: 6px 14px;
       border-radius: 999px;
       background: var(--bg-warm-tint);
-      border: 1px solid var(--border-soft);
+      border: 1px solid var(--border-strong);
       cursor: pointer;
       user-select: none;
-      font-size: 0.88rem;
+      font-size: 0.87rem;
       font-weight: 600;
       color: var(--ink-primary);
-      transition: background-color 0.2s, border-color 0.2s;
+      transition: background-color 0.25s, border-color 0.25s, color 0.25s;
     }
 
     .booster-toggle-label:has(input:checked) {
-      background: var(--bg-terracotta-soft);
-      border-color: var(--accent-terracotta);
-      color: var(--accent-terracotta-hover);
+      background: rgba(200, 162, 96, 0.2);
+      border-color: #C8A260;
+      color: #F4E0B5;
     }
 
     .booster-switch {
@@ -392,10 +576,10 @@
       width: 40px;
       height: 22px;
       border-radius: 999px;
-      background: #CFC6B8;
+      background: #C5B9A6;
       position: relative;
       cursor: pointer;
-      transition: background-color 0.2s;
+      transition: background-color 0.25s;
       flex-shrink: 0;
     }
 
@@ -408,12 +592,12 @@
       height: 16px;
       border-radius: 50%;
       background: #FFFFFF;
-      transition: transform 0.2s;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      transition: transform 0.25s;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
     }
 
     .booster-switch:checked {
-      background: var(--accent-terracotta);
+      background: #C8A260;
     }
 
     .booster-switch:checked::after {
@@ -430,6 +614,7 @@
       color: var(--ink-primary);
       white-space: pre-wrap;
       word-break: keep-all;
+      transition: background-color 0.35s, border-color 0.35s, color 0.35s;
     }
 
     .booster-addon {
@@ -456,11 +641,11 @@
       min-height: 46px;
       padding: 0 18px;
       border-radius: var(--radius-sm);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 700;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.1s, background-color 0.2s, border-color 0.2s;
+      transition: transform 0.1s, background-color 0.2s, border-color 0.2s, color 0.2s;
     }
 
     .btn:active {
@@ -487,15 +672,15 @@
     }
 
     .btn-secondary:hover {
-      background: #ECE3D5;
+      background: #E2D6C3;
     }
 
     .btn-ghost {
       background: var(--bg-card);
       color: var(--ink-secondary);
-      border-color: var(--border-soft);
+      border-color: var(--border-strong);
       font-weight: 600;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
     }
 
     .btn-ghost:hover {
@@ -529,7 +714,7 @@
       font-weight: 700;
       padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(30, 58, 95, 0.1);
+      background: rgba(27, 49, 76, 0.1);
       color: var(--accent-navy);
       margin-bottom: 6px;
     }
@@ -635,11 +820,12 @@
     .story-quote {
       margin: 0 0 18px;
       padding: 14px 18px;
-      border-left: 3px solid var(--accent-terracotta);
+      border-left: 3px solid var(--accent-brass);
       background: var(--bg-terracotta-soft);
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
       font-family: var(--font-serif);
-      font-size: 1rem;
+      font-style: italic;
+      font-size: 1.03rem;
       color: var(--ink-primary);
       word-break: keep-all;
     }
@@ -659,8 +845,8 @@
       margin-top: 20px;
       padding: 16px;
       border-radius: var(--radius-md);
-      background: var(--bg-warm-tint);
-      border: 1px solid var(--border-soft);
+      background: var(--bg-paper);
+      border: 1px solid var(--border-strong);
     }
 
     .why-avatar {
@@ -669,7 +855,7 @@
       border-radius: 50%;
       object-fit: cover;
       flex-shrink: 0;
-      border: 2px solid #FFFFFF;
+      border: 2px solid var(--accent-brass);
     }
 
     .why-title {
@@ -688,13 +874,14 @@
 
     /* Slot 2: 편집자 콜로폰 (Story&Record 브랜드 입구) */
     .colophon-card {
-      background: linear-gradient(135deg, #F6F8FB 0%, #FAF7F2 100%);
-      border: 1px solid #CFD9E6;
+      background: linear-gradient(135deg, #F3F6FA 0%, #FAF4EA 100%);
+      border: 1px solid #C8D3E1;
+      border-top: 3px double var(--accent-brass);
     }
 
     .colophon-headline {
       font-family: var(--font-serif);
-      font-size: 1.12rem;
+      font-size: 1.14rem;
       font-weight: 700;
       margin: 6px 0 8px;
       color: var(--accent-navy);
@@ -711,7 +898,7 @@
     /* 우측 사이드바: 아카이브 검색 */
     .archive-card {
       position: sticky;
-      top: 82px;
+      top: 84px;
     }
 
     .search-input-wrap {
@@ -731,7 +918,7 @@
     }
 
     .search-input:focus {
-      outline: 2px solid rgba(30, 58, 95, 0.2);
+      outline: 2px solid rgba(27, 49, 76, 0.2);
       border-color: var(--accent-navy);
     }
 
@@ -769,7 +956,7 @@
       border: 1px solid var(--border-soft);
       background: var(--bg-paper);
       color: var(--ink-secondary);
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -812,6 +999,7 @@
 
     .archive-item.is-selected {
       border-color: var(--accent-navy);
+      border-left: 3px solid var(--accent-brass);
       background: var(--bg-navy-soft);
     }
 
@@ -820,7 +1008,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       color: var(--ink-muted);
       margin-bottom: 4px;
     }
@@ -849,7 +1037,7 @@
 
     /* 푸터 (Slot 3: By Story&Record 브랜드 허브) */
     .site-footer {
-      border-top: 1px solid var(--border-soft);
+      border-top: 3px double var(--border-strong);
       background: var(--bg-warm-tint);
       padding: 36px 0 44px;
     }
@@ -863,7 +1051,7 @@
 
     .footer-brand {
       font-family: var(--font-serif);
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       font-weight: 700;
       margin: 0 0 8px;
       color: var(--ink-primary);
@@ -938,14 +1126,14 @@
     }
 
     /* 반응형 (태블릿 & 모바일) */
-    @media (max-width: 900px) {
+    @media (max-width: 920px) {
       .hero-card {
         grid-template-columns: 1fr;
         gap: 18px;
         padding: 20px;
       }
 
-      .hero-media {
+      .hero-frame-mat {
         order: -1;
       }
 
@@ -962,22 +1150,65 @@
       }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 640px) {
       .container {
         padding: 0 14px;
+      }
+
+      .site-header {
+        position: static;
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+        padding: 10px 0;
+        row-gap: 8px;
+        min-height: auto;
+      }
+
+      .brand-lockup {
+        width: 100%;
+        gap: 10px;
+      }
+
+      .brand-avatar {
+        width: 38px;
+        height: 38px;
+      }
+
+      .brand-name {
+        font-size: 1.04rem;
       }
 
       .pill-badge {
         display: none;
       }
 
-      .brand-sub {
-        display: none;
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 6px;
+      }
+
+      .lang-switcher {
+        margin-right: auto;
+      }
+
+      .lang-btn {
+        min-height: 32px;
+        padding: 0 9px;
+        font-size: 0.72rem;
       }
 
       .header-nav-btn {
-        padding: 0 10px;
+        min-height: 38px;
+        padding: 0 11px;
         font-size: 0.78rem;
+      }
+
+      .film-stamp-bar {
+        font-size: 0.64rem;
+        white-space: nowrap;
       }
 
       .card {
@@ -1004,14 +1235,18 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-lockup" id="brand-home-link">
-        <img src="./images/hayang-avatar.jpg" alt="사유하는 하양이 아바타" class="brand-avatar" />
+        <img src="./images/hayang-avatar.jpg" alt="사유하는 하양이 아바타" class="brand-avatar" id="brand-avatar-img" />
         <div class="brand-title-wrap">
-          <p class="brand-name">사유하는 하양이</p>
-          <p class="brand-sub">매일 아침 6시, 철학·심리 AI 질문 매거진</p>
+          <p class="brand-name" id="brand-name">사유하는 하양이</p>
+          <p class="brand-sub" id="brand-sub">매일 아침 6시, 철학·심리 AI 질문 매거진</p>
         </div>
       </a>
       <div class="header-actions">
         <span class="pill-badge" id="edition-count-badge">총 0편 아카이브</span>
+        <div class="lang-switcher" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" id="lang-toggle-ko" data-lang="ko">KO</button>
+          <button type="button" class="lang-btn" id="lang-toggle-en" data-lang="en">EN</button>
+        </div>
         <a
           href="https://www.storyandrecord.com?utm_source=hayang&utm_medium=header"
           target="_blank"
@@ -1019,13 +1254,13 @@
           class="header-nav-btn header-brand-btn"
           id="header-official-link"
         >Story&amp;Record ↗</a>
-        <a href="#archive-section" class="header-nav-btn">아카이브</a>
+        <a href="#archive-section" class="header-nav-btn" id="header-archive-link">아카이브</a>
       </div>
     </div>
   </header>
 
   <main id="top" class="container">
-    <!-- 히어로 영역 -->
+    <!-- 히어로 영역 (35mm 필름 저널 액자) -->
     <section class="hero-section" aria-label="오늘의 에디션 소개">
       <div class="hero-card">
         <div>
@@ -1036,13 +1271,25 @@
           </div>
           <h1 class="hero-title" id="hero-title">오늘의 사유를 불러오고 있습니다...</h1>
           <p class="hero-thinker" id="hero-thinker"></p>
-          <div class="hero-schedule-note">
-            <span>☕</span>
-            <span>매일 한국시간(KST) 오전 6시, 새로운 사유 1편이 자동 누적됩니다.</span>
+          <div class="hero-bottom-bar">
+            <div class="hero-schedule-note">
+              <span>☕</span>
+              <span id="hero-schedule-text">매일 한국시간(KST) 오전 6시, 새로운 사유 1편이 자동 누적됩니다.</span>
+            </div>
+            <button type="button" class="draw-card-btn" id="random-edition-btn">
+              <span>✦</span>
+              <span id="random-edition-label">우연한 사유 뽑기</span>
+            </button>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="./images/hayang-hero.jpg?v=2" alt="서재 책상 앞에서 사유하는 하양이" />
+        <div class="hero-frame-mat">
+          <div class="hero-media">
+            <img src="./images/hayang-hero.jpg?v=2" alt="서재 책상 앞에서 사유하는 하양이" id="hero-main-img" />
+          </div>
+          <div class="film-stamp-bar">
+            <span class="film-stamp-issue" id="film-stamp-issue">NO. 011 · EDITION</span>
+            <span id="film-stamp-date">06:00 KST · 35MM FOLIO</span>
+          </div>
         </div>
       </div>
     </section>
@@ -1050,16 +1297,16 @@
     <!-- 메인 본문 + 우측 아카이브 -->
     <div class="workspace-grid">
       <div>
-        <!-- 1. 프롬프트 카드 & 솔직함 부스터 -->
+        <!-- 1. 프롬프트 카드 & 솔직함 부스터 (다크 잉크 변신) -->
         <section class="card prompt-card" id="prompt-card" aria-labelledby="prompt-heading">
           <div class="prompt-top-bar">
             <div>
-              <p class="section-eyebrow">Today's AI Prompt</p>
+              <p class="section-eyebrow" id="prompt-eyebrow">Today's AI Prompt</p>
               <h2 class="section-heading" id="prompt-heading" style="margin-bottom: 0;">AI에게 건네는 오늘의 질문</h2>
             </div>
             <label class="booster-toggle-label" for="honesty-booster-toggle">
               <input type="checkbox" id="honesty-booster-toggle" class="booster-switch" />
-              <span>솔직함 부스터</span>
+              <span id="booster-label-text">솔직함 부스터</span>
             </label>
           </div>
 
@@ -1093,22 +1340,22 @@
 
         <!-- 2. 2차 꼬리 질문 -->
         <section class="card" aria-labelledby="followup-heading">
-          <p class="section-eyebrow">Deep Dive Follow-Ups</p>
+          <p class="section-eyebrow" id="followup-eyebrow">Deep Dive Follow-Ups</p>
           <h2 class="section-heading" id="followup-heading">답변이 나왔다면, 이어서 던질 꼬리 질문</h2>
           <div class="followup-list" id="followup-list"></div>
         </section>
 
         <!-- 3. 원전 비하인드 스토리 & 하양이의 사유 포인트 -->
         <section class="card" aria-labelledby="story-heading">
-          <p class="section-eyebrow">Behind the Original Text</p>
+          <p class="section-eyebrow" id="story-eyebrow">Behind the Original Text</p>
           <h2 class="section-heading" id="story-heading"></h2>
           <blockquote class="story-quote" id="story-quote"></blockquote>
           <div class="story-paragraphs" id="story-paragraphs"></div>
 
           <div class="why-box">
-            <img src="./images/hayang-avatar.jpg" alt="하양이의 사유 포인트" class="why-avatar" />
+            <img src="./images/hayang-avatar.jpg" alt="하양이의 사유 포인트" class="why-avatar" id="why-avatar-img" />
             <div>
-              <p class="why-title">하양이의 사유 포인트 — 왜 이 질문이 잘 통할까요?</p>
+              <p class="why-title" id="why-title">하양이의 사유 포인트 — 왜 이 질문이 잘 통할까요?</p>
               <p class="why-text" id="why-it-works"></p>
             </div>
           </div>
@@ -1129,7 +1376,7 @@
 
       <!-- 우측: 아카이브 검색 및 목록 -->
       <aside class="card archive-card" id="archive-section" aria-labelledby="archive-heading">
-        <p class="section-eyebrow">Edition Archive</p>
+        <p class="section-eyebrow" id="archive-eyebrow">Edition Archive</p>
         <h2 class="section-heading" id="archive-heading">지난 사유 아카이브</h2>
 
         <div class="search-input-wrap">
@@ -1165,7 +1412,7 @@
         <p class="footer-tagline" id="footer-tagline">
           캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 사유를 자동화하는 크리에이티브 스튜디오
         </p>
-        <p class="footer-disclaimer">
+        <p class="footer-disclaimer" id="footer-disclaimer">
           본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.
         </p>
       </div>
@@ -1179,17 +1426,103 @@
     (function () {
       'use strict';
 
-      // 카테고리 한글 표기 매핑
-      const CATEGORY_LABELS = {
-        psychology: '심리학',
-        philosophy: '철학',
-        socratic: '소크라테스 문답',
-        narrative: '서사·신화'
-      };
+      const LANG_STORAGE_KEY = 'hayang_lang_v1';
 
-      // 솔직함 부스터 토글 활성화 시 프롬프트 뒤에 덧붙이는 직설 피드백 지시문
-      const HONESTY_BOOSTER_TEXT =
-        '\n\n[솔직함 부스터]\n지금부터 내 체면이나 기분을 맞추기 위한 막연한 위로는 빼고 말해 줘. 내가 미화하거나 회피하고 있는 맹점을 정확하게 짚어 주되, 비난이 아니라 한 단계 성장할 수 있는 날카롭고 따뜻한 통찰로 답해 줘.';
+      // 한·영 UI 문자열 사전
+      const UI_COPY = {
+        ko: {
+          pageTitle: '사유하는 하양이 — 매일 만나는 철학·심리 AI 프롬프트 | By Story&Record',
+          brandName: '사유하는 하양이',
+          brandSub: '매일 아침 6시, 철학·심리 AI 질문 매거진',
+          headerArchive: '아카이브',
+          archiveCountBadge: (n) => `총 ${n}편 아카이브`,
+          scheduleText: '매일 한국시간(KST) 오전 6시, 새로운 사유 1편이 자동 누적됩니다.',
+          drawCard: '우연한 사유 뽑기',
+          drawCardToast: '서재에서 새로운 사유 한 장을 뽑았습니다.',
+          promptHeading: 'AI에게 건네는 오늘의 질문',
+          boosterLabel: '솔직함 부스터',
+          boosterOnToast: '솔직함 부스터가 켜졌습니다. (심야 서재 모드)',
+          boosterOffToast: '솔직함 부스터가 꺼졌습니다.',
+          boosterAddon:
+            '\n\n[솔직함 부스터]\n지금부터 내 체면이나 기분을 맞추기 위한 막연한 위로는 빼고 말해 줘. 내가 미화하거나 회피하고 있는 맹점을 정확하게 짚어 주되, 비난이 아니라 한 단계 성장할 수 있는 날카롭고 따뜻한 통찰로 답해 줘.',
+          copyPrompt: '프롬프트 복사하기',
+          copiedBtn: '복사 완료! ✓',
+          copyPromptToast: '프롬프트가 복사되었습니다. AI 대화창에 붙여 넣어 보세요!',
+          openChatgpt: 'ChatGPT 열기',
+          openGemini: 'Gemini 열기',
+          copyLink: '에디션 링크 복사',
+          copyLinkToast: '이 에디션의 고유 링크가 복사되었습니다.',
+          followupHeading: '답변이 나왔다면, 이어서 던질 꼬리 질문',
+          miniCopy: '복사',
+          miniCopied: '복사됨 ✓',
+          followupToast: '꼬리 질문이 복사되었습니다.',
+          whyTitle: '하양이의 사유 포인트 — 왜 이 질문이 잘 통할까요?',
+          archiveHeading: '지난 사유 아카이브',
+          searchPlaceholder: '제목, 사상가, 책, 키워드 검색 (예: 니체)',
+          emptySearch: '조건에 맞는 사유 에디션이 없습니다. 다른 키워드로 검색해 보세요.',
+          archiveCountAll: (n) => `전체 ${n}편`,
+          archiveCountFiltered: (f, t) => `검색 결과 ${f}편 (전체 ${t}편)`,
+          categories: {
+            all: '전체',
+            psychology: '심리학',
+            philosophy: '철학',
+            socratic: '소크라테스 문답',
+            narrative: '서사·신화'
+          },
+          editionLabelToday: '오늘의 에디션',
+          editionLabelArchive: '아카이브',
+          todayTag: 'TODAY',
+          disclaimer: '본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.',
+          loadErrorTitle: '에디션 데이터를 불러오지 못했습니다.',
+          loadErrorBody: '잠시 후 새로고침하거나 로컬 웹 서버 환경(http://localhost)에서 실행해 주세요.'
+        },
+        en: {
+          pageTitle: 'Thinking Hayang — Daily Philosophy & Psychology AI Prompts | By Story&Record',
+          brandName: 'Thinking Hayang',
+          brandSub: 'Daily Philosophy & Psychology AI Prompts · 6 AM KST',
+          headerArchive: 'Archive',
+          archiveCountBadge: (n) => `${n} Editions`,
+          scheduleText: 'A fresh philosophical reflection arrives automatically every day at 6:00 AM KST.',
+          drawCard: 'Draw a Card',
+          drawCardToast: 'Drew a fresh prompt card from the study.',
+          promptHeading: 'Ask Your AI Today',
+          boosterLabel: 'Radical Honesty',
+          boosterOnToast: 'Radical Honesty mode enabled. (Late-Night Study)',
+          boosterOffToast: 'Radical Honesty mode turned off.',
+          boosterAddon:
+            "\n\n[Radical Honesty]\nDrop the polite reassurance and don't soften the blow to protect my ego. Point out the blind spots I disguise as prudence or common sense, and respond with sharp, compassionate clarity that helps me grow.",
+          copyPrompt: 'Copy Prompt',
+          copiedBtn: 'Copied! ✓',
+          copyPromptToast: 'Prompt copied—paste it into your AI chat!',
+          openChatgpt: 'Open in ChatGPT',
+          openGemini: 'Open Gemini',
+          copyLink: 'Copy Link',
+          copyLinkToast: 'Direct edition link copied.',
+          followupHeading: 'Follow-Up Questions to Go Deeper',
+          miniCopy: 'Copy',
+          miniCopied: 'Copied ✓',
+          followupToast: 'Follow-up question copied.',
+          whyTitle: "Hayang's Study Note — Why This Prompt Works",
+          archiveHeading: 'Edition Archive',
+          searchPlaceholder: 'Search title, thinker, book, or keyword (e.g., Nietzsche)',
+          emptySearch: 'No editions match that search. Try another thinker or keyword.',
+          archiveCountAll: (n) => `${n} Editions`,
+          archiveCountFiltered: (f, t) => `${f} of ${t} Editions`,
+          categories: {
+            all: 'All',
+            psychology: 'Psychology',
+            philosophy: 'Philosophy',
+            socratic: 'Socratic Inquiry',
+            narrative: 'Narrative & Myth'
+          },
+          editionLabelToday: "Today's Edition",
+          editionLabelArchive: 'Archive',
+          todayTag: 'TODAY',
+          disclaimer: 'Thinking Hayang is a humanities-inspired self-reflection tool and does not replace medical or psychological therapy.',
+          loadErrorTitle: 'Unable to load editions.',
+          loadErrorBody: 'Please refresh in a moment or serve this site over HTTP.'
+        }
+      };
 
       // 기본 내장 프로모션(data/promos.json 로드 실패 시 안전 폴백)
       const DEFAULT_PROMOS = {
@@ -1201,7 +1534,14 @@
           ctaText: 'Story&Record 공식 페이지 보기',
           ctaUrl: 'https://www.storyandrecord.com',
           secondaryCtaText: '카카오톡 빠른 문의',
-          secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat'
+          secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat',
+          en: {
+            disclosureLabel: 'Story&Record Original',
+            headline: 'Prompt copied! Ready to bring deeper AI thinking to your team or workflow?',
+            description: 'Paste it into ChatGPT or Gemini right away. Story&Record designs custom AI literacy workshops and automated AI OS workflows.',
+            ctaText: 'Visit Story&Record',
+            secondaryCtaText: 'Quick KakaoTalk Chat'
+          }
         },
         edition_colophon: [
           {
@@ -1216,22 +1556,41 @@
             ctaText: '프로젝트 의뢰서 작성하기',
             ctaUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform',
             secondaryCtaText: '카카오톡 1:1 상담',
-            secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat'
+            secondaryCtaUrl: 'https://pf.kakao.com/_gxcZaX/chat',
+            en: {
+              disclosureLabel: 'Story&Record Original',
+              eyebrow: 'Built by Story&Record',
+              headline: 'Blending character IP storytelling with autonomous AI publishing systems',
+              description: 'Open for AI workshops, AI OS consulting, and creative brand IP collaborations.',
+              ctaText: 'Submit Project Inquiry',
+              secondaryCtaText: '1:1 KakaoTalk Chat'
+            }
           }
         ],
         footer_hub: {
-          brandName: 'By Story&Record',
+          brandName: 'Story&Record',
           tagline: '캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 사유를 자동화하는 크리에이티브 스튜디오',
           links: [
             { label: 'Story&Record 공식 홈페이지', url: 'https://www.storyandrecord.com' },
             { label: '프로젝트 의뢰서 작성', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform' },
             { label: '카카오톡 1:1 문의', url: 'https://pf.kakao.com/_gxcZaX/chat' },
             { label: 'Jay Kim 디지털 명함', url: 'https://jay-web-card.pages.dev/' }
-          ]
+          ],
+          en: {
+            brandName: 'Story&Record',
+            tagline: 'A creative studio weaving philosophy into character IP and building autonomous AI media systems.',
+            links: [
+              { label: 'Story&Record Official Site', url: 'https://www.storyandrecord.com' },
+              { label: 'Project Inquiry Form', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform' },
+              { label: 'KakaoTalk 1:1 Chat', url: 'https://pf.kakao.com/_gxcZaX/chat' },
+              { label: 'Jay Kim Digital Card', url: 'https://jay-web-card.pages.dev/' }
+            ]
+          }
         }
       };
 
       const state = {
+        lang: 'ko',
         prompts: [],
         promos: DEFAULT_PROMOS,
         currentEdition: null,
@@ -1242,17 +1601,30 @@
 
       // DOM 요소 참조
       const els = {
+        brandName: document.getElementById('brand-name'),
+        brandSub: document.getElementById('brand-sub'),
         editionCountBadge: document.getElementById('edition-count-badge'),
+        langToggleKo: document.getElementById('lang-toggle-ko'),
+        langToggleEn: document.getElementById('lang-toggle-en'),
+        headerArchiveLink: document.getElementById('header-archive-link'),
         heroEditionLabel: document.getElementById('hero-edition-label'),
         heroCategoryLabel: document.getElementById('hero-category-label'),
         heroDate: document.getElementById('hero-date'),
         heroTitle: document.getElementById('hero-title'),
         heroThinker: document.getElementById('hero-thinker'),
+        heroScheduleText: document.getElementById('hero-schedule-text'),
+        randomEditionBtn: document.getElementById('random-edition-btn'),
+        randomEditionLabel: document.getElementById('random-edition-label'),
+        filmStampIssue: document.getElementById('film-stamp-issue'),
+        filmStampDate: document.getElementById('film-stamp-date'),
         promptCard: document.getElementById('prompt-card'),
+        promptHeading: document.getElementById('prompt-heading'),
         honestyBoosterToggle: document.getElementById('honesty-booster-toggle'),
+        boosterLabelText: document.getElementById('booster-label-text'),
         promptText: document.getElementById('prompt-text'),
         copyPromptBtn: document.getElementById('copy-prompt-btn'),
         openChatgptBtn: document.getElementById('open-chatgpt-btn'),
+        openGeminiBtn: document.getElementById('open-gemini-btn'),
         copyLinkBtn: document.getElementById('copy-link-btn'),
         postCopyBanner: document.getElementById('post-copy-banner'),
         postCopyDisclosure: document.getElementById('post-copy-disclosure'),
@@ -1261,10 +1633,12 @@
         postCopyCta: document.getElementById('post-copy-cta'),
         postCopySecondaryCta: document.getElementById('post-copy-secondary-cta'),
         closePostCopyBtn: document.getElementById('close-post-copy-btn'),
+        followupHeading: document.getElementById('followup-heading'),
         followupList: document.getElementById('followup-list'),
         storyHeading: document.getElementById('story-heading'),
         storyQuote: document.getElementById('story-quote'),
         storyParagraphs: document.getElementById('story-paragraphs'),
+        whyTitle: document.getElementById('why-title'),
         whyItWorks: document.getElementById('why-it-works'),
         colophonSection: document.getElementById('colophon-section'),
         colophonDisclosure: document.getElementById('colophon-disclosure'),
@@ -1273,6 +1647,7 @@
         colophonDesc: document.getElementById('colophon-desc'),
         colophonCta: document.getElementById('colophon-cta'),
         colophonSecondaryCta: document.getElementById('colophon-secondary-cta'),
+        archiveHeading: document.getElementById('archive-heading'),
         archiveSearch: document.getElementById('archive-search'),
         searchClearBtn: document.getElementById('search-clear-btn'),
         filterChips: document.querySelectorAll('.filter-chip'),
@@ -1280,11 +1655,39 @@
         archiveList: document.getElementById('archive-list'),
         footerBrandName: document.getElementById('footer-brand-name'),
         footerTagline: document.getElementById('footer-tagline'),
+        footerDisclaimer: document.getElementById('footer-disclaimer'),
         footerLinks: document.getElementById('footer-links'),
         toastPopup: document.getElementById('toast-popup')
       };
 
       let toastTimer = null;
+
+      function t() {
+        return UI_COPY[state.lang] || UI_COPY.ko;
+      }
+
+      // 현재 언어에 맞는 에디션 콘텐츠를 반환합니다. (영문 누락 시 한국어 폴백)
+      function getLocalizedEdition(edition) {
+        if (!edition) return {};
+        if (state.lang === 'en' && edition.en && typeof edition.en === 'object') {
+          return { ...edition, ...edition.en, id: edition.id, date: edition.date, category: edition.category };
+        }
+        return edition;
+      }
+
+      // 초기 언어 결정: URL ?lang= → localStorage → 기본 'ko'
+      function detectInitialLang() {
+        const params = new URLSearchParams(window.location.search);
+        const urlLang = (params.get('lang') || '').toLowerCase();
+        if (urlLang === 'en' || urlLang === 'ko') return urlLang;
+        try {
+          const saved = localStorage.getItem(LANG_STORAGE_KEY);
+          if (saved === 'en' || saved === 'ko') return saved;
+        } catch (e) {
+          // 무시
+        }
+        return 'ko';
+      }
 
       function showToast(message) {
         els.toastPopup.textContent = message;
@@ -1342,27 +1745,65 @@
         }
       }
 
+      function applyStaticChrome() {
+        const copy = t();
+        document.documentElement.lang = state.lang;
+        document.title = copy.pageTitle;
+
+        els.langToggleKo.classList.toggle('is-active', state.lang === 'ko');
+        els.langToggleEn.classList.toggle('is-active', state.lang === 'en');
+
+        els.brandName.textContent = copy.brandName;
+        els.brandSub.textContent = copy.brandSub;
+        els.headerArchiveLink.textContent = copy.headerArchive;
+        els.editionCountBadge.textContent = copy.archiveCountBadge(state.prompts.length);
+
+        els.heroScheduleText.textContent = copy.scheduleText;
+        els.randomEditionLabel.textContent = copy.drawCard;
+
+        els.promptHeading.textContent = copy.promptHeading;
+        els.boosterLabelText.textContent = copy.boosterLabel;
+        els.copyPromptBtn.textContent = copy.copyPrompt;
+        els.openChatgptBtn.textContent = copy.openChatgpt;
+        els.openGeminiBtn.textContent = copy.openGemini;
+        els.copyLinkBtn.textContent = copy.copyLink;
+
+        els.followupHeading.textContent = copy.followupHeading;
+        els.whyTitle.textContent = copy.whyTitle;
+
+        els.archiveHeading.textContent = copy.archiveHeading;
+        els.archiveSearch.placeholder = copy.searchPlaceholder;
+        els.filterChips.forEach((chip) => {
+          const cat = chip.dataset.category || 'all';
+          chip.textContent = copy.categories[cat] || cat;
+        });
+
+        els.footerDisclaimer.textContent = copy.disclaimer;
+      }
+
       function getActivePromptText() {
         if (!state.currentEdition) return '';
-        const base = state.currentEdition.prompt || '';
-        return state.boosterOn ? base + HONESTY_BOOSTER_TEXT : base;
+        const localized = getLocalizedEdition(state.currentEdition);
+        const base = localized.prompt || '';
+        return state.boosterOn ? base + t().boosterAddon : base;
       }
 
       function renderPromptText() {
         const edition = state.currentEdition;
         if (!edition) return;
+        const localized = getLocalizedEdition(edition);
 
         els.promptCard.classList.toggle('booster-active', state.boosterOn);
         els.promptText.textContent = '';
 
         const mainSpan = document.createElement('span');
-        mainSpan.textContent = edition.prompt || '';
+        mainSpan.textContent = localized.prompt || '';
         els.promptText.appendChild(mainSpan);
 
         if (state.boosterOn) {
           const boosterDiv = document.createElement('div');
           boosterDiv.className = 'booster-addon';
-          boosterDiv.textContent = HONESTY_BOOSTER_TEXT.trim();
+          boosterDiv.textContent = t().boosterAddon.trim();
           els.promptText.appendChild(boosterDiv);
         }
 
@@ -1391,15 +1832,17 @@
           return;
         }
 
+        const loc = state.lang === 'en' && matched.en ? { ...matched, ...matched.en } : matched;
         els.colophonSection.style.display = 'block';
-        els.colophonDisclosure.textContent = matched.disclosureLabel || 'Story&Record 오리지널';
-        els.colophonEyebrow.textContent = matched.eyebrow || '';
-        els.colophonHeadline.textContent = matched.headline || '';
-        els.colophonDesc.textContent = matched.description || '';
-        els.colophonCta.textContent = matched.ctaText || '자세히 보기';
+        els.colophonDisclosure.textContent = loc.disclosureLabel || 'Story&Record';
+        els.colophonEyebrow.textContent = loc.eyebrow || '';
+        els.colophonHeadline.textContent = loc.headline || '';
+        els.colophonDesc.textContent = loc.description || '';
+        els.colophonCta.textContent = loc.ctaText || '';
         els.colophonCta.href = buildTrackingUrl(matched.ctaUrl, matched.utm, edition.id);
-        if (matched.secondaryCtaText && matched.secondaryCtaUrl) {
-          els.colophonSecondaryCta.textContent = matched.secondaryCtaText;
+
+        if (loc.secondaryCtaText && matched.secondaryCtaUrl) {
+          els.colophonSecondaryCta.textContent = loc.secondaryCtaText;
           els.colophonSecondaryCta.href = buildTrackingUrl(matched.secondaryCtaUrl, matched.secondaryUtm, edition.id);
           els.colophonSecondaryCta.style.display = 'inline-flex';
         } else {
@@ -1408,7 +1851,8 @@
       }
 
       function renderFooter() {
-        const hub = state.promos.footer_hub || DEFAULT_PROMOS.footer_hub;
+        const rawHub = state.promos.footer_hub || DEFAULT_PROMOS.footer_hub;
+        const hub = state.lang === 'en' && rawHub.en ? { ...rawHub, ...rawHub.en } : rawHub;
         els.footerBrandName.textContent = hub.brandName ? `By ${hub.brandName.replace(/^By\s+/i, '')}` : 'By Story&Record';
         els.footerTagline.textContent = hub.tagline || '';
 
@@ -1431,50 +1875,90 @@
         });
       }
 
+      function updatePostCopyOfferText() {
+        const rawOffer = state.promos.post_copy;
+        if (!rawOffer || rawOffer.active === false || !state.currentEdition) return;
+        const offer = state.lang === 'en' && rawOffer.en ? { ...rawOffer, ...rawOffer.en } : rawOffer;
+        els.postCopyDisclosure.textContent = offer.disclosureLabel || 'Story&Record';
+        els.postCopyTitle.textContent = offer.headline || '';
+        els.postCopyDesc.textContent = offer.description || '';
+        els.postCopyCta.textContent = `${offer.ctaText || ''} →`;
+        els.postCopyCta.href = buildTrackingUrl(rawOffer.ctaUrl, rawOffer.utm, state.currentEdition.id);
+        if (offer.secondaryCtaText && rawOffer.secondaryCtaUrl) {
+          els.postCopySecondaryCta.textContent = `${offer.secondaryCtaText} →`;
+          els.postCopySecondaryCta.href = buildTrackingUrl(rawOffer.secondaryCtaUrl, rawOffer.secondaryUtm, state.currentEdition.id);
+          els.postCopySecondaryCta.style.display = 'inline-flex';
+        } else {
+          els.postCopySecondaryCta.style.display = 'none';
+        }
+      }
+
+      function syncUrlParams(editionId) {
+        const url = new URL(window.location.href);
+        if (editionId) {
+          url.searchParams.set('id', editionId);
+        }
+        url.searchParams.set('lang', state.lang);
+        window.history.replaceState({}, '', url.toString());
+      }
+
       function renderEdition(edition, options) {
         if (!edition) return;
         const opts = options || {};
         state.currentEdition = edition;
 
-        // 히어로 업데이트
+        const copy = t();
+        const loc = getLocalizedEdition(edition);
         const isToday = edition.editionLabel === '오늘의 에디션';
-        els.heroEditionLabel.textContent = edition.editionLabel || '아카이브';
+        const idx = state.prompts.findIndex((p) => p.id === edition.id);
+        const issueNum = idx >= 0 ? String(state.prompts.length - idx).padStart(3, '0') : '001';
+
+        // 히어로 & 35mm 필름 스탬프 업데이트
+        els.heroEditionLabel.textContent = isToday ? copy.editionLabelToday : copy.editionLabelArchive;
         els.heroEditionLabel.classList.toggle('is-archive', !isToday);
-        els.heroCategoryLabel.textContent = CATEGORY_LABELS[edition.category] || edition.category;
+        els.heroCategoryLabel.textContent = copy.categories[edition.category] || edition.category;
         els.heroDate.textContent = edition.date || '';
-        els.heroTitle.textContent = edition.title || '';
+        els.heroTitle.textContent = loc.title || '';
 
         els.heroThinker.innerHTML = '';
         const strongThinker = document.createElement('strong');
-        strongThinker.textContent = edition.thinker || '';
+        strongThinker.textContent = loc.thinker || '';
         els.heroThinker.appendChild(strongThinker);
         const bookSpan = document.createElement('span');
-        bookSpan.textContent = ` · ${edition.book || ''} (${edition.year || ''})`;
+        bookSpan.textContent = ` · ${loc.book || ''} (${loc.year || ''})`;
         els.heroThinker.appendChild(bookSpan);
+
+        els.filmStampIssue.textContent = `NO. ${issueNum} · ${edition.date || ''}`;
+        els.filmStampDate.textContent = '06:00 KST · 35MM FOLIO';
 
         // 프롬프트 업데이트
         renderPromptText();
 
+        // 복사 직후 배너가 열려 있으면 언어도 즉시 맞춰 줍니다.
+        if (els.postCopyBanner.classList.contains('is-visible')) {
+          updatePostCopyOfferText();
+        }
+
         // 꼬리 질문 렌더링
         els.followupList.innerHTML = '';
-        (edition.followUps || []).forEach((question, idx) => {
+        (loc.followUps || []).forEach((question, qIdx) => {
           const row = document.createElement('div');
           row.className = 'followup-item';
 
           const p = document.createElement('p');
           p.className = 'followup-text';
-          p.textContent = `${idx + 1}. ${question}`;
+          p.textContent = `${qIdx + 1}. ${question}`;
 
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'copy-mini-btn';
-          btn.textContent = '복사';
+          btn.textContent = copy.miniCopy;
           btn.addEventListener('click', async () => {
             await copyTextToClipboard(question);
-            btn.textContent = '복사됨 ✓';
-            showToast('꼬리 질문이 복사되었습니다.');
+            btn.textContent = copy.miniCopied;
+            showToast(t().followupToast);
             setTimeout(() => {
-              btn.textContent = '복사';
+              btn.textContent = t().miniCopy;
             }, 1600);
           });
 
@@ -1484,24 +1968,21 @@
         });
 
         // 비하인드 스토리 렌더링
-        els.storyHeading.textContent = edition.storyHeadline || '';
-        els.storyQuote.textContent = edition.storyQuote ? `"${edition.storyQuote}"` : '';
+        els.storyHeading.textContent = loc.storyHeadline || '';
+        els.storyQuote.textContent = loc.storyQuote ? `"${loc.storyQuote}"` : '';
         els.storyParagraphs.innerHTML = '';
-        (edition.storyParagraphs || []).forEach((para) => {
+        (loc.storyParagraphs || []).forEach((para) => {
           const p = document.createElement('p');
           p.textContent = para;
           els.storyParagraphs.appendChild(p);
         });
-        els.whyItWorks.textContent = edition.whyItWorks || '';
+        els.whyItWorks.textContent = loc.whyItWorks || '';
 
         // 콜로폰 브랜드 슬롯 업데이트
         renderColophon(edition);
 
-        // URL 딥링크 반영
         if (opts.updateUrl) {
-          const url = new URL(window.location.href);
-          url.searchParams.set('id', edition.id);
-          window.history.replaceState({}, '', url.toString());
+          syncUrlParams(edition.id);
         }
 
         if (opts.scrollTop) {
@@ -1512,20 +1993,29 @@
       }
 
       function renderArchiveList() {
+        const copy = t();
         const query = state.searchQuery.trim().toLowerCase();
         const filtered = state.prompts.filter((item) => {
           const catMatch = state.selectedCategory === 'all' || item.category === state.selectedCategory;
           if (!catMatch) return false;
           if (!query) return true;
 
+          const en = item.en || {};
           const searchable = [
             item.title,
             item.thinker,
             item.book,
             item.prompt,
             item.storyHeadline,
-            ...(item.storyParagraphs || [])
+            ...(item.storyParagraphs || []),
+            en.title,
+            en.thinker,
+            en.book,
+            en.prompt,
+            en.storyHeadline,
+            ...(en.storyParagraphs || [])
           ]
+            .filter(Boolean)
             .join(' ')
             .toLowerCase();
           return searchable.includes(query);
@@ -1533,19 +2023,20 @@
 
         els.archiveResultCount.textContent =
           filtered.length === state.prompts.length
-            ? `전체 ${filtered.length}편`
-            : `검색 결과 ${filtered.length}편 (전체 ${state.prompts.length}편)`;
+            ? copy.archiveCountAll(filtered.length)
+            : copy.archiveCountFiltered(filtered.length, state.prompts.length);
 
         els.archiveList.innerHTML = '';
         if (filtered.length === 0) {
           const empty = document.createElement('div');
           empty.className = 'empty-state';
-          empty.textContent = '조건에 맞는 사유 에디션이 없습니다. 다른 키워드로 검색해 보세요.';
+          empty.textContent = copy.emptySearch;
           els.archiveList.appendChild(empty);
           return;
         }
 
         filtered.forEach((item) => {
+          const loc = getLocalizedEdition(item);
           const btn = document.createElement('button');
           btn.type = 'button';
           btn.className = 'archive-item';
@@ -1557,21 +2048,21 @@
           meta.className = 'archive-item-meta';
 
           const leftMeta = document.createElement('span');
-          leftMeta.textContent = `${item.date} · ${CATEGORY_LABELS[item.category] || item.category}`;
+          leftMeta.textContent = `${item.date} · ${copy.categories[item.category] || item.category}`;
 
           const rightMeta = document.createElement('span');
-          rightMeta.textContent = item.editionLabel === '오늘의 에디션' ? 'TODAY' : '';
+          rightMeta.textContent = item.editionLabel === '오늘의 에디션' ? copy.todayTag : '';
 
           meta.appendChild(leftMeta);
           meta.appendChild(rightMeta);
 
           const title = document.createElement('p');
           title.className = 'archive-item-title';
-          title.textContent = item.title;
+          title.textContent = loc.title || item.title;
 
           const thinker = document.createElement('p');
           thinker.className = 'archive-item-thinker';
-          thinker.textContent = item.thinker;
+          thinker.textContent = loc.thinker || item.thinker;
 
           btn.appendChild(meta);
           btn.appendChild(title);
@@ -1586,29 +2077,51 @@
       }
 
       function showPostCopyOffer() {
-        const offer = state.promos.post_copy;
-        if (!offer || offer.active === false || !state.currentEdition) return;
-        els.postCopyDisclosure.textContent = offer.disclosureLabel || 'Story&Record 오리지널';
-        els.postCopyTitle.textContent = offer.headline || '';
-        els.postCopyDesc.textContent = offer.description || '';
-        els.postCopyCta.textContent = `${offer.ctaText || '자세히 보기'} →`;
-        els.postCopyCta.href = buildTrackingUrl(offer.ctaUrl, offer.utm, state.currentEdition.id);
-        if (offer.secondaryCtaText && offer.secondaryCtaUrl) {
-          els.postCopySecondaryCta.textContent = `${offer.secondaryCtaText} →`;
-          els.postCopySecondaryCta.href = buildTrackingUrl(offer.secondaryCtaUrl, offer.secondaryUtm, state.currentEdition.id);
-          els.postCopySecondaryCta.style.display = 'inline-flex';
-        } else {
-          els.postCopySecondaryCta.style.display = 'none';
-        }
+        const rawOffer = state.promos.post_copy;
+        if (!rawOffer || rawOffer.active === false || !state.currentEdition) return;
+        updatePostCopyOfferText();
         els.postCopyBanner.classList.add('is-visible');
       }
 
+      function switchLanguage(nextLang) {
+        if (nextLang !== 'ko' && nextLang !== 'en') return;
+        if (state.lang === nextLang) return;
+        state.lang = nextLang;
+        try {
+          localStorage.setItem(LANG_STORAGE_KEY, nextLang);
+        } catch (e) {
+          // 무시
+        }
+        applyStaticChrome();
+        renderFooter();
+        if (state.currentEdition) {
+          renderEdition(state.currentEdition, { updateUrl: true, scrollTop: false });
+        } else {
+          renderArchiveList();
+        }
+      }
+
       function bindEvents() {
-        // 솔직함 부스터 토글
+        // 언어 전환 버튼
+        els.langToggleKo.addEventListener('click', () => switchLanguage('ko'));
+        els.langToggleEn.addEventListener('click', () => switchLanguage('en'));
+
+        // 우연한 사유 한 장 뽑기
+        els.randomEditionBtn.addEventListener('click', () => {
+          if (state.prompts.length <= 1) return;
+          const pool = state.prompts.filter((p) => !state.currentEdition || p.id !== state.currentEdition.id);
+          const pick = pool[Math.floor(Math.random() * pool.length)];
+          if (pick) {
+            renderEdition(pick, { updateUrl: true, scrollTop: true });
+            showToast(t().drawCardToast);
+          }
+        });
+
+        // 솔직함 부스터 토글 (다크 잉크 서재 변신)
         els.honestyBoosterToggle.addEventListener('change', (e) => {
           state.boosterOn = e.target.checked;
           renderPromptText();
-          showToast(state.boosterOn ? '솔직함 부스터가 켜졌습니다.' : '솔직함 부스터가 꺼졌습니다.');
+          showToast(state.boosterOn ? t().boosterOnToast : t().boosterOffToast);
         });
 
         // 프롬프트 복사 버튼
@@ -1616,12 +2129,12 @@
           const text = getActivePromptText();
           if (!text) return;
           await copyTextToClipboard(text);
-          els.copyPromptBtn.textContent = '복사 완료! ✓';
+          els.copyPromptBtn.textContent = t().copiedBtn;
           els.copyPromptBtn.classList.add('is-copied');
-          showToast('프롬프트가 복사되었습니다. AI 대화창에 붙여 넣어 보세요!');
+          showToast(t().copyPromptToast);
           showPostCopyOffer();
           setTimeout(() => {
-            els.copyPromptBtn.textContent = '프롬프트 복사하기';
+            els.copyPromptBtn.textContent = t().copyPrompt;
             els.copyPromptBtn.classList.remove('is-copied');
           }, 2200);
         });
@@ -1634,9 +2147,9 @@
         // 현재 에디션 링크 복사
         els.copyLinkBtn.addEventListener('click', async () => {
           if (!state.currentEdition) return;
-          const shareUrl = `${window.location.origin}${window.location.pathname}?id=${encodeURIComponent(state.currentEdition.id)}`;
+          const shareUrl = `${window.location.origin}${window.location.pathname}?id=${encodeURIComponent(state.currentEdition.id)}&lang=${state.lang}`;
           await copyTextToClipboard(shareUrl);
-          showToast('이 에디션의 고유 링크가 복사되었습니다.');
+          showToast(t().copyLinkToast);
         });
 
         // 아카이브 검색
@@ -1665,6 +2178,8 @@
       }
 
       async function init() {
+        state.lang = detectInitialLang();
+        applyStaticChrome();
         bindEvents();
 
         try {
@@ -1682,8 +2197,8 @@
             state.promos = await promosRes.json();
           }
 
+          applyStaticChrome();
           renderFooter();
-          els.editionCountBadge.textContent = `총 ${state.prompts.length}편 아카이브`;
 
           const urlParams = new URLSearchParams(window.location.search);
           const requestedId = urlParams.get('id');
@@ -1692,15 +2207,12 @@
 
           if (initialEdition) {
             renderEdition(initialEdition, { updateUrl: false, scrollTop: false });
-          } else {
-            els.heroTitle.textContent = '아직 등록된 사유 에디션이 없습니다.';
           }
         } catch (err) {
           console.error('데이터 로드 오류:', err);
           renderFooter();
-          els.heroTitle.textContent = '에디션 데이터를 불러오지 못했습니다.';
-          els.promptText.textContent =
-            '잠시 후 새로고침하거나 로컬 웹 서버 환경(http://localhost)에서 실행해 주세요.';
+          els.heroTitle.textContent = t().loadErrorTitle;
+          els.promptText.textContent = t().loadErrorBody;
         }
       }
 

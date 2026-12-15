@@ -20,7 +20,27 @@
     "followUps": [
       "만약 앞으로 1년 동안 타인의 기대나 평가를 전혀 신경 쓰지 않아도 된다면, 내 하루의 일과는 구체적으로 어떻게 달라질까?",
       "내가 '시간이 없어서' 못 한다고 믿어왔던 일들 중, 사실은 두려움 때문에 미뤄왔던 진짜 가치 있는 일은 무엇인가?"
-    ]
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Is the Pace of My Life Truly Mine?",
+      "thinker": "Henry David Thoreau",
+      "book": "Walden",
+      "year": "1854",
+      "prompt": "What unnecessary baggage am I carrying every day just to keep pace with everyone else? Strip away everything that isn't truly essential from my life, and break down what remains at the core—what actually belongs to me.",
+      "storyHeadline": "Voluntary Simplicity and Reclaiming Time in a Cabin in the Woods",
+      "storyQuote": "It is not enough to be industrious; so are the ants. What are we industrious about?",
+      "storyParagraphs": [
+        "In the summer of 1845, Harvard-educated Henry David Thoreau picked up a borrowed axe and built a small wooden cabin beside Walden Pond near Concord, Massachusetts. For two years and two months, he lived largely off his own hands in a deliberate experiment to step off the speedometer of industrial society.",
+        "Railroads were cutting through the countryside and factory clocks were beginning to dictate human hours. Thoreau warned that in trading simplicity for convenience, people were mortgaging their most irreplaceable asset—time itself—and practiced 'voluntary simplicity' to see what remained when external noise fell silent.",
+        "Walden is far more than a nature diary; it is an existential manifesto for reclaiming the native tempo of one's soul from the endless loop of performative productivity and consumption. Most of what weighs us down, Thoreau argues, are counterfeit necessities borrowed from other people's eyes."
+      ],
+      "whyItWorks": "An AI has no stake in keeping up appearances or conforming to hustle culture, making it an unusually clear mirror for metacognition. Borrowing Thoreau's lens helps you cleanly separate choices made out of genuine desire from burdens carried only for the crowd.",
+      "followUps": [
+        "If no one could judge or applaud my choices for the next twelve months, how would my daily routine concretely change?",
+        "Among the things I claim I 'don't have time for,' which ones am I actually postponing out of quiet fear?"
+      ]
+    }
   },
   {
     "id": "day-1-freud",
@@ -43,7 +63,27 @@
     "followUps": [
       "더 깊이 들어갈 수 있을 것 같아. 아무것도 숨기지 말고 내가 가장 회피하는 두려움이 뭔지 말해 줘.",
       "방금 짚어 준 패턴이 내 일상에서 언제 가장 자주 작동하는지 구체적인 장면 2가지만 그려 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "Polished Self-Sabotage: The Unconscious Behind Rationalization",
+      "thinker": "Sigmund Freud",
+      "book": "The Psychopathology of Everyday Life & The Interpretation of Dreams",
+      "year": "1901 / 1904",
+      "prompt": "Based on our conversations so far, if I am sabotaging myself in a remarkably polished, reasonable-sounding way without realizing it, how am I doing it? Point out the patterns I disguise as 'prudence' or 'realistic judgment' that are actually driven by fear.",
+      "storyHeadline": "Why Was Freud So Obsessed with Tiny Slips of the Tongue?",
+      "storyQuote": "Small slips and sudden forgetting are rarely accidents; they are honest confessions slipping past the mind's censor.",
+      "storyParagraphs": [
+        "Fresh off opening the door to the unconscious in The Interpretation of Dreams (1899), Sigmund Freud turned his gaze away from grand nightmares and toward ordinary daily life. Published as an essay in 1901 and a book in 1904, The Psychopathology of Everyday Life gave the world what we now call the 'Freudian slip.'",
+        "Freud relentlessly collected stories of forgotten names, misplaced keys, and awkward verbal blunders from both his acquaintances and his own life. Because the examples were vivid and disarmingly relatable, the book was translated into twelve languages during his lifetime and carried psychoanalysis into popular culture.",
+        "Behind our most articulate excuses, Freud argued, live hidden desires and anxieties—and when we refuse to face them directly, they quietly surface as small mishaps or subtle ways we trip ourselves up."
+      ],
+      "whyItWorks": "Obvious self-destruction is easy to spot, whereas sabotage wearing the suit of 'caution, ethics, and common sense' flies under the radar. Asking AI to name your 'polished' excuses cuts straight past generic pep talks into sharp pattern recognition.",
+      "followUps": [
+        "Go deeper—without softening the blow, what is the core fear I seem most determined to avoid?",
+        "Sketch two concrete everyday scenes where this exact rationalization pattern is most likely running in my life."
+      ]
+    }
   },
   {
     "id": "day-2-jung",
@@ -66,7 +106,27 @@
     "followUps": [
       "그 그림자가 사실은 나를 보호하기 위해 어떤 역할을 해 왔다고 볼 수 있을까?",
       "내 안의 황금 그림자를 이번 주에 아주 작게라도 꺼내 쓸 수 있는 행동 하나를 제안해 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "The Traits I Can't Stand in Others: Dissecting the Shadow",
+      "thinker": "Carl Gustav Jung",
+      "book": "Shadow Work & Projection Theory",
+      "year": "Analytical Psychology",
+      "prompt": "I genuinely cannot stand [a specific trait in others that irritates or angers me]. Through Carl Jung's shadow psychology, analyze how this trait might also live within me and why I learned to suppress it. At the same time, infer what 'golden shadow'—an unlived strength or talent—I might secretly envy in others.",
+      "storyHeadline": "The Person Who Drives You Crazy Is Often a Mirror of What You Locked Away",
+      "storyQuote": "Everything that irritates us about others can lead us to an understanding of ourselves.",
+      "storyParagraphs": [
+        "Carl Jung coined the term 'Shadow' for the parts of ourselves we locked into the basement of the unconscious while growing up—traits labeled 'too selfish,' 'too loud,' or 'unacceptable' by family and society.",
+        "What makes the Shadow uncanny is 'projection.' Unable to see the disowned piece inside ourselves, we experience an outsized flash of irritation or moral outrage whenever we encounter someone else displaying that exact quality.",
+        "Even more striking is Jung's 'Golden Shadow.' The basement doesn't hold only flaws; it also holds radiant capacities—creativity, audacity, joy, or ambition—we buried after being told not to stand out or dream too big."
+      ],
+      "whyItWorks": "Examining our flaws head-on triggers defensiveness, whereas using 'people who annoy me' and 'people I secretly envy' as raw material lowers the guard and unlocks surprisingly accurate self-insight.",
+      "followUps": [
+        "How might that hidden shadow have originally served to protect me or keep me safe?",
+        "Suggest one small, low-stakes action this week to let a piece of my golden shadow out into the daylight."
+      ]
+    }
   },
   {
     "id": "day-3-nietzsche",
@@ -89,7 +149,27 @@
     "followUps": [
       "내가 영원히 반복해도 좋다고 느낄 삶을 만들기 위해, 지금 당장 덜어내야 할 습관 1가지는 뭘까?",
       "니체라면 지금 내 고민을 듣고 어떤 뼈 있는 경구(아포리즘) 한 줄을 남겼을까?"
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "The Demon's Eternal Recurrence: What If You Lived This Exact Life Forever?",
+      "thinker": "Friedrich Nietzsche",
+      "book": "The Gay Science",
+      "year": "1882 / 1887",
+      "prompt": "Act as the demon in Nietzsche's 'eternal recurrence' and speak to me directly. If I had to relive my current habits, anxieties, and daily choices down to the tiniest detail—unchanged, for all eternity—which moments would make me gnash my teeth in despair, and which scenes would make me cry out, 'I would live this forever'?",
+      "storyHeadline": "A Demon's Question in the Loneliest Hour of the Night",
+      "storyQuote": "If this life had to return to you countless times with nothing new in it, would you curse the demon or call him a god?",
+      "storyParagraphs": [
+        "In The Gay Science (first published in 1882, expanded in 1887), Friedrich Nietzsche introduced the haunting thought experiment that would become the beating heart of Thus Spoke Zarathustra.",
+        "In your loneliest solitude, a demon steals into the room and whispers: 'This life as you now live it—every ache, every joy, every sigh, every spider and every shaft of moonlight between the trees—will return to you in the exact same sequence, forever.'",
+        "Nietzsche didn't offer this as a physics theory about the universe; he meant it as the heaviest possible scale on which to weigh how fully you affirm your own existence—a philosophical litmus test that exposes every habit you quietly regret."
+      ],
+      "whyItWorks": "Vague prompts like 'How should I live?' invite vague answers. Setting the extreme condition of infinite repetition forces your real priorities—and what you want to change right now—into crisp focus.",
+      "followUps": [
+        "To make this a life I could genuinely affirm forever, what is the single habit I need to drop immediately?",
+        "If Nietzsche heard my current dilemma tonight, what one-line aphorism would he leave on my desk?"
+      ]
+    }
   },
   {
     "id": "day-4-aurelius",
@@ -112,7 +192,27 @@
     "followUps": [
       "내가 지금 통제할 수 없는 일에 에너지를 쏟고 있는 부분이 있다면 콕 집어 줘.",
       "오늘 밤 내 개인 수첩에 적어 둘 단 한 문장의 다짐을 만들어 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "Notes from an Army Tent: Stripping Off the Social Mask",
+      "thinker": "Marcus Aurelius",
+      "book": "Meditations (Ta eis heauton)",
+      "year": "c. 170 AD / First printed 1558",
+      "prompt": "Look closely at my voice, my identity, and the problems I keep circling. Separate the thoughts that come from my true nature from the 'social mask' shaped by my job, status, or expectations. If Marcus Aurelius sat at my desk tonight to write a private note meant for my eyes only, what counsel would he leave?",
+      "storyHeadline": "The Roman Emperor's Secret Notebook Meant for an Audience of One",
+      "storyQuote": "Take care that you are not turned into a Caesar, that you are not dyed with this dye.",
+      "storyParagraphs": [
+        "Around 170 AD, inside freezing army tents along the Danube frontier, the most powerful man in the Roman Empire wrote short reflections in Greek each night. The manuscript had no title; later copyists simply called it Ta eis heauton—'To Himself.'",
+        "Marcus Aurelius never intended a single line for publication. His private notebook went virtually unmentioned for nearly two centuries after his death, surviving almost by miracle until its first printed edition in 1558.",
+        "Written amid plague, war, and betrayal to keep absolute power, flattery, and anger from corroding his character, those nightly entries remain one of the most unvarnished mirrors of self-examination ever put on paper."
+      ],
+      "whyItWorks": "Dropping the 'impressive self' performed for others and stepping into the 'unseen self' inside a quiet tent prompts the AI to look past surface polish and name your real inner tension.",
+      "followUps": [
+        "Where am I currently pouring energy into outcomes I cannot actually control?",
+        "Write a single grounding sentence I can keep in my private notebook tonight."
+      ]
+    }
   },
   {
     "id": "day-5-schopenhauer",
@@ -135,7 +235,27 @@
     "followUps": [
       "내가 타인에게 너무 가까이 다가갔다가 가시에 찔리는 전형적인 패턴을 짚어 줘.",
       "내면의 온기를 스스로 채울 수 있는 나만의 고독 루틴을 제안해 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "Porcupines, Not Hedgehogs: Who I Am Alone vs. With Others",
+      "thinker": "Arthur Schopenhauer & Sigmund Freud",
+      "book": "Parerga and Paralipomena",
+      "year": "1851 / 1921",
+      "prompt": "I notice I behave differently when I am alone ([how I am alone]) versus when I am with people ([how I am with others]). Through Schopenhauer's porcupine parable, analyze the emotional cost I am paying to maintain the right distance from others—and separate healthy courtesy from the exhausting mask I force myself to wear.",
+      "storyHeadline": "Not Hedgehogs After All: The Secret Behind the Porcupine on Freud's Desk",
+      "storyQuote": "Driven together by the cold, they prick each other with quills; driven apart, they freeze—until they discover the polite distance in between.",
+      "storyParagraphs": [
+        "The famous fable we usually call the 'hedgehog's dilemma' was written by Arthur Schopenhauer in 1851 in Parerga and Paralipomena. In the original German, however, the creatures weren't cute little hedgehogs—they were porcupines (Stachelschweine), armed with long, sharp quills.",
+        "The person who turned this parable into psychological lore was Sigmund Freud. In a 1921 footnote in Group Psychology and the Analysis of the Ego, Freud cited Schopenhauer's passage directly to capture the ambivalence of human intimacy.",
+        "Freud loved the metaphor so deeply that he kept a small metal porcupine figurine on his desk—still on display at the Freud Museum in London—and joked before sailing to America in 1909 that he was going 'to see some wild porcupines and give a few lectures.'"
+      ],
+      "whyItWorks": "Framing social exhaustion as 'internal warmth and optimal distance' rather than 'something is wrong with my personality' creates instant objectivity and compassion.",
+      "followUps": [
+        "Point out my classic pattern of getting too close to others only to end up hurt by the quills.",
+        "Propose a personal solitude ritual that helps me generate my own warmth before stepping back into the world."
+      ]
+    }
   },
   {
     "id": "day-6-socrates",
@@ -158,7 +278,27 @@
     "followUps": [
       "내 마지막 답변 속에 숨어 있는 암묵적인 전제(가정)가 무엇인지 짚어 줘.",
       "만약 그 전제가 정반대라면 내 선택은 어떻게 달라질까?"
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "An AI That Refuses to Answer: The 6-Step Socratic Midwife",
+      "thinker": "Socrates & Plato",
+      "book": "Theaetetus — Maieutics (The Art of Midwifery)",
+      "year": "Ancient Greece",
+      "prompt": "From now on, act like Socrates. The belief or dilemma I'm wrestling with is: \"[my belief or dilemma]\". Do not offer conclusions or advice first. Ask me exactly one probing question at a time—six questions total—to expose hidden gaps in my assumptions. Only after hearing all six answers should you synthesize the core truth using my own words.",
+      "storyHeadline": "I Teach Nothing; I Only Help Souls Give Birth",
+      "storyQuote": "Questioning is not pouring wisdom into an empty vessel; it is the midwife's hand helping truth already conceived come into the light.",
+      "storyParagraphs": [
+        "In Plato's dialogue Theaetetus, Socrates compares his method of conversation to 'maieutics'—midwifery. Just as a midwife does not give birth herself but helps the mother deliver safely, Socrates claimed he held no ready-made doctrine and instead drew out ideas already germinating inside his listener.",
+        "Starting from whatever common sense the other person took for granted, he asked relentless follow-up questions. The moment a contradiction surfaced, the illusion of certainty fell away—marking the true beginning of wisdom.",
+        "When you forbid an AI from handing out tidy conclusions and instruct it to ask one question at a time, it transforms into the most patient Socratic sparring partner you will ever meet."
+      ],
+      "whyItWorks": "Left to default settings, AI dumps long lists of generic advice. Restricting it to 'withhold answers and ask one question per turn' shifts the real breakthrough into the moments you pause to type your own reply.",
+      "followUps": [
+        "What unspoken assumption is hiding beneath my last answer?",
+        "If the exact opposite of that assumption were true, how would my decision change?"
+      ]
+    }
   },
   {
     "id": "day-7-camus",
@@ -181,7 +321,27 @@
     "followUps": [
       "내가 굴리고 있는 그 바위 중에서, 사실은 남이 얹어 놓은 바위가 있다면 무엇일까?",
       "이 반복을 억지로 끝내려 하기보다, 내 방식으로 즐기며 다룰 수 있는 관점 전환을 제안해 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "Pushing the Same Boulder: Recurring Loops in My Life",
+      "thinker": "Albert Camus",
+      "book": "The Myth of Sisyphus",
+      "year": "1942",
+      "prompt": "Looking across our conversations so far, what seems to be the 'Sisyphus boulder' of my life—the recurring theme, friction, or lesson that keeps rolling back down? Tell me what I appear to be trying to learn inside that loop, and what mindset I need to either break the pattern or embrace it with dignity.",
+      "storyHeadline": "The Chilling Opening Line of a 119-Page Wartime Essay",
+      "storyQuote": "Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy.",
+      "storyParagraphs": [
+        "Published in occupied France in 1942, Albert Camus's 119-page essay The Myth of Sisyphus brushed past academic jargon and walked straight up to a single, arresting opening question.",
+        "By 'the absurd,' Camus did not simply mean that life feels weird. He meant the head-on collision between two mismatched realities: the human heart endlessly demanding meaning, and an indifferent universe offering only silence.",
+        "Through Sisyphus—condemned to push a boulder up a mountain only to watch it roll back down forever—Camus forged a vision of revolt and freedom: choosing to author your own meaning even when no neat final answer exists."
+      ],
+      "whyItWorks": "Instead of treating recurring burnout or repeated struggles as personal failure, viewing them as 'the central motif my life keeps handing back to me' opens a much wider horizon.",
+      "followUps": [
+        "Among the boulders I keep pushing uphill, which one was actually placed on my shoulders by someone else?",
+        "Rather than forcing this cycle to end overnight, suggest a shift in perspective that lets me handle it with quiet mastery."
+      ]
+    }
   },
   {
     "id": "day-8-frankl",
@@ -204,7 +364,27 @@
     "followUps": [
       "내가 그 진실을 인정했을 때 가장 두려운 최악의 시나리오는 무엇이고, 실제로 일어날 확률은 얼마나 될까?",
       "오늘 하루 안에 실행할 수 있는 가장 작은 첫걸음 하나만 정해 줘."
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "The Truth I Pretend Not to Know & the Existential Vacuum",
+      "thinker": "Viktor E. Frankl",
+      "book": "Man's Search for Meaning",
+      "year": "1946",
+      "prompt": "Looking at my current situation ([a decision I've been postponing or a vague sense of emptiness]), what is the truth I already know deep down yet keep pretending not to see? Amid an 'existential vacuum' where neither instinct nor convention tells me what to do, what question is life asking me right now?",
+      "storyHeadline": "The Psychiatrist Who Wrote the Answer Inside Auschwitz",
+      "storyQuote": "No instinct tells him what he has to do, and no tradition tells him what he ought to do—soon he will not even know what he wishes to do.",
+      "storyParagraphs": [
+        "In 1942—the very year Camus published The Myth of Sisyphus—young Viennese neurologist and psychiatrist Viktor Frankl was deported to Auschwitz, where he lost his parents and brother.",
+        "Just eleven months after liberation, in 1946, Frankl published the German edition of Man's Search for Meaning, bearing witness to how human dignity and purpose survive even the bleakest extremity.",
+        "He diagnosed modern listlessness as an 'existential vacuum' and inverted the usual question by 180 degrees: we are not the ones asking life for its meaning; life is questioning us every hour, and only our concrete actions can answer."
+      ],
+      "whyItWorks": "The phrase 'the truth I pretend not to know' cuts straight through self-deception. Most of the time we aren't lacking answers—we avoid naming them because once we admit the truth, we have to act.",
+      "followUps": [
+        "If I finally admit that truth, what worst-case scenario am I most afraid of—and how likely is it really?",
+        "Name the smallest concrete first step I can take before today ends."
+      ]
+    }
   },
   {
     "id": "day-9-campbell",
@@ -227,7 +407,27 @@
     "followUps": [
       "내 이야기에 등장하는 '스승(멘토)' 역할과 '내면의 악당' 역할을 각각 캐릭터로 묘사해 줘.",
       "만약 내가 다른 시대나 다른 나라에서 태어났다면 어떤 직업을 가진 인물이 되었을까?"
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "Myself as a Novel's Protagonist: What Act Am I In?",
+      "thinker": "Joseph Campbell",
+      "book": "The Hero with a Thousand Faces",
+      "year": "1949",
+      "prompt": "If I were the protagonist of a long novel, what would my core dilemma, recurring inner conflict, and overarching character arc look like? Seen through Joseph Campbell's Hero's Journey, which stage am I standing in right now, and what threshold or trial lies directly ahead?",
+      "storyHeadline": "The 1949 Classic of Comparative Mythology That Helped Shape Star Wars",
+      "storyQuote": "Across cultures, myths wear different masks—yet underneath they sing one shared journey of inner transformation.",
+      "storyParagraphs": [
+        "In his 1949 landmark The Hero with a Thousand Faces, scholar Joseph Campbell compared myths and legends from around the world and revealed a shared archetypal arc beneath them all: Departure into adventure, Initiation through ordeal, and Return transformed.",
+        "Its influence spilled far beyond university libraries into modern cinema. Filmmaker George Lucas famously credited Campbell's monomyth with giving Star Wars its emotional backbone.",
+        "Stepping out of first-person overwhelm to read your life as a third-person narrative turns present confusion from a dead end into a necessary crossing before the next act."
+      ],
+      "whyItWorks": "Moving a heavy problem onto the creative lens of fiction and myth dissolves emotional tunnel vision, yielding insights that are both playful and startlingly accurate.",
+      "followUps": [
+        "Cast the 'Mentor' figure and the 'Inner Antagonist' in my story as vivid characters.",
+        "If I had been born in another century or another country, what kind of role or craft would this protagonist have pursued?"
+      ]
+    }
   },
   {
     "id": "day-10-arendt",
@@ -250,6 +450,26 @@
     "followUps": [
       "방금 토론에서 내가 은근히 편들고 싶었던 쪽은 어느 쪽인 것 같아? 그 이유는?",
       "10년 뒤의 내가 이 토론을 지켜보고 있다면 두 자아에게 어떤 한마디를 던질까?"
-    ]
+    ],
+    "en": {
+      "editionLabel": "Archive",
+      "title": "The Two-in-One Debate Inside My Mind",
+      "thinker": "Hannah Arendt",
+      "book": "The Life of the Mind",
+      "year": "Political Philosophy",
+      "prompt": "Borrow Hannah Arendt's concept of the 'two-in-one' to examine my dilemma ([my dilemma]). Write a candid, unscripted debate between the two selves inside me—the part that craves safety and realism, and the part that hungers for freedom and meaning. End with a third path both sides can genuinely live with.",
+      "storyHeadline": "To Think Is to Hold a Quiet Dialogue with Yourself",
+      "storyQuote": "In true solitude I am not alone; I am two-in-one, keeping company with myself.",
+      "storyParagraphs": [
+        "One of the sharpest political thinkers of the twentieth century, Hannah Arendt drew a vital line between loneliness and solitude. Loneliness is feeling abandoned in an empty room; solitude is the rich state where you become your own truest conversation partner.",
+        "In The Life of the Mind and earlier essays, Arendt argued that genuine thinking is always a silent dialogue between 'me and myself.' Only someone who can face that inner partner refuses thoughtless conformity and keeps the capacity for independent judgment.",
+        "Putting tangled inner doubts on a stage as two distinct voices makes it unmistakably clear which side truly speaks for you."
+      ],
+      "whyItWorks": "Instead of forcing a messy inner conflict into a premature one-line answer, giving both voices the floor reveals what you genuinely fear and what you truly want.",
+      "followUps": [
+        "Which side of that debate did I secretly catch myself rooting for, and why?",
+        "If my future self ten years from now watched this debate, what single sentence would they say to both voices?"
+      ]
+    }
   }
 ]

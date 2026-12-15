@@ -1,6 +1,6 @@
 {
-  "_guide": "이 파일만 수정하면 index.html 코드를 고치지 않고도 Story&Record 브랜드 안내·문의 링크·캠페인 문구를 바로 교체할 수 있습니다.",
-  "version": "1.2",
+  "_guide": "이 파일만 수정하면 index.html 코드를 고치지 않고도 Story&Record 브랜드 안내·문의 링크·캠페인 문구(한/영)를 바로 교체할 수 있습니다.",
+  "version": "1.3",
   "updatedAt": "2026-12-15",
   "post_copy": {
     "active": true,
@@ -15,7 +15,14 @@
       "campaign": "sr_official_landing"
     },
     "secondaryCtaText": "카카오톡 빠른 문의",
-    "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat"
+    "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat",
+    "en": {
+      "disclosureLabel": "Story&Record Original",
+      "headline": "Prompt copied! Ready to bring deeper AI thinking to your team or workflow?",
+      "description": "Paste it into ChatGPT or Gemini right away. Story&Record designs custom AI literacy workshops, brand IP systems, and automated AI OS workflows.",
+      "ctaText": "Visit Story&Record",
+      "secondaryCtaText": "Quick KakaoTalk Chat"
+    }
   },
   "edition_colophon": [
     {
@@ -30,7 +37,15 @@
       "ctaText": "프로젝트 의뢰서 작성하기",
       "ctaUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform",
       "secondaryCtaText": "카카오톡 1:1 상담",
-      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat"
+      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat",
+      "en": {
+        "disclosureLabel": "Story&Record Original",
+        "eyebrow": "AI OS & Automated Publishing",
+        "headline": "Every morning at 6:00 AM KST, this journal researches, writes, and publishes autonomously",
+        "description": "From prompt architecture to zero-touch AI content and workflow systems, Story&Record builds tailored AI OS pipelines for studios and businesses.",
+        "ctaText": "Submit Project Inquiry",
+        "secondaryCtaText": "1:1 KakaoTalk Chat"
+      }
     },
     {
       "id": "sr-thinking-workshop",
@@ -44,7 +59,15 @@
       "ctaText": "프로젝트 의뢰서 작성하기",
       "ctaUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform",
       "secondaryCtaText": "카카오톡 1:1 상담",
-      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat"
+      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat",
+      "en": {
+        "disclosureLabel": "Story&Record Original",
+        "eyebrow": "AI Literacy & Leadership Workshops",
+        "headline": "In the age of AI, the real edge isn't clicking tools—it's asking sharper questions",
+        "description": "Story&Record leads humanities-grounded AI workshops and executive sessions that help teams move beyond surface answers.",
+        "ctaText": "Submit Project Inquiry",
+        "secondaryCtaText": "1:1 KakaoTalk Chat"
+      }
     },
     {
       "id": "sr-brand-default",
@@ -58,7 +81,15 @@
       "ctaText": "프로젝트 의뢰서 작성하기",
       "ctaUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform",
       "secondaryCtaText": "카카오톡 1:1 상담",
-      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat"
+      "secondaryCtaUrl": "https://pf.kakao.com/_gxcZaX/chat",
+      "en": {
+        "disclosureLabel": "Story&Record Original",
+        "eyebrow": "Built by Story&Record",
+        "headline": "Blending character IP storytelling with autonomous AI publishing systems",
+        "description": "Open for AI workshops, AI OS consulting, and creative brand IP collaborations.",
+        "ctaText": "Submit Project Inquiry",
+        "secondaryCtaText": "1:1 KakaoTalk Chat"
+      }
     }
   ],
   "footer_hub": {
@@ -82,6 +113,28 @@
         "label": "Jay Kim 디지털 명함",
         "url": "https://jay-web-card.pages.dev/"
       }
-    ]
+    ],
+    "en": {
+      "brandName": "Story&Record",
+      "tagline": "A creative studio weaving philosophy into character IP and building autonomous AI media systems.",
+      "links": [
+        {
+          "label": "Story&Record Official Site",
+          "url": "https://www.storyandrecord.com"
+        },
+        {
+          "label": "Project Inquiry Form",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSeaeDOgcvQsjfDiaXq8ITtU8uZ0XBjdVh0ux5jBOMxhDs1cYw/viewform"
+        },
+        {
+          "label": "KakaoTalk 1:1 Chat",
+          "url": "https://pf.kakao.com/_gxcZaX/chat"
+        },
+        {
+          "label": "Jay Kim Digital Card",
+          "url": "https://jay-web-card.pages.dev/"
+        }
+      ]
+    }
   }
 }

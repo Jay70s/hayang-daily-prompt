@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-매일 새로운 철학·심리 AI 프롬프트와 원전 비하인드 스토리를 생성해
+매일 새로운 철학·심리 AI 프롬프트와 원전 비하인드 스토리를 한·영(KO/EN) 동시 생성해
 data/prompts.json 맨 앞에 누적하고, SNS 배포 초안(data/social_drafts/)을
 함께 저장하는 자동화 스크립트입니다.
 외부 패키지 없이 Python 표준 라이브러리만 사용합니다.
@@ -45,10 +45,9 @@ def strip_json_fence(raw_text: str) -> str:
     return cleaned.strip()
 
 
-def validate_entry(entry: dict) -> dict:
-    """생성된 에디션 JSON의 필수 필드와 배열 타입을 검증합니다."""
+def validate_edition_block(block: dict, prefix: str = "") -> None:
+    """한국어 또는 영문 에디션 블록의 필수 문자열 및 배열 필드를 검증합니다."""
     required_strings = [
-        "category",
         "title",
         "thinker",
         "book",
@@ -59,18 +58,34 @@ def validate_entry(entry: dict) -> dict:
         "whyItWorks",
     ]
     for key in required_strings:
-        val = entry.get(key)
+        val = block.get(key)
         if not isinstance(val, str) or not val.strip():
-            raise ValueError(f"생성된 JSON에 필수 문자열 필드 누락 또는 빈 값: {key}")
+            raise ValueError(f"생성된 JSON에 필수 문자열 필드 누락 또는 빈 값: {prefix}{key}")
 
     for list_key in ("storyParagraphs", "followUps"):
-        items = entry.get(list_key)
+        items = block.get(list_key)
         if (
             not isinstance(items, list)
             or len(items) < 2
             or any(not isinstance(item, str) or not item.strip() for item in items)
         ):
-            raise ValueError(f"생성된 JSON의 배열 필드 형식 오류(최소 2개 문장 필요): {list_key}")
+            raise ValueError(
+                f"생성된 JSON의 배열 필드 형식 오류(최소 2개 문장 필요): {prefix}{list_key}"
+            )
+
+
+def validate_entry(entry: dict) -> dict:
+    """생성된 한·영 에디션 JSON 전체 구조를 검증합니다."""
+    cat = entry.get("category")
+    if not isinstance(cat, str) or not cat.strip():
+        raise ValueError("생성된 JSON에 category 누락")
+
+    validate_edition_block(entry)
+
+    en_block = entry.get("en")
+    if not isinstance(en_block, dict):
+        raise ValueError("생성된 JSON에 영문(en) 객체가 누락되었습니다.")
+    validate_edition_block(en_block, prefix="en.")
 
     if entry["category"] not in VALID_CATEGORIES:
         entry["category"] = "philosophy"
@@ -79,7 +94,7 @@ def validate_entry(entry: dict) -> dict:
 
 
 def call_gemini(existing_prompts: list, today_str: str) -> dict:
-    """Gemini API를 호출해 중복 없는 새 에디션(및 선택적 SNS 초안)을 생성합니다."""
+    """Gemini API를 호출해 중복 없는 한·영 새 에디션(및 선택적 SNS 초안)을 생성합니다."""
     if not API_KEY:
         raise RuntimeError("GEMINI_API_KEY 환경 변수가 설정되지 않았습니다.")
 
@@ -91,13 +106,14 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
     used_list_text = "\n".join(f"- {item}" for item in used_thinkers) if used_thinkers else "- (없음)"
 
     system_prompt = (
-        "당신은 '사유하는 하양이' 웹 매거진의 수석 에디터입니다. "
+        "당신은 '사유하는 하양이 (Thinking Hayang)' 웹 매거진의 수석 한·영 에디터입니다. "
         "매일 독자에게 AI(ChatGPT/Gemini 등)에게 던져볼 수 있는 심오하고 재미있는 자기 성찰 프롬프트 1개와, "
-        "그 질문에 영감을 준 실존 철학자·심리학자·작가 및 실제 저서의 정확한 비하인드 스토리를 큐레이션합니다. "
+        "그 질문에 영감을 준 실존 철학자·심리학자·작가 및 실제 저서의 정확한 비하인드 스토리를 한국어와 영어 두 언어로 큐레이션합니다. "
+        "영문판(en)은 단순 번역투가 아니라 The Daily Stoic이나 The Marginalian 같은 영미권 고급 인문 저널 문체로 원어민이 읽기에 완전히 자연스럽게 작성하세요. "
         "반드시 실존하는 인물과 실제 출간된 저서·연도만 사용하며, 거짓 일화를 지어내지 마세요."
     )
 
-    user_prompt = f"""오늘 날짜({today_str})의 새로운 에디션 1편을 JSON 객체로 생성해 주세요.
+    user_prompt = f"""오늘 날짜({today_str})의 새로운 에디션 1편을 한·영 동시 JSON 객체로 생성해 주세요.
 
 [이미 다룬 사상가/주제 — 절대 중복 금지]
 {used_list_text}
@@ -105,7 +121,7 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
 [요구 조건]
 1. 위 목록과 겹치지 않는 새로운 철학자·심리학자·사상가·문학가와 실제 저서를 선정하세요.
 2. category는 반드시 다음 4개 중 하나여야 합니다: "psychology", "philosophy", "socratic", "narrative"
-3. prompt는 사용자가 복사해 AI에게 바로 붙여 넣을 수 있는 자연스럽고 몰입감 있는 한국어 프롬프트(2~4문장)로 작성하세요.
+3. 한국어 본문과 영문("en") 본문 모두 각각 자연스럽고 몰입감 있게 작성하세요. (영문은 번역투 금지, 영어권 원어민 인문 에세이 톤)
 4. storyParagraphs는 흥미롭고 사실에 기반한 비하인드 스토리 3문단(문자열 배열)으로 작성하세요.
 5. followUps는 답변을 더 깊게 파고드는 2차 꼬리 질문 2개(문자열 배열)로 작성하세요.
 6. socialDrafts에는 오늘 에디션을 알릴 스레드 3타래 요약(threads)과 링크드인 B2B 사고 리더십 포스트 초안(linkedin)을 함께 담아 주세요.
@@ -117,12 +133,24 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
   "thinker": "인물 한국어 이름 (영문 이름)",
   "book": "『실제 저서명』",
   "year": "출간 연도 또는 시대",
-  "prompt": "AI에게 바로 붙여 넣는 심오한 프롬프트",
-  "storyHeadline": "비하인드 스토리 소제목",
+  "prompt": "AI에게 바로 붙여 넣는 심오한 한국어 프롬프트(2~4문장)",
+  "storyHeadline": "비하인드 스토리 한국어 소제목",
   "storyQuote": "핵심 통찰을 담은 짧은 인용/요약 한 문장",
   "storyParagraphs": ["문단 1", "문단 2", "문단 3"],
   "whyItWorks": "이 프롬프트가 왜 잘 먹히는지 하양이의 사유 포인트 1~2문장",
   "followUps": ["꼬리 질문 1", "꼬리 질문 2"],
+  "en": {{
+    "title": "Compelling, idiomatic English editorial title",
+    "thinker": "Thinker Name in English",
+    "book": "Original or Standard English Book Title",
+    "year": "Year or Era (e.g., 1901 / 1904)",
+    "prompt": "Natural, incisive English self-reflection prompt ready to paste into an AI (2-4 sentences)",
+    "storyHeadline": "Engaging English subheadline for the backstory",
+    "storyQuote": "One crisp insight or quote in natural English",
+    "storyParagraphs": ["Paragraph 1", "Paragraph 2", "Paragraph 3"],
+    "whyItWorks": "1-2 natural English sentences explaining why this prompt unlocks deeper insight",
+    "followUps": ["Follow-up question 1", "Follow-up question 2"]
+  }},
   "socialDrafts": {{
     "threads": "스레드 3타래 초안 (줄바꿈으로 구분)",
     "linkedin": "링크드인용 B2B 인사이트 초안 (본문만, 링크는 첫 댓글 안내 포함)"
@@ -229,7 +257,7 @@ def save_social_draft(edition: dict, social_drafts: dict, today_str: str) -> Non
 
 
 def main():
-    """메인 실행 함수: 오늘 에디션 생성 및 prompts.json 맨 앞 누적."""
+    """메인 실행 함수: 오늘 한·영 에디션 생성 및 prompts.json 맨 앞 누적."""
     today_str = get_kst_today()
     prompts = load_prompts()
 
@@ -239,12 +267,15 @@ def main():
 
     new_item = call_gemini(prompts, today_str)
 
-    # 기존 '오늘의 에디션' 라벨을 '아카이브'로 전환합니다.
+    # 기존 '오늘의 에디션' 라벨을 한국어·영문 모두 '아카이브 / Archive'로 전환합니다.
     for p in prompts:
         if p.get("editionLabel") == "오늘의 에디션":
             p["editionLabel"] = "아카이브"
+        if isinstance(p.get("en"), dict) and p["en"].get("editionLabel") == "Today's Edition":
+            p["en"]["editionLabel"] = "Archive"
 
     slug_num = len(prompts) + 1
+    en_data = new_item["en"]
     full_entry = {
         "id": f"edition-{slug_num}-{today_str.replace('.', '')}",
         "date": today_str,
@@ -260,6 +291,19 @@ def main():
         "storyParagraphs": new_item["storyParagraphs"],
         "whyItWorks": new_item["whyItWorks"],
         "followUps": new_item["followUps"],
+        "en": {
+            "editionLabel": "Today's Edition",
+            "title": en_data["title"],
+            "thinker": en_data["thinker"],
+            "book": en_data["book"],
+            "year": str(en_data["year"]),
+            "prompt": en_data["prompt"],
+            "storyHeadline": en_data["storyHeadline"],
+            "storyQuote": en_data["storyQuote"],
+            "storyParagraphs": en_data["storyParagraphs"],
+            "whyItWorks": en_data["whyItWorks"],
+            "followUps": en_data["followUps"],
+        },
     }
 
     prompts.insert(0, full_entry)
@@ -268,7 +312,7 @@ def main():
         json.dump(prompts, f, ensure_ascii=False, indent=2)
 
     save_social_draft(full_entry, new_item.get("socialDrafts"), today_str)
-    print(f"[OK] 새 에디션 추가 완료 ({today_str}): {full_entry['title']} ({full_entry['thinker']})")
+    print(f"[OK] 새 한·영 에디션 추가 완료 ({today_str}): {full_entry['title']} / {full_entry['en']['title']}")
 
 
 if __name__ == "__main__":
