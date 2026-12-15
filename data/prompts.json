@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-12-20261216",
+    "date": "2026.12.16",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "타인의 시선이라는 거대한 가면에 짓눌릴 때: 에리히 프롬이 던지는 해방의 문장",
+    "thinker": "에리히 프롬 (Erich Fromm)",
+    "book": "『소유냐 존재냐 (To Have or to Be?)』",
+    "year": "1976년",
+    "prompt": "내가 '소유'하는 것(학위, 지위, 관계, 재산)이 사라져도 오직 '존재' 자체만으로 온전하다고 느낄 수 있는 영역은 내 삶에서 어디입니까? 내가 타인의 인정을 받기 위해 필사적으로 수집해 온 자격증 같은 페르소나는 무엇이며, 그것을 내려놓았을 때 마주하게 되는 진짜 나의 맨얼굴을 묘사해 주세요.",
+    "storyHeadline": "풍요 속의 영적 굶주림을 진단한 인본주의 심리학자의 경고",
+    "storyQuote": "우리는 더 많이 소유하기 위해 존재의 에너지를 탕진하고, 결국 우리가 소유한 것들에게 거꾸로 지배당한다.",
+    "storyParagraphs": [
+      "20세기 중반, 망명 지식인이자 정신분석학자인 에리히 프롬은 현대 인류가 전례 없는 물질적 풍요와 자유를 누리면서도 동시에 극심한 무력감과 실존적 불안에 시달리는 모순을 포착했습니다. 그는 저서 『소유냐 존재냐』를 통해 현대 사회가 인간을 '소유 양식(Mode of Having)'에 갇히게 만들었다고 진단했습니다. 이 양식 속에서 인간은 자신의 지식, 재산, 명성, 심지어 인간관계마저도 '소유물'로 여기며, 이를 잃을까 두려워 평생을 방어적으로 살아갑니다.",
+      "프롬은 우리가 타인의 인정이나 사회적 타이틀을 수집하는 데 삶의 에너지를 소모할수록, 정작 내면의 살아있는 경험과 자발성은 메말라간다고 경고했습니다. 그는 소유를 넘어선 '존재 양식(Mode of Being)'으로의 전환을 제안했습니다. 존재 양식은 외부의 평가나 성과에 의존하지 않고, 지금 이 순간 자신의 내면에서 우러나오는 능동적인 활동과 진정한 교감에 몰입하는 태도를 뜻합니다.",
+      "1976년 출간된 이 책은 자본주의 고도화 속에서 정체성을 잃어버린 현대인들에게 깊은 충격을 주었습니다. 프롬의 통찰은 단순히 물건을 아끼라는 검소함의 메시지가 아닙니다. 그것은 '내가 무엇을 가졌는가'가 아니라 '내가 어떤 사람으로 살아가고 있는가'라는 질문을 통해, 타인의 시선이라는 거대한 감옥에서 우리를 해방시키는 급진적인 실존적 처방전입니다."
+    ],
+    "whyItWorks": "AI는 객관적 지표와 성과를 바탕으로 우리를 평가하는 데 익숙합니다. 이 프롬프트는 AI에게 '소유'의 데이터를 일시 소거하게 만들고, 당신의 '존재' 그 자체를 언어화하도록 강제함으로써 타인의 가치관에서 벗어나 독립된 자아를 마주하게 돕습니다.",
+    "followUps": [
+      "내가 '소유'해야만 안심이 되는 대상이나 타이틀을 하나만 골라, 그것이 내 삶에서 사라진다면 내 정체성의 어떤 부분이 가장 먼저 무너질 것 같은가?",
+      "타인의 평가나 사회적 보상과 상관없이, 오직 내 안의 '존재적 기쁨'만으로 완전히 충만했던 최근의 순간은 언제인가?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "When Drowning in the Eyes of Others: Erich Fromm's Radical Prescription for Liberation",
+      "thinker": "Erich Fromm",
+      "book": "『To Have or to Be?』",
+      "year": "1976",
+      "prompt": "Where in your life do you feel completely whole based solely on your 'being,' even if all your 'havings'—titles, status, relationships, and assets—were stripped away? What are the credentials or personas you desperately collect for external validation, and what does your raw, unclothed self look like when you set them down?",
+      "storyHeadline": "The Humanist Psychoanalyst Who Diagnosed Spiritual Starvation Amid Material Abundance",
+      "storyQuote": "We exhaust the energy of our being in order to have more, and in the end, we are dominated by the very things we own.",
+      "storyParagraphs": [
+        "In the mid-20th century, psychoanalyst and exiled thinker Erich Fromm identified a profound paradox: while modern humanity enjoyed unprecedented material wealth and political freedom, it simultaneously suffered from an overwhelming sense of powerlessness and existential dread. In his landmark book To Have or to Be?, Fromm argued that modern society forces individuals into a 'mode of having.' In this mode, people treat their knowledge, status, reputation, and even relationships as possessions, living in perpetual anxiety of losing them.",
+        "Fromm warned that the more energy we expend accumulating social recognition and titles, the more our inner vitality and spontaneity wither away. He proposed a shift toward the 'mode of being,' which relies not on external evaluations or achievements, but on active engagement, genuine connection, and the spontaneous expression of one's inner capacities in the present moment.",
+        "Published in 1976, this book delivered a sobering awakening to individuals losing their identity amidst hyper-capitalism. Fromm’s insight is not a mere call for material frugality; it is a radical existential prescription that liberates us from the grand prison of other people's expectations by shifting the core question from 'What do I own?' to 'Who am I actually becoming?'"
+      ],
+      "whyItWorks": "AI is inherently optimized to evaluate us based on metrics and achievements. This prompt instructs the AI to bypass your data of 'having' and articulate the raw data of your 'being,' helping you break free from external value systems and reclaim an independent self.",
+      "followUps": [
+        "Pick a single title or possession that provides you with a false sense of security; if it vanished tomorrow, which part of your identity would collapse first?",
+        "When was the last time you experienced a moment of purely existential joy—completely divorced from external rewards or social praise?"
+      ]
+    }
+  },
+  {
     "id": "edition-11-20261215",
     "date": "2026.12.15",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "내 인생의 속도는 진짜 나의 것인가",
     "thinker": "헨리 데이비드 소로 (Henry David Thoreau)",
@@ -22,7 +65,7 @@
       "내가 '시간이 없어서' 못 한다고 믿어왔던 일들 중, 사실은 두려움 때문에 미뤄왔던 진짜 가치 있는 일은 무엇인가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Is the Pace of My Life Truly Mine?",
       "thinker": "Henry David Thoreau",
       "book": "Walden",
