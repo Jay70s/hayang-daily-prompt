@@ -11,7 +11,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="사유하는 하양이" />
   <meta property="og:title" content="사유하는 하양이 — 매일 아침 6시, 나를 읽는 철학·심리 AI 프롬프트" />
-  <meta property="og:description" content="원클릭 복사 프롬프트, 솔직함 부스터, 철학·심리 원전 비하인드 스토리와 나만의 사유 노트까지." />
+  <meta property="og:description" content="원클릭 복사 프롬프트, 솔직함 부스터, 철학·심리 원전 비하인드 스토리까지." />
   <meta property="og:url" content="https://prompt.storyandrecord.com/" />
   <meta property="og:image" content="https://prompt.storyandrecord.com/images/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -683,62 +683,6 @@
       word-break: keep-all;
     }
 
-    /* 사유 노트 */
-    .note-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-
-    .note-count-pill {
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--bg-warm-tint);
-      color: var(--ink-secondary);
-    }
-
-    .note-textarea {
-      width: 100%;
-      min-height: 132px;
-      padding: 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-strong);
-      background: var(--bg-paper);
-      color: var(--ink-primary);
-      font-size: 0.94rem;
-      line-height: 1.6;
-      resize: vertical;
-    }
-
-    .note-textarea:focus {
-      outline: 2px solid rgba(30, 58, 95, 0.22);
-      border-color: var(--accent-navy);
-    }
-
-    .note-footer-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .note-status {
-      font-size: 0.82rem;
-      color: var(--ink-muted);
-    }
-
-    .note-status.is-saved {
-      color: var(--success);
-      font-weight: 600;
-    }
-
     /* 우측 사이드바: 아카이브 검색 */
     .archive-card {
       position: sticky;
@@ -869,14 +813,6 @@
       margin: 0;
       font-size: 0.8rem;
       color: var(--ink-secondary);
-    }
-
-    .note-dot {
-      display: inline-block;
-      margin-left: 6px;
-      font-size: 0.74rem;
-      color: var(--accent-terracotta);
-      font-weight: 700;
     }
 
     .empty-state {
@@ -1142,33 +1078,6 @@
           <p class="colophon-desc" id="colophon-desc"></p>
           <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="colophon-cta"></a>
         </section>
-
-        <!-- 4. 나의 사유 노트 (브라우저 localStorage 저장) -->
-        <section class="card" id="note-section" aria-labelledby="note-heading">
-          <div class="note-header">
-            <div>
-              <p class="section-eyebrow">Personal Reflection Note</p>
-              <h2 class="section-heading" id="note-heading" style="margin-bottom: 0;">나의 사유 노트</h2>
-            </div>
-            <span class="note-count-pill" id="saved-notes-count">저장된 기록 0편</span>
-          </div>
-          <p style="margin: 0 0 12px; font-size: 0.86rem; color: var(--ink-muted);">
-            AI와 나눈 대화 중 남기고 싶은 문장이나 내 생각을 적어 두세요. 현재 브라우저에 안전하게 자동 저장됩니다.
-          </p>
-          <textarea
-            id="reflection-note-input"
-            class="note-textarea"
-            placeholder="오늘 이 질문이 건드린 내 마음이나, 당장 실행해 볼 작은 다짐을 기록해 보세요..."
-            aria-label="나의 사유 노트 입력란"
-          ></textarea>
-          <div class="note-footer-bar">
-            <span class="note-status" id="note-save-status">작성한 노트가 없습니다</span>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-              <button type="button" class="btn btn-primary" id="save-note-btn">사유 노트 저장</button>
-              <button type="button" class="btn btn-ghost" id="export-note-btn">마크다운(.md) 복사</button>
-            </div>
-          </div>
-        </section>
       </div>
 
       <!-- 우측: 아카이브 검색 및 목록 -->
@@ -1210,8 +1119,7 @@
           캐릭터 IP에 철학을 담고, AI 시스템으로 매일의 사유를 자동화하는 크리에이티브 스튜디오
         </p>
         <p class="footer-disclaimer">
-          본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.<br />
-          사유 노트는 사용자의 현재 기기 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다.
+          본 서비스는 인문학적 자기 성찰 도구이며, 의학적·심리치료적 진단이나 상담을 대체하지 않습니다.
         </p>
       </div>
       <div class="footer-links" id="footer-links"></div>
@@ -1235,8 +1143,6 @@
       // 솔직함 부스터 토글 활성화 시 프롬프트 뒤에 덧붙이는 직설 피드백 지시문
       const HONESTY_BOOSTER_TEXT =
         '\n\n[솔직함 부스터]\n지금부터 내 체면이나 기분을 맞추기 위한 막연한 위로는 빼고 말해 줘. 내가 미화하거나 회피하고 있는 맹점을 정확하게 짚어 주되, 비난이 아니라 한 단계 성장할 수 있는 날카롭고 따뜻한 통찰로 답해 줘.';
-
-      const NOTES_STORAGE_KEY = 'hayang_notes_v1';
 
       // 기본 내장 프로모션(data/promos.json 로드 실패 시 안전 폴백)
       const DEFAULT_PROMOS = {
@@ -1278,8 +1184,7 @@
         currentEdition: null,
         selectedCategory: 'all',
         searchQuery: '',
-        boosterOn: false,
-        notes: {}
+        boosterOn: false
       };
 
       // DOM 요소 참조
@@ -1313,11 +1218,6 @@
         colophonHeadline: document.getElementById('colophon-headline'),
         colophonDesc: document.getElementById('colophon-desc'),
         colophonCta: document.getElementById('colophon-cta'),
-        noteInput: document.getElementById('reflection-note-input'),
-        saveNoteBtn: document.getElementById('save-note-btn'),
-        exportNoteBtn: document.getElementById('export-note-btn'),
-        noteSaveStatus: document.getElementById('note-save-status'),
-        savedNotesCount: document.getElementById('saved-notes-count'),
         archiveSearch: document.getElementById('archive-search'),
         searchClearBtn: document.getElementById('search-clear-btn'),
         filterChips: document.querySelectorAll('.filter-chip'),
@@ -1330,7 +1230,6 @@
       };
 
       let toastTimer = null;
-      let autosaveTimer = null;
 
       function showToast(message) {
         els.toastPopup.textContent = message;
@@ -1366,32 +1265,6 @@
         }
         document.body.removeChild(textarea);
         return ok;
-      }
-
-      function loadNotesFromStorage() {
-        try {
-          const raw = localStorage.getItem(NOTES_STORAGE_KEY);
-          state.notes = raw ? JSON.parse(raw) : {};
-        } catch (e) {
-          state.notes = {};
-        }
-        updateSavedNotesCounter();
-      }
-
-      function persistNotes() {
-        try {
-          localStorage.setItem(NOTES_STORAGE_KEY, JSON.stringify(state.notes));
-        } catch (e) {
-          showToast('브라우저 저장 공간 오류로 노트를 저장하지 못했습니다.');
-        }
-        updateSavedNotesCounter();
-      }
-
-      function updateSavedNotesCounter() {
-        const count = Object.values(state.notes).filter(
-          (item) => item && typeof item.text === 'string' && item.text.trim().length > 0
-        ).length;
-        els.savedNotesCount.textContent = `저장된 기록 ${count}편`;
       }
 
       // URL에 UTM 파라미터 및 에디션 출처를 자연스럽게 추가합니다.
@@ -1564,17 +1437,6 @@
         // 콜로폰 브랜드 슬롯 업데이트
         renderColophon(edition);
 
-        // 현재 에디션 사유 노트 복원
-        const saved = state.notes[edition.id];
-        els.noteInput.value = saved && saved.text ? saved.text : '';
-        if (saved && saved.updatedAt) {
-          els.noteSaveStatus.textContent = `마지막 저장: ${saved.updatedAt}`;
-          els.noteSaveStatus.classList.add('is-saved');
-        } else {
-          els.noteSaveStatus.textContent = '작성한 노트가 없습니다';
-          els.noteSaveStatus.classList.remove('is-saved');
-        }
-
         // URL 딥링크 반영
         if (opts.updateUrl) {
           const url = new URL(window.location.href);
@@ -1638,14 +1500,7 @@
           leftMeta.textContent = `${item.date} · ${CATEGORY_LABELS[item.category] || item.category}`;
 
           const rightMeta = document.createElement('span');
-          const hasNote = state.notes[item.id] && state.notes[item.id].text && state.notes[item.id].text.trim().length > 0;
           rightMeta.textContent = item.editionLabel === '오늘의 에디션' ? 'TODAY' : '';
-          if (hasNote) {
-            const noteBadge = document.createElement('span');
-            noteBadge.className = 'note-dot';
-            noteBadge.textContent = '✎ 메모';
-            rightMeta.appendChild(noteBadge);
-          }
 
           meta.appendChild(leftMeta);
           meta.appendChild(rightMeta);
@@ -1668,40 +1523,6 @@
 
           els.archiveList.appendChild(btn);
         });
-      }
-
-      function saveCurrentNote(showFeedback) {
-        if (!state.currentEdition) return;
-        const text = els.noteInput.value;
-        const now = new Date();
-        const timestamp = now.toLocaleString('ko-KR', {
-          year: 'numeric',
-          month: '2-digit',
-          day: '2-digit',
-          hour: '2-digit',
-          minute: '2-digit'
-        });
-
-        if (text.trim().length === 0) {
-          delete state.notes[state.currentEdition.id];
-          els.noteSaveStatus.textContent = '작성한 노트가 없습니다';
-          els.noteSaveStatus.classList.remove('is-saved');
-        } else {
-          state.notes[state.currentEdition.id] = {
-            title: state.currentEdition.title,
-            date: state.currentEdition.date,
-            text: text,
-            updatedAt: timestamp
-          };
-          els.noteSaveStatus.textContent = `마지막 저장: ${timestamp}`;
-          els.noteSaveStatus.classList.add('is-saved');
-        }
-
-        persistNotes();
-        renderArchiveList();
-        if (showFeedback) {
-          showToast('나의 사유 노트가 저장되었습니다.');
-        }
       }
 
       function showPostCopyOffer() {
@@ -1751,42 +1572,6 @@
           showToast('이 에디션의 고유 링크가 복사되었습니다.');
         });
 
-        // 사유 노트 저장 버튼 & 입력 자동 저장
-        els.saveNoteBtn.addEventListener('click', () => {
-          clearTimeout(autosaveTimer);
-          saveCurrentNote(true);
-        });
-
-        els.noteInput.addEventListener('input', () => {
-          els.noteSaveStatus.textContent = '입력 중...';
-          els.noteSaveStatus.classList.remove('is-saved');
-          clearTimeout(autosaveTimer);
-          autosaveTimer = setTimeout(() => {
-            saveCurrentNote(false);
-          }, 700);
-        });
-
-        // 마크다운 복사
-        els.exportNoteBtn.addEventListener('click', async () => {
-          if (!state.currentEdition) return;
-          const noteBody = els.noteInput.value.trim() || '(아직 작성한 노트가 없습니다)';
-          const md = [
-            `# ${state.currentEdition.title}`,
-            `- 날짜: ${state.currentEdition.date}`,
-            `- 사상가/저서: ${state.currentEdition.thinker} / ${state.currentEdition.book}`,
-            '',
-            '## 오늘의 프롬프트',
-            getActivePromptText(),
-            '',
-            '## 나의 사유 노트',
-            noteBody,
-            '',
-            `출처: https://prompt.storyandrecord.com/?id=${state.currentEdition.id}`
-          ].join('\n');
-          await copyTextToClipboard(md);
-          showToast('노트가 마크다운(.md) 형식으로 복사되었습니다.');
-        });
-
         // 아카이브 검색
         els.archiveSearch.addEventListener('input', (e) => {
           state.searchQuery = e.target.value;
@@ -1813,7 +1598,6 @@
       }
 
       async function init() {
-        loadNotesFromStorage();
         bindEvents();
 
         try {
