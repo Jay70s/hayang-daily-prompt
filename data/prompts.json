@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-13-20261217",
+    "date": "2026.12.17",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "우리의 삶을 지배하는 보이지 않는 리듬, 에로스와 타나토스",
+    "thinker": "지그문트 프로이트 (Sigmund Freud)",
+    "book": "『쾌락원칙의 피어(Beyond the Pleasure Principle)』",
+    "year": "1920",
+    "prompt": "내가 무의식적으로 삶을 건설하려는 '에로스(Eros)'의 추동과, 모든 긴장을 해소하고 정지상태로 돌아가려는 파괴적·회귀적 '타나토스(Thanatos)'의 충동 사이에서 어느 한쪽으로 치우쳐 있는지 내 최근의 말버릇과 반복 행동을 바탕으로 분석해 줘. 특히 내가 무언가를 지나치게 집착해 쌓아 올리거나, 반대로 은근히 파괴하고 포기하고 싶어 하는 순간들이 각각 어느 충동에서 비롯된 것인지 심층적으로 진단해 줄 수 있을까?",
+    "storyHeadline": "제1차 세계대전의 참상 속에서 인간 본성의 가장 어두운 심연을 응시하다",
+    "storyQuote": "모든 생명은 결국 원초적 무기물 상태로 돌아가려는 관성을 지니고 있다.",
+    "storyParagraphs": [
+      "1920년 출간된 지그문트 프로이트의 『쾌락원칙의 피어(Beyond the Pleasure Principle)』는 그의 평생에 걸친 정신분석 이론에서 가장 거대한 전환점을 이룬 저작입니다. 당시 60대였던 프로이트는 제1차 세계대전의 참혹한 비극을 목격했고, 참전 용사들이 겪는 반복적인 전쟁 트라우마와 죽음의 공포를 치료하는 과정에서 깊은 지적 충격을 받았습니다.",
+      "이전까지 프로이트의 정신분석학은 인간이 오직 쾌락을 추구하고 고통을 피하려는 '쾌락원칙'에 의해 지배된다고 보았습니다. 그러나 전쟁의 참상 속에서 환자들이 고통스러운 기억을 끊임없이 악몽으로 재현하며 스스로를 다시 궁지로 몰아넣는 기이한 반복 강박(Repetition Compulsion)을 발견하면서, 그는 쾌락원칙만으로는 인간을 설명할 수 없음을 깨달았습니다.",
+      "이에 그는 인간의 마음속에 생명을 창조하고 연결하려는 본능인 '에로스'와 함께, 모든 생물학적 긴장을 완전히 소멸시키고 무기물의 안정된 상태로 돌아가려는 근원적 파괴 충동인 '타나토스(죽음 본능)'가 대립하고 있다는 대담한 가설을 내놓았습니다. 이 책은 인간이 왜 종종 스스로를 파괴하거나 파멸로 이끄는 선택을 무의식적으로 반복하는지에 대한 가장 도발적이고 심오한 학술적 해답입니다."
+    ],
+    "whyItWorks": "AI는 방대한 데이터베이스 속에서 우리의 반복 습관과 말버릇에 숨겨진 파괴적 회귀 충동(타나토스)과 건설적 욕망(에로스)의 줄다리기를 냉철하게 포착해, 자기 파괴적 패턴의 원인을 거울처럼 비춰줍니다.",
+    "followUps": [
+      "내가 '안전하다'고 느끼며 반복하는 일상이 실제로는 타나토스의 무기력한 회귀는 아닌가?",
+      "내 안의 에로스를 다시 활성화하기 위해 오늘 당장 깨부수어야 할 고착화된 루틴은 무엇인가?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "The Invisible Rhythms Governing Our Lives: Eros and Thanatos",
+      "thinker": "Sigmund Freud",
+      "book": "\"Beyond the Pleasure Principle\"",
+      "year": "1920",
+      "prompt": "Analyze my recent verbal habits and repetitive behaviors to determine whether I am currently leaning more toward Eros—the drive to build and connect—or Thanatos—the destructive, regressive impulse to dissolve all tension and return to inertia. Specifically, diagnose whether my obsessive efforts to construct certain areas of my life, or conversely, my subtle urges toward self-sabotage and surrender, stem from these foundational drives.",
+      "storyHeadline": "Staring into the Abyss of Human Nature Amid the Ruins of World War I",
+      "storyQuote": "All living matter yearns to return to the quiet, inorganic peace of non-existence.",
+      "storyParagraphs": [
+        "Published in 1920, Sigmund Freud’s 'Beyond the Pleasure Principle' marked a monumental turning point in his psychoanalytic framework. In his sixties at the time, Freud bore witness to the cataclysmic horrors of World War I and was deeply unsettled by the recurring war neuroses and traumatic nightmares plaguing returning soldiers.",
+        "Until then, psychoanalysis posited that human behavior was primarily governed by the 'pleasure principle'—the relentless pursuit of pleasure and avoidance of pain. However, observing how traumatized patients compulsively re-enacted painful memories through nightmares, seemingly driving themselves back into torment, forced Freud to realize that the pleasure principle alone was insufficient.",
+        "This led him to formulate the provocative hypothesis of a primal dualism: alongside 'Eros,' the life instinct driving creation and connection, exists 'Thanatos,' the death instinct, an inherent drive pushing all living organisms to shed tension and revert to a state of inanimate stillness. This seminal work remains the definitive exploration of why humans unconsciously gravitate toward self-destruction and repetition."
+      ],
+      "whyItWorks": "An AI acts as an objective mirror, tracing the subterranean tug-of-war between your creative aspirations and self-sabotaging regressions hidden deep within everyday habits.",
+      "followUps": [
+        "Is the daily routine I label as 'safe' actually a manifestation of Thanatos's drive toward stagnation?",
+        "What deeply entrenched habit must I disrupt today to re-ignite my inner Eros?"
+      ]
+    }
+  },
+  {
     "id": "edition-12-20261216",
     "date": "2026.12.16",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "타인의 시선이라는 거대한 가면에 짓눌릴 때: 에리히 프롬이 던지는 해방의 문장",
     "thinker": "에리히 프롬 (Erich Fromm)",
@@ -22,7 +65,7 @@
       "타인의 평가나 사회적 보상과 상관없이, 오직 내 안의 '존재적 기쁨'만으로 완전히 충만했던 최근의 순간은 언제인가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "When Drowning in the Eyes of Others: Erich Fromm's Radical Prescription for Liberation",
       "thinker": "Erich Fromm",
       "book": "『To Have or to Be?』",
