@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-15-20261219",
+    "date": "2026.12.19",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "우리의 불안은 어디서 오는가: 몽테뉴가 건네는 고요한 지혜",
+    "thinker": "미셸 드 몽테뉴 (Michel de Montaigne)",
+    "book": "『수상록 (Essais)』",
+    "year": "1580",
+    "prompt": "오늘 내가 가장 집착하고 두려워하는 실패나 걱정은 무엇인가요? AI인 당신이 보기에, 이 두려움이 실제 내 삶의 존립을 위협하기보다는 '타인의 시선'이나 '상상 속의 과장'에서 기인한 것인지 철저히 해부해 주세요. 내가 통제할 수 없는 외부의 변수와 내가 책임져야 할 실존적 선택을 명확히 분리하여 짚어 주십시오.",
+    "storyHeadline": "탑 속의 은둔자가 발견한 가장 위대한 영토",
+    "storyQuote": "“가장 위대한 것은 자기 자신일 줄 아는 것이다.”",
+    "storyParagraphs": [
+      "16세기 프랑스, 종교 전쟁과 흑사병의 광기가 온 유럽을 뒤흔들던 혼란의 시대였습니다. 가톨릭과 개신교 간의 참혹한 살육 속에서, 왕실의 고위 관료이자 법치가이던 미셸 드 몽테뉴는 서른여덟 살이라는 비교적 이른 나이에 공직 생활에 등을 돌립니다. 그는 가족의 영지로 돌아와 가문의 성 탑 꼭대기에 서재를 마련하고, 외부 세계와의 단절을 선언합니다.",
+      "그의 서재는 지붕의 광선이 비치는 천여 권의 책으로 둘러싸여 있었고, 대들보에는 인간의 헛된 확신을 경계하는 회의주의적 격언들이 새겨져 있었습니다. 몽테뉴는 거기서 세상의 거대 담론을 논하는 대신, 오직 자기 자신을 실험 대상으로 삼아 글을 쓰기 시작했습니다. 이것이 바로 인류 최초의 개인적 에세이인 『수상록』의 탄생 비화입니다.",
+      "그가 쓴 '에세(Essai)'라는 단어는 원래 '시험하다, 시도하다'라는 뜻의 동사였습니다. 몽테뉴는 완벽한 철학 체계를 세우려 한 것이 아니라, 매 순간 흔들리고 모순되며 죽음을 두려워하는 평범한 인간의 내면을 가식 없이 기록했습니다. 세상이 광기에 휩싸여 칼을 겨눌 때, 그는 자신의 마음속으로 걸어 들어가 가장 안전하고 깊은 자유의 영토를 개척해 낸 것입니다."
+    ],
+    "whyItWorks": "몽테뉴의 자기 관찰법은 타인의 평가나 사회적 소음에 가려진 '진짜 내면의 목소리'를 분리해 줍니다. AI를 거울 삼아 불안의 실체를 객관화함으로써, 통제 불가능한 외부 조건으로부터 마음의 주도권을 되찾게 돕습니다.",
+    "followUps": [
+      "내가 두려워하는 최악의 상황이 실제로 일어났을 때, 몽테뉴의 시각에서 그것은 정말 내 가치를 훼손하는 사건인가요?",
+      "타인의 기대라는 렌즈를 완전히 벗겨내고 볼 때, 지금 내 삶에서 진정으로 가치 있다고 느끼는 단 한 가지는 무엇인가요?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "The Anatomy of Anxiety: Michel de Montaigne's Quiet Wisdom",
+      "thinker": "Michel de Montaigne",
+      "book": "Essays (Essais)",
+      "year": "1580",
+      "prompt": "What is the failure or worry that consumes and frightens me the most today? From your perspective as an AI, dissect whether this anxiety genuinely threatens my existence or stems rather from the gaze of others and magnified imagination. Clearly distinguish between external variables beyond my control and the existential choices for which I am truly responsible.",
+      "storyHeadline": "The Tower Hermit Who Mapped the Self",
+      "storyQuote": "“The greatest thing in the world is to know how to belong to oneself.”",
+      "storyParagraphs": [
+        "In sixteenth-century France, religious wars and the shadow of the plague ravaged the continent. Amidst the brutal bloodshed between Catholics and Protestants, Michel de Montaigne—a high-ranking magistrate and courtier—turned his back on public life at the relatively young age of thirty-eight. He retreated to his family estate, locking himself away in the tower library of his château.",
+        "Surrounded by over a thousand books, with skeptical maxims carved into the wooden rafters to warn against human dogmatism, Montaigne refused to write grand philosophical treatises. Instead, he turned his pen upon the only subject he could truly examine: himself. This radical experiment in self-interrogation gave birth to the modern literary genre of the essay.",
+        "The word 'essai' originally meant 'an attempt' or 'a trial.' Montaigne was not building an infallible system of thought; rather, he was honestly chronicling the shifting, contradictory, and mortality-haunted textures of an ordinary human mind. While the world outside tore itself apart in ideological fury, Montaigne retreated inward, proving that the ultimate sanctuary is a mind willing to know its own flaws."
+      ],
+      "whyItWorks": "Montaigne's method of radical self-examination strips away social noise and the tyranny of external validation. By using the AI as an impartial mirror to objectify your anxieties, you reclaim sovereignty over your inner peace.",
+      "followUps": [
+        "If the worst-case scenario you fear were to actually unfold, would it truly diminish your inherent worth from Montaigne's perspective?",
+        "Once you strip away the lens of societal expectations, what is the single most authentic pursuit left in your life?"
+      ]
+    }
+  },
+  {
     "id": "edition-14-20261218",
     "date": "2026.12.18",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "타인의 고통을 내 모니터 앞에서 소비할 때, 우리는 어디로 가고 있는가",
     "thinker": "수전 손택 (Susan Sontag)",
@@ -22,7 +65,7 @@
       "타인의 고통을 소비하는 태도에서 벗어나, 일상에서 진정한 의미의 윤리적 실천이나 연대를 회복하기 위해 내가 취할 수 있는 구체적인 행동은 무엇인가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "When We Consume the Pain of Others Behind a Screen: Susan Sontag's Warning",
       "thinker": "Susan Sontag",
       "book": "“Regarding the Pain of Others”",
