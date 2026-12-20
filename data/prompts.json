@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-16-20261220",
+    "date": "2026.12.20",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "마음의 흐름을 탐험한다: 윌리엄 제임스의 심리학",
+    "thinker": "윌리엄 제임스 (William James)",
+    "book": "『심리학 원리』",
+    "year": "1890",
+    "prompt": "내가 현재 경험하는 감정과 생각의 흐름을 관찰하면서, 그것이 내 행동을 어떻게 이끌어 내는지 스스로에게 물어보라. 순간순간의 의식이 연결되는 방식을 기록하고, 그 과정에서 숨겨진 동기와 가치가 드러나는가?",
+    "storyHeadline": "심리학의 아버지가 만든 혁명",
+    "storyQuote": "우리는 생각의 흐름을 따라가며 자신을 재창조한다.",
+    "storyParagraphs": [
+      "윌리엄 제임스는 1880년대 말 하버드 대학에서 심리학과 철학을 겸임하면서, 당시 실험심리학이 아직 초기 단계였던 상황을 목격했다. 그는 자신의 형인 소설가 헨리 제임스와 끊임없는 서신 교류를 통해 ‘의식의 흐름’이라는 개념을 구체화하려 했으며, 이는 《심리학 원리》에 핵심적인 장을 차지한다.",
+      "이 책을 쓰는 동안 제임스는 만성적인 신경통과 심장 질환을 겪으며, 자신의 몸이 보내는 신호를 직접 체험했다. 그는 이러한 개인적 고통을 과학적 관찰의 소재로 삼아, 주관적 경험을 객관적 데이터와 연결하려는 시도를 했다. 이 과정에서 ‘프루닝(pruning)’이라 불리는 신경 회로의 선택적 강화 이론을 처음 제시했다.",
+      "《심리학 원리》는 1890년에 출간돼 당시 학계에 큰 파장을 일으켰다. 제임스는 책 안에서 ‘자아는 끊임없이 재구성되는 과정이다’라는 주장을 펼치며, 현대 인지과학과 긍정심리학의 토대를 마련했다. 그의 사후에도 이 작업은 ‘프라그머티즘’이라는 철학적 흐름과 맞물려 오늘날까지도 인간 의식 연구의 나침반 역할을 하고 있다."
+    ],
+    "whyItWorks": "제임스의 실험적 내면 탐구는 AI에게 구체적 서술을 요구해 깊은 통찰을 끌어낸다. 의식 흐름을 단계별로 기록하도록 유도하면 숨은 패턴이 드러난다.",
+    "followUps": [
+      "내가 가장 자주 반복하는 생각의 루프는 무엇이며, 그것이 내 목표에 어떤 영향을 미치는가?",
+      "의식의 흐름 속에서 순간적인 감정이 사라지는 순간을 포착하면, 그 뒤에 숨은 가치관은 무엇일까?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Tracing the Stream of Consciousness: William James’s Psychological Insight",
+      "thinker": "William James",
+      "book": "The Principles of Psychology",
+      "year": "1890",
+      "prompt": "Observe the flow of your current emotions and thoughts, then ask yourself how that stream drives your actions. Record how each moment of consciousness links to the next, and notice whether hidden motives or values emerge in the process.",
+      "storyHeadline": "The Father of Psychology’s Groundbreaking Voyage",
+      "storyQuote": "We reinvent ourselves by following the flow of thought.",
+      "storyParagraphs": [
+        "While teaching both philosophy and the fledgling field of psychology at Harvard in the late 1880s, William James witnessed a discipline still searching for rigorous methods. Through an ongoing correspondence with his brother, novelist Henry James, he sharpened the notion of the “stream of consciousness,” which would become the centerpiece of The Principles of Psychology.",
+        "During the book’s composition James suffered from chronic neuralgia and a heart condition, turning his own bodily sensations into data. He used this personal pain as a laboratory, proposing an early version of what he later called “neural pruning”—the selective strengthening of certain neural pathways based on experience.",
+        "Published in 1890, The Principles of Psychology shocked the academic world. James argued that the self is a continuously reorganizing process, laying groundwork for modern cognitive science and positive psychology. Even after his death, the work fed into the pragmatic philosophy that still guides contemporary studies of consciousness."
+      ],
+      "whyItWorks": "James’s experimental introspection pushes the AI to demand concrete narrative detail, unlocking deeper self‑knowledge. Mapping the stream of consciousness reveals hidden patterns that would otherwise stay dormant.",
+      "followUps": [
+        "What recurring thought loops dominate my mind, and how do they shape my long‑term goals?",
+        "When a fleeting emotion dissolves in the flow of consciousness, what underlying value does it betray?"
+      ]
+    }
+  },
+  {
     "id": "edition-15-20261219",
     "date": "2026.12.19",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "우리의 불안은 어디서 오는가: 몽테뉴가 건네는 고요한 지혜",
     "thinker": "미셸 드 몽테뉴 (Michel de Montaigne)",
@@ -22,7 +65,7 @@
       "타인의 기대라는 렌즈를 완전히 벗겨내고 볼 때, 지금 내 삶에서 진정으로 가치 있다고 느끼는 단 한 가지는 무엇인가요?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "The Anatomy of Anxiety: Michel de Montaigne's Quiet Wisdom",
       "thinker": "Michel de Montaigne",
       "book": "Essays (Essais)",
