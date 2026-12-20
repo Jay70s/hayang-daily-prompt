@@ -3,7 +3,8 @@
 매일 새로운 철학·심리 AI 프롬프트와 원전 비하인드 스토리를 한·영(KO/EN) 동시 생성해
 data/prompts.json 맨 앞에 누적하고, SNS 배포 초안(data/social_drafts/)을
 함께 저장하는 자동화 스크립트입니다.
-외부 패키지 없이 Python 표준 라이브러리만 사용합니다.
+Groq 무료 AI API(OpenAI 호환 엔드포인트)를 사용하며 외부 패키지 없이
+Python 표준 라이브러리만 사용합니다.
 """
 import datetime
 import json
@@ -15,12 +16,20 @@ import urllib.request
 
 DATA_PATH = os.path.join("data", "prompts.json")
 SOCIAL_DIR = os.path.join("data", "social_drafts")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
-API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+
+# Groq API 설정 (환경변수로 모델 교체 가능)
+GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions"
+API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
+PRIMARY_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b").strip()
+FALLBACK_MODELS = (
+    "openai/gpt-oss-120b",
+    "llama-3.3-70b-versatile",
+    "openai/gpt-oss-20b",
+)
 FORCE_GENERATE = os.environ.get("FORCE_GENERATE", "false").lower() == "true"
 
 VALID_CATEGORIES = {"psychology", "philosophy", "socratic", "narrative"}
-MAX_RETRIES = 3
+MAX_RETRIES_PER_MODEL = 2
 
 
 def get_kst_today() -> str:
@@ -37,12 +46,30 @@ def load_prompts() -> list:
         return json.load(f)
 
 
+def get_candidate_models() -> list:
+    """우선순위와 중복 제거를 적용한 Groq 호출 모델 목록을 반환합니다."""
+    ordered = []
+    for m in (PRIMARY_MODEL, *FALLBACK_MODELS):
+        if m and m not in ordered:
+            ordered.append(m)
+    return ordered
+
+
 def strip_json_fence(raw_text: str) -> str:
-    """모델 응답에 마크다운 코드 펜스가 포함된 경우 제거합니다."""
+    """추론 태그(<think>) 및 마크다운 코드 펜스를 제거하고 JSON 객체만 추출합니다."""
     cleaned = raw_text.strip()
+    # 추론 모델이 <think>...</think> 블록을 포함한 경우 제거합니다.
+    cleaned = re.sub(r"<think>.*?</think>", "", cleaned, flags=re.DOTALL | re.IGNORECASE).strip()
     cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned, flags=re.IGNORECASE)
-    cleaned = re.sub(r"\s*```$", "", cleaned)
-    return cleaned.strip()
+    cleaned = re.sub(r"\s*```$", "", cleaned).strip()
+
+    # 앞뒤 설명 문구가 섞여 있을 경우 가장 바깥쪽 JSON 객체를 추출합니다.
+    if not (cleaned.startswith("{") and cleaned.endswith("}")):
+        start = cleaned.find("{")
+        end = cleaned.rfind("}")
+        if start != -1 and end != -1 and end > start:
+            cleaned = cleaned[start : end + 1]
+    return cleaned
 
 
 def validate_edition_block(block: dict, prefix: str = "") -> None:
@@ -93,12 +120,8 @@ def validate_entry(entry: dict) -> dict:
     return entry
 
 
-def call_gemini(existing_prompts: list, today_str: str) -> dict:
-    """Gemini API를 호출해 중복 없는 한·영 새 에디션(및 선택적 SNS 초안)을 생성합니다."""
-    if not API_KEY:
-        raise RuntimeError("GEMINI_API_KEY 환경 변수가 설정되지 않았습니다.")
-
-    # 기존 최근 200편까지 중복 방지 목록에 포함합니다.
+def build_prompts(existing_prompts: list, today_str: str) -> tuple:
+    """중복 방지 목록을 반영한 시스템/사용자 프롬프트를 구성합니다."""
     used_thinkers = [
         f"{p.get('thinker', '')} - {p.get('book', '')} ({p.get('title', '')})"
         for p in existing_prompts[:200]
@@ -110,7 +133,8 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
         "매일 독자에게 AI(ChatGPT/Gemini 등)에게 던져볼 수 있는 심오하고 재미있는 자기 성찰 프롬프트 1개와, "
         "그 질문에 영감을 준 실존 철학자·심리학자·작가 및 실제 저서의 정확한 비하인드 스토리를 한국어와 영어 두 언어로 큐레이션합니다. "
         "영문판(en)은 단순 번역투가 아니라 The Daily Stoic이나 The Marginalian 같은 영미권 고급 인문 저널 문체로 원어민이 읽기에 완전히 자연스럽게 작성하세요. "
-        "반드시 실존하는 인물과 실제 출간된 저서·연도만 사용하며, 거짓 일화를 지어내지 마세요."
+        "반드시 실존하는 인물과 실제 출간된 저서·연도만 사용하며, 거짓 일화를 지어내지 마세요. "
+        "반드시 유효한 JSON 객체 하나만 출력하세요."
     )
 
     user_prompt = f"""오늘 날짜({today_str})의 새로운 에디션 1편을 한·영 동시 JSON 객체로 생성해 주세요.
@@ -157,58 +181,92 @@ def call_gemini(existing_prompts: list, today_str: str) -> dict:
   }}
 }}
 """
+    return system_prompt, user_prompt
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    payload = {
-        "system_instruction": {"parts": [{"text": system_prompt}]},
-        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-        "generationConfig": {
-            "responseMimeType": "application/json",
-        },
-    }
 
-    last_error = None
-    for attempt in range(1, MAX_RETRIES + 1):
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": API_KEY,
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
+def call_groq(existing_prompts: list, today_str: str) -> dict:
+    """Groq 무료 API를 호출해 중복 없는 한·영 새 에디션을 생성합니다. 실패 시 폴백 모델을 순차 시도합니다."""
+    if not API_KEY:
+        raise RuntimeError("GROQ_API_KEY 환경 변수가 설정되지 않았습니다.")
 
-            candidates = body.get("candidates") or []
-            if not candidates:
-                raise ValueError("Gemini 응답에 candidates가 비어 있습니다.")
+    system_prompt, user_prompt = build_prompts(existing_prompts, today_str)
+    models = get_candidate_models()
+    errors = []
 
-            parts = candidates[0].get("content", {}).get("parts") or []
-            text_parts = [part["text"] for part in parts if "text" in part and not part.get("thought")]
-            if not text_parts:
-                raise ValueError("Gemini 응답에 최종 텍스트가 없습니다.")
+    for model_name in models:
+        payload = {
+            "model": model_name,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "temperature": 0.65,
+            "max_completion_tokens": 8192,
+            "response_format": {"type": "json_object"},
+        }
 
-            raw_text = strip_json_fence("".join(text_parts))
-            entry = json.loads(raw_text)
-            return validate_entry(entry)
+        for attempt in range(1, MAX_RETRIES_PER_MODEL + 1):
+            req = urllib.request.Request(
+                GROQ_ENDPOINT,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {API_KEY}",
+                    # Cloudflare 기본 차단(HTTP 403)을 피하기 위해 명시적 User-Agent를 지정합니다.
+                    "User-Agent": "hayang-daily-prompt/1.0",
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
 
-        except urllib.error.HTTPError as e:
-            last_error = RuntimeError(f"Gemini API HTTP {e.code}")
-            # 429 또는 5xx 일시 오류인 경우에만 재시도합니다.
-            if e.code not in (429, 500, 502, 503, 504):
-                raise last_error from e
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as e:
-            last_error = e
+                choices = body.get("choices") or []
+                if not choices:
+                    raise ValueError(f"Groq 응답에 choices가 비어 있습니다 ({model_name}).")
 
-        if attempt < MAX_RETRIES:
-            wait_sec = 2 ** attempt
-            print(f"[RETRY {attempt}/{MAX_RETRIES}] {wait_sec}초 후 재시도합니다: {last_error}")
-            time.sleep(wait_sec)
+                content = choices[0].get("message", {}).get("content")
+                if not isinstance(content, str) or not content.strip():
+                    raise ValueError(f"Groq 응답에 content 텍스트가 없습니다 ({model_name}).")
 
-    raise RuntimeError(f"Gemini API 호출 최종 실패 ({MAX_RETRIES}회 시도): {last_error}")
+                raw_text = strip_json_fence(content)
+                entry = json.loads(raw_text)
+                validated = validate_entry(entry)
+                print(f"[OK] Groq 생성 성공 (모델: {model_name})")
+                return validated
+
+            except urllib.error.HTTPError as e:
+                # 인증/권한 오류는 키 문제이므로 다른 모델로 넘어가지 않고 즉시 중단합니다.
+                if e.code in (401, 403):
+                    raise RuntimeError(
+                        f"Groq API 인증 실패 (HTTP {e.code}). GROQ_API_KEY 시크릿을 확인해 주세요."
+                    ) from e
+
+                err_msg = f"{model_name} HTTP {e.code}"
+                errors.append(err_msg)
+                # 모델 미지원/파라미터 오류(400, 404)는 즉시 다음 폴백 모델로 전환합니다.
+                if e.code in (400, 404):
+                    print(f"[FALLBACK] {err_msg} — 다음 모델로 전환합니다.")
+                    break
+
+                if attempt < MAX_RETRIES_PER_MODEL:
+                    wait_sec = 2 ** attempt
+                    print(f"[RETRY {attempt}/{MAX_RETRIES_PER_MODEL}] {err_msg} — {wait_sec}초 후 재시도")
+                    time.sleep(wait_sec)
+                else:
+                    print(f"[FALLBACK] {err_msg} — 다음 모델로 전환합니다.")
+
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as e:
+                err_msg = f"{model_name} 오류: {e}"
+                errors.append(err_msg)
+                if attempt < MAX_RETRIES_PER_MODEL:
+                    wait_sec = 2 ** attempt
+                    print(f"[RETRY {attempt}/{MAX_RETRIES_PER_MODEL}] {err_msg} — {wait_sec}초 후 재시도")
+                    time.sleep(wait_sec)
+                else:
+                    print(f"[FALLBACK] {err_msg} — 다음 모델로 전환합니다.")
+
+    raise RuntimeError(f"모든 Groq 모델 호출 실패: {' | '.join(errors)}")
 
 
 def save_social_draft(edition: dict, social_drafts: dict, today_str: str) -> None:
@@ -265,7 +323,7 @@ def main():
         print(f"[SKIP] {today_str} 에디션이 이미 존재합니다.")
         return
 
-    new_item = call_gemini(prompts, today_str)
+    new_item = call_groq(prompts, today_str)
 
     # 기존 '오늘의 에디션' 라벨을 한국어·영문 모두 '아카이브 / Archive'로 전환합니다.
     for p in prompts:
