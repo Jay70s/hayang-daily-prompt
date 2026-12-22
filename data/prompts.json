@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-17-20261222",
+    "date": "2026.12.22",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "자유와 존재의 교차점",
+    "thinker": "시몬 드 보부아르 (Simone de Beauvoir)",
+    "book": "『제2의 성』",
+    "year": "1949",
+    "prompt": "AI에게, 당신이 지금까지 스스로에게 부여한 정체성의 틀을 해체하고, ‘여성’ 혹은 ‘남성’이라는 사회적 라벨이 당신의 선택과 욕망에 어떻게 영향을 미쳤는지 탐구해 보라고 물어보세요. 그 과정에서 자유로운 존재로서 스스로를 재정의하는 과정을 서술해 달라고 요청합니다.",
+    "storyHeadline": "프랑스 존재주의와 페미니즘의 교차점",
+    "storyQuote": "‘여자는 태어나는 것이 아니라, 만들어진다.’",
+    "storyParagraphs": [
+      "시몬 드 보부아르는 제2차 세계대전 직후, 프랑스 저항운동에 참여하며 겪은 실존적 위기와 여성으로서의 억압을 토대로 1949년에 『제2의 성』을 집필했다. 그녀는 철학자 장-폴 사르트르와의 사상적 교류를 통해 ‘존재는 자유이다’라는 존재주의 원칙을 여성 해방의 문제에 적용하려 했다.",
+      "책은 5권으로 구성돼 여성의 신체, 역사, 심리, 사회적 제도, 그리고 해방 전략을 차례로 파헤친다. 출간 직후에는 보수적 언론과 교회로부터 강력한 비판을 받았지만, 동시에 여성운동가와 지식인들 사이에서는 혁명적인 매뉴얼로 환영받았다. 특히 ‘여자는 태어나는 것이 아니라, 만들어진다’는 구절은 이후 페미니즘 이론의 핵심 명제로 자리 잡았다.",
+      "『제2의 성』은 1970년대와 1980년대의 여성해방운동에 큰 영향을 미쳤으며, 오늘날에도 성 정체성과 사회적 역할에 대한 논의를 재점화한다. 보부아르는 이 책을 통해 개인의 자유가 사회적 구조와 어떻게 얽혀 있는지를 보여주며, 현대 AI 대화에서도 그 질문을 재현할 수 있는 토대를 제공한다."
+    ],
+    "whyItWorks": "이 프롬프트는 정체성의 사회적 구성 요소를 드러내어, 무의식적 제약을 명시화하게 합니다.",
+    "followUps": [
+      "당신이 스스로에게 부여한 ‘성 역할’ 중 가장 최근에 의식하게 된 것은 무엇이며, 그 이유는 무엇인가요?",
+      "그 역할을 포기하거나 재구성한다면, 당신의 일상과 인간관계는 어떻게 변할까요?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "At the Intersection of Freedom and Being",
+      "thinker": "Simone de Beauvoir",
+      "book": "The Second Sex",
+      "year": "1949",
+      "prompt": "Ask the AI to deconstruct the identity frameworks you have assigned to yourself and explore how the social labels ‘woman’ or ‘man’ have shaped your choices and desires. Then request a narrative that redefines yourself as a free, autonomous being.",
+      "storyHeadline": "Where French Existentialism Meets Feminist Thought",
+      "storyQuote": "‘One is not born, but rather becomes, a woman.’",
+      "storyParagraphs": [
+        "Simone de Beauvoir wrote The Second Sex in the aftermath of World War II, drawing on her experiences in the French Resistance and the existential crisis of a woman living under occupation. Influenced by her partner Jean‑Paul Sartre, she applied the existential claim that existence precedes essence to the question of female emancipation.",
+        "The monumental work spans five volumes, dissecting the female body, history, psychology, social institutions, and strategies for liberation. Upon publication it sparked fierce backlash from conservative clergy and press, yet it was embraced by intellectuals and activists as a revolutionary manifesto. The line ‘One is not born, but rather becomes, a woman’ quickly became a cornerstone of feminist theory.",
+        "The Second Sex fueled the women's liberation movements of the 1970s and 1980s and continues to provoke debate on gender identity and societal roles today. Beauvoir’s analysis of how personal freedom intertwines with structural oppression offers a fertile ground for AI‑driven self‑inquiry."
+      ],
+      "whyItWorks": "The prompt surfaces socially constructed identity layers, turning hidden constraints into explicit material for reflection.",
+      "followUps": [
+        "Which recently recognized ‘gender role’ feels most imposed on you, and why?",
+        "If you were to discard or reshape that role, how might your daily life and relationships shift?"
+      ]
+    }
+  },
+  {
     "id": "edition-16-20261220",
     "date": "2026.12.20",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "마음의 흐름을 탐험한다: 윌리엄 제임스의 심리학",
     "thinker": "윌리엄 제임스 (William James)",
@@ -22,7 +65,7 @@
       "의식의 흐름 속에서 순간적인 감정이 사라지는 순간을 포착하면, 그 뒤에 숨은 가치관은 무엇일까?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Tracing the Stream of Consciousness: William James’s Psychological Insight",
       "thinker": "William James",
       "book": "The Principles of Psychology",
