@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-18-20261223",
+    "date": "2026.12.23",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "행복의 연약함, 운과 선택을 묻다",
+    "thinker": "마르타 누스바움 (Martha Nussbaum)",
+    "book": "『The Fragility of Goodness: Luck and Ethics in Greek Tragedy』",
+    "year": "2001",
+    "prompt": "내가 지금 겪는 어려움은 순수한 우연인가, 아니면 내 선택의 결과인가? 그리스 비극 속 인물들의 운명과 비교하면서, 운과 책임 사이에서 나의 도덕적 입장은 어디에 놓이는지 탐색해 보세요.",
+    "storyHeadline": "고대 비극과 현대 윤리의 교차점",
+    "storyQuote": "우리는 운명의 바람에 휘둘리지만, 그 바람을 어떻게 다루는지는 우리의 선택이다.",
+    "storyParagraphs": [
+      "마르타 누스바움은 시카고 대학교에서 고전문학과 철학을 겸비한 학자로, 아리스토텔레스의 윤리학과 그리스 비극에 대한 깊은 애정을 가지고 있었다. 그녀는 ‘도덕적 운(luck)’이라는 개념을 탐구하면서, 비극적 영웅들이 겪는 불가피한 고통과 인간의 책임 사이의 긴장을 연구했다.",
+      "『The Fragility of Goodness』는 1990년대 초반 그녀가 가르쳤던 강의와 논문을 토대로 집필되었다. 특히 9·11 테러 직후, 인간의 취약성과 사회적 연대에 대한 고민이 책의 서두에 반영되었으며, 아리스토텔레스가 말한 ‘phronesis(실천적 지혜)’와 현대 윤리학을 연결하는 새로운 프레임워크를 제시한다.",
+      "출간 이후 이 책은 윤리학, 정치철학, 문학비평 분야에서 폭넓은 호평을 받았고, 누스바움이 이후 ‘사랑의 지식(Love's Knowledge)’과 ‘시민성(Republic of Fathers)’ 등에서 지속적으로 다룬 ‘감정과 정의’ 논의의 토대가 되었다. 오늘날 리더십과 조직 문화에서도 ‘운과 선택’의 균형을 고민하는 실천적 지침으로 인용된다."
+    ],
+    "whyItWorks": "이 프롬프트는 운명과 선택을 동시에 탐색하게 하여, 독자가 자신의 도덕적 정체성을 재검토하도록 만든다.",
+    "followUps": [
+      "내가 통제할 수 없는 상황에서 어떤 가치관을 지키고 싶은가?",
+      "비극적 인물들의 결정을 내 삶에 적용한다면 어떤 변화가 일어날까?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "The Fragility of Goodness: When Luck Meets Choice",
+      "thinker": "Martha Nussbaum",
+      "book": "The Fragility of Goodness: Luck and Ethics in Greek Tragedy",
+      "year": "2001",
+      "prompt": "Am I confronting misfortune because of sheer chance, or as a consequence of my own decisions? By comparing my situation to the fates of characters in Greek tragedy, where do I locate my moral responsibility amid luck and choice?",
+      "storyHeadline": "Where Ancient Tragedy Meets Modern Ethics",
+      "storyQuote": "We may be tossed by the winds of fate, but how we set our sails is a matter of choice.",
+      "storyParagraphs": [
+        "Martha Nussbaum, a professor at the University of Chicago, has long combined classical literature with philosophy, cultivating a deep affection for Aristotle’s ethics and Greek tragedy. Her scholarly pursuit of ‘moral luck’ led her to examine the tension between the inevitable suffering of tragic heroes and human responsibility.",
+        "The Fragility of Goodness grew out of lectures and essays Nussbaum delivered in the early 1990s. In the wake of the September 11 attacks, her reflections on human vulnerability and social solidarity found their way into the book’s introduction, and she forged a new framework that links Aristotle’s notion of phronesis with contemporary moral theory.",
+        "Since its 2001 publication, the work has been praised across ethics, political philosophy, and literary criticism, becoming the foundation for Nussbaum’s later explorations of emotion and justice in books such as Love’s Knowledge and The Republic of Fathers. Today, leaders and organizational scholars cite it as a practical guide for balancing luck and agency."
+      ],
+      "whyItWorks": "The prompt forces you to juxtapose personal setbacks with timeless narratives, revealing hidden assumptions about responsibility and luck.",
+      "followUps": [
+        "What core values do I want to uphold when circumstances are beyond my control?",
+        "If I were to emulate the decisions of tragic heroes in my own life, what transformations might emerge?"
+      ]
+    }
+  },
+  {
     "id": "edition-17-20261222",
     "date": "2026.12.22",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "자유와 존재의 교차점",
     "thinker": "시몬 드 보부아르 (Simone de Beauvoir)",
@@ -22,7 +65,7 @@
       "그 역할을 포기하거나 재구성한다면, 당신의 일상과 인간관계는 어떻게 변할까요?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "At the Intersection of Freedom and Being",
       "thinker": "Simone de Beauvoir",
       "book": "The Second Sex",
