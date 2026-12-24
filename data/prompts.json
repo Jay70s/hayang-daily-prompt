@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-19-20261224",
+    "date": "2026.12.24",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "흐름 속에 숨은 나: 몰입 경험을 탐구하는 질문",
+    "thinker": "미하이 칙센트미하이 (Mihaly Csikszentmihalyi)",
+    "book": "『Flow: The Psychology of Optimal Experience』",
+    "year": "1990",
+    "prompt": "AI에게, 당신이 최근 완전히 몰입(‘흐름’)을 경험한 순간을 구체적으로 서술하도록 요청하세요. 그때의 시간 감각, 감정, 신체적 느낌을 자세히 적고, 그 경험이 당신의 자아 인식이나 가치관에 어떤 변화를 일으켰는지 분석해 달라고 물어보세요.",
+    "storyHeadline": "‘흐름’ 개념 탄생 배경",
+    "storyQuote": "우리는 가장 행복할 때, 스스로를 잊고 일에 완전히 빠져 있을 때이다.",
+    "storyParagraphs": [
+      "미하이 칙센트미하이는 1970년대 초, 하버드 대학에서 ‘창의적 활동과 행복’에 관한 연구 프로젝트를 시작했다. 그는 예술가, 과학자, 운동선수 등 다양한 분야의 최고 퍼포머들을 인터뷰하며, 그들이 공통적으로 ‘시간이 사라지는’ 느낌을 경험한다는 사실을 발견했다.",
+      "이러한 현상을 체계화하기 위해 그는 1975년 ‘흐름’이라는 용어를 만들었고, 1990년 출간된 『Flow: The Psychology of Optimal Experience』에서 400여 명 이상의 참여자를 대상으로 실험 데이터를 제시했다. 책은 ‘도전과 능력의 균형’, ‘즉각적인 피드백’, ‘자기 초월’ 등 흐름을 유발하는 9가지 조건을 정리한다.",
+      "칵센트미하이의 연구는 긍정심리학의 초석이 되었으며, 기업 리더십, 교육 설계, 디지털 게임 디자인 등 실용 분야에서도 널리 인용된다. 그는 흐름을 ‘삶의 질을 높이는 가장 강력한 심리적 엔진’이라고 강조했다."
+    ],
+    "whyItWorks": "구체적 체험을 떠올리게 하면 뇌는 실제 감각을 재현해 깊은 자기 성찰을 촉진합니다. 흐름이라는 구조화된 프레임은 감정과 행동을 연결시켜 통찰을 끌어냅니다.",
+    "followUps": [
+      "그 흐름 경험이 당신의 일상 목표 설정에 어떤 영향을 미쳤나요?",
+      "흐름을 자주 경험하기 위해 현재의 환경이나 습관을 어떻게 바꾸고 싶나요?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Into the Flow: Probing the Self Through Optimal Experience",
+      "thinker": "Mihaly Csikszentmihalyi",
+      "book": "Flow: The Psychology of Optimal Experience",
+      "year": "1990",
+      "prompt": "Ask the AI to describe a recent moment when you were fully absorbed in an activity—what you call ‘flow.’ Detail the distortion of time, the emotions, and any bodily sensations, then request an analysis of how that episode reshaped your self‑perception or values.",
+      "storyHeadline": "The Birth of the ‘Flow’ Concept",
+      "storyQuote": "We are happiest when we lose ourselves in the task at hand.",
+      "storyParagraphs": [
+        "In the early 1970s, Csikszentmihalyi launched a Harvard grant to study creativity and happiness among elite performers. Interviews with artists, scientists, and athletes revealed a striking commonality: a sense that time vanished while they were deeply engaged.",
+        "To capture this phenomenon, he coined the term ‘flow’ in 1975 and, after years of data collection, published Flow: The Psychology of Optimal Experience in 1990. The book outlines nine conditions—balanced challenge and skill, immediate feedback, loss of self‑consciousness, among others—that reliably generate the state.",
+        "Csikszentmihalyi’s findings seeded the positive‑psychology movement and have since been applied to leadership development, curriculum design, and even video‑game mechanics. He famously described flow as the most potent psychological engine for enhancing quality of life."
+      ],
+      "whyItWorks": "Evoking a vivid personal episode triggers sensory memory, which deepens introspection. The flow framework then links those sensations to broader meaning, unlocking richer insight.",
+      "followUps": [
+        "How has that flow experience reshaped the way you set personal goals?",
+        "What changes in your environment or habits could help you cultivate flow more regularly?"
+      ]
+    }
+  },
+  {
     "id": "edition-18-20261223",
     "date": "2026.12.23",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "행복의 연약함, 운과 선택을 묻다",
     "thinker": "마르타 누스바움 (Martha Nussbaum)",
@@ -22,7 +65,7 @@
       "비극적 인물들의 결정을 내 삶에 적용한다면 어떤 변화가 일어날까?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "The Fragility of Goodness: When Luck Meets Choice",
       "thinker": "Martha Nussbaum",
       "book": "The Fragility of Goodness: Luck and Ethics in Greek Tragedy",
