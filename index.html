@@ -1155,7 +1155,7 @@
     /* 반응형 (태블릿 & 모바일) */
     @media (max-width: 920px) {
       .hero-card {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 18px;
         padding: 20px;
       }
@@ -1165,7 +1165,7 @@
       }
 
       .workspace-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .archive-card {
@@ -1188,7 +1188,8 @@
 
       .header-inner {
         flex-wrap: wrap;
-        padding: 10px 0;
+        padding-top: 10px;
+        padding-bottom: 10px;
         row-gap: 8px;
         min-height: auto;
       }
@@ -1234,6 +1235,8 @@
       }
 
       .film-stamp-bar {
+        flex-wrap: wrap;
+        gap: 0 8px;
         font-size: 0.64rem;
         white-space: nowrap;
       }
