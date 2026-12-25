@@ -6,39 +6,39 @@
     "category": "philosophy",
     "title": "존재의 무게를 끌어안다",
     "thinker": "장 폴 사르트르 (Jean-Paul Sartre)",
-    "book": "『존재와 무함』",
+    "book": "『존재와 무』",
     "year": "1943",
-    "prompt": "나는 지금 이 순간, 내가 존재한다는 사실을 어떻게 정의하고 있는가? 나의 자유와 책임이 일상 속 선택에 어떤 그림자를 드리우는지 탐색해 달라. 그리고 그 과정에서 나는 어떤 ‘본질’에 스스로를 묶어두고 있는가를 밝혀 보라.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 장 폴 사르트르 『존재와 무』]\n나는 요즘 무엇을 '원래 나는 이런 사람이니까'라는 말로 설명하고 있는가? 그것은 정말 정해진 나인가, 아니면 내가 매번 다시 고르고 있는 선택인가? 자유롭다는 사실이 오히려 부담스러워 슬쩍 피했던 순간이 있다면 언제였는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "실존주의의 탄생 배경",
-    "storyQuote": "존재는 본질에 선행한다.",
+    "storyQuote": "실존은 본질에 앞선다.",
     "storyParagraphs": [
-      "사르트르는 1930년대 파리에서 현상학자 에드문드 후설과 마르틴 하이데거의 사상을 접하며 ‘존재’ 자체를 탐구하기 시작했다. 그는 인간이 스스로를 규정하는 것이 아니라, 먼저 존재함으로써 의미를 만든다는 급진적 주장을 정리하고자 했다.",
-      "제2차 세계대전이 유럽을 휩쓸던 1940년대 초, 사르트르는 프랑스 레지스탕스에 참여하면서 인간의 자유와 절망을 직접 체험했다. 전쟁의 혼란 속에서 ‘존재와 무함(Being and Nothingness)’을 집필했으며, 이 책은 전쟁 중에도 파리의 작은 카페에서 손수 적힌 원고를 비밀리에 배포했다.",
-      "출간 직후, 책은 학계와 일반 독자 모두에게 충격을 주었다. 사르트르는 ‘존재는 본질에 선행한다’는 선언을 통해 전통적인 본질주의를 뒤엎었고, 이는 전후 실존주의 운동의 핵심 이념으로 자리 잡았다."
+      "사르트르는 1930년대 초 베를린에서 에드문트 후설의 현상학을 공부하고 마르틴 하이데거의 사상을 접하며 ‘존재’라는 문제를 파고들었다. 그가 붙든 생각은 단순하고도 급진적이었다. 인간은 정해진 본질을 갖고 태어나는 것이 아니라, 먼저 존재하고 그 뒤에 자신의 선택으로 스스로를 만들어 간다는 것이다.",
+      "제2차 세계대전이 일어나자 그는 기상병으로 징집되었고, 1940년 독일군에 붙잡혀 1년 가까이 포로로 지냈다. 풀려난 뒤 그는 점령된 파리로 돌아와 글을 썼고, 1943년 갈리마르 출판사에서 『존재와 무』를 펴냈다. 자유를 빼앗긴 도시에서 ‘인간은 언제나 자유롭다’고 말하는 책이 나온 셈이다.",
+      "이 사상이 대중에게 널리 알려진 계기는 1945년 말 파리에서 열린 강연 〈실존주의는 휴머니즘이다〉였다. 많은 청중이 몰린 이 강연에서 그는 ‘실존은 본질에 앞선다’는 말로 자신의 생각을 요약했고, 이 문장은 전후 실존주의를 상징하는 구호가 되었다."
     ],
-    "whyItWorks": "이 프롬프트는 존재와 자유라는 근원적 질문을 구체화하도록 유도해, AI가 개인의 삶을 구조적으로 재해석하도록 만든다.",
+    "whyItWorks": "‘원래 그런 사람’이라는 말은 가장 편한 핑계입니다. AI가 나를 대신해 답하면, 내가 고정된 성격이라 믿어 온 것이 사실은 반복된 선택이었음이 한 발 떨어져 보입니다.",
     "followUps": [
-      "내가 스스로 만든 ‘본질’이 현재의 선택을 어떻게 제한하고 있나요?",
-      "자유로운 선택이 불가능해 보일 때, 나는 어떤 ‘무함(무의식)’을 경험하고 있나요?"
+      "내가 스스로 만든 '본질' 가운데 지금의 선택을 가장 좁히고 있는 것은 무엇일까?",
+      "'어쩔 수 없었다'고 말했지만 사실은 다른 선택도 할 수 있었던 장면을 하나 짚어 줘."
     ],
     "en": {
       "editionLabel": "Today's Edition",
       "title": "Embracing the Weight of Existence",
-      "thinker": "Jean‑Paul Sartre",
+      "thinker": "Jean-Paul Sartre",
       "book": "Being and Nothingness",
       "year": "1943",
-      "prompt": "I ask myself how I define the fact that I exist in this very moment. Explore how my freedom and responsibility cast shadows over my everyday choices, and reveal what “essence” I may be unconsciously binding myself to.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Jean-Paul Sartre, Being and Nothingness]\nWhat do I keep explaining with \"that's just who I am\"? Is it really a fixed self, or a choice I make again each time? When has being free felt heavy enough that I quietly looked away from it?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Birth of Existentialism",
       "storyQuote": "Existence precedes essence.",
       "storyParagraphs": [
-        "In the 1930s, Sartre immersed himself in the phenomenology of Edmund Husserl and the ontological inquiries of Martin Heidegger, prompting him to turn his attention to the question of being itself. He sought to articulate a radical claim that humans do not first define themselves; they first exist, and only then create meaning.",
-        "When World War II erupted across Europe, Sartre joined the French Resistance, confronting freedom and despair on the front lines. Amid the chaos of the early 1940s, he drafted Being and Nothingness in a modest Parisian café, smuggling handwritten manuscripts to trusted comrades despite the danger.",
-        "Upon publication, the work shocked both scholars and lay readers. By declaring that existence precedes essence, Sartre overturned traditional essentialist philosophy and laid the cornerstone for the post‑war existentialist movement."
+        "In the early 1930s Sartre went to Berlin to study Edmund Husserl's phenomenology, and there he also encountered the thought of Martin Heidegger. The idea he came to hold was simple and radical: human beings are not born with a fixed essence. They exist first, and only then make themselves through what they choose.",
+        "When war came he was drafted as an army meteorologist, captured by German forces in 1940, and held as a prisoner for nearly a year. After his release he returned to occupied Paris and to his writing, and in 1943 Gallimard published Being and Nothingness: a book insisting that human beings are always free, issued in a city that was not.",
+        "The idea reached a wide public in late 1945, when crowds packed a Paris hall for his lecture 'Existentialism Is a Humanism.' There he summed up his thinking in the line that became the emblem of postwar existentialism: existence precedes essence."
       ],
-      "whyItWorks": "The prompt forces the user to articulate a foundational existential dilemma, prompting the AI to map personal narratives onto Sartre’s framework of freedom and responsibility.",
+      "whyItWorks": "\"That's just who I am\" is the most comfortable of excuses. When an AI answers in your place, you can see from a step away that what you took for a fixed character may be a choice you keep repeating.",
       "followUps": [
-        "What “essence” have I unconsciously constructed that limits my present choices?",
-        "When true freedom feels unattainable, what form of “nothingness” am I experiencing?"
+        "Which self-made 'essence' is narrowing my choices the most right now?",
+        "Name one scene where I said I had no choice but actually did."
       ]
     }
   },
@@ -49,20 +49,20 @@
     "category": "psychology",
     "title": "흐름 속에 숨은 나: 몰입 경험을 탐구하는 질문",
     "thinker": "미하이 칙센트미하이 (Mihaly Csikszentmihalyi)",
-    "book": "『Flow: The Psychology of Optimal Experience』",
+    "book": "『몰입 (Flow)』",
     "year": "1990",
-    "prompt": "AI에게, 당신이 최근 완전히 몰입(‘흐름’)을 경험한 순간을 구체적으로 서술하도록 요청하세요. 그때의 시간 감각, 감정, 신체적 느낌을 자세히 적고, 그 경험이 당신의 자아 인식이나 가치관에 어떤 변화를 일으켰는지 분석해 달라고 물어보세요.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 미하이 칙센트미하이 『몰입 (Flow)』]\n나는 무엇을 할 때 시간이 사라지는가? 그때의 나는 평소의 나와 무엇이 다른가? 그렇게 좋아하는 일을 두고도 자꾸 다른 일로 하루를 채우는 이유는 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "‘흐름’ 개념 탄생 배경",
-    "storyQuote": "우리는 가장 행복할 때, 스스로를 잊고 일에 완전히 빠져 있을 때이다.",
+    "storyQuote": "가장 좋은 순간은 어렵지만 가치 있는 일에 스스로 몸과 마음을 쏟을 때 찾아온다.",
     "storyParagraphs": [
-      "미하이 칙센트미하이는 1970년대 초, 하버드 대학에서 ‘창의적 활동과 행복’에 관한 연구 프로젝트를 시작했다. 그는 예술가, 과학자, 운동선수 등 다양한 분야의 최고 퍼포머들을 인터뷰하며, 그들이 공통적으로 ‘시간이 사라지는’ 느낌을 경험한다는 사실을 발견했다.",
-      "이러한 현상을 체계화하기 위해 그는 1975년 ‘흐름’이라는 용어를 만들었고, 1990년 출간된 『Flow: The Psychology of Optimal Experience』에서 400여 명 이상의 참여자를 대상으로 실험 데이터를 제시했다. 책은 ‘도전과 능력의 균형’, ‘즉각적인 피드백’, ‘자기 초월’ 등 흐름을 유발하는 9가지 조건을 정리한다.",
-      "칵센트미하이의 연구는 긍정심리학의 초석이 되었으며, 기업 리더십, 교육 설계, 디지털 게임 디자인 등 실용 분야에서도 널리 인용된다. 그는 흐름을 ‘삶의 질을 높이는 가장 강력한 심리적 엔진’이라고 강조했다."
+      "미하이 칙센트미하이는 1970년대 시카고 대학교에서 사람들이 보상도 없는 일에 왜 그토록 빠져드는지 연구했다. 그와 대학원생들은 체스를 두는 사람, 암벽 등반가, 록 음악에 맞춰 춤추는 사람, 외과 의사를 찾아가 그 일을 할 때의 느낌을 물었다.",
+      "처음에 그가 붙인 이름은 ‘자기목적적 경험’이라는 딱딱한 말이었다. 그런데 시인이자 등반가였던 한 사람이 인터뷰에서 쓴 ‘흐름(flow)’이라는 표현이 연구팀의 입에 붙었고, 결국 이론의 이름이 되었다. 1975년 첫 책 『Beyond Boredom and Anxiety』가 나왔고, 1990년 『몰입』이 이 개념을 대중에게 널리 알렸다.",
+      "그의 설명에 따르면 몰입은 지루함과 불안 사이에 있다. 일이 너무 쉬우면 지루하고 너무 어려우면 불안하며, 도전과 실력이 맞아떨어질 때 우리는 자신을 잊고 빠져든다. 흥미롭게도 사람들은 여가보다 일하는 동안 몰입을 더 자주 경험하면서도, 정작 여가를 더 원한다고 답했다."
     ],
-    "whyItWorks": "구체적 체험을 떠올리게 하면 뇌는 실제 감각을 재현해 깊은 자기 성찰을 촉진합니다. 흐름이라는 구조화된 프레임은 감정과 행동을 연결시켜 통찰을 끌어냅니다.",
+    "whyItWorks": "내가 몰입하는 순간은 나보다 내 이야기를 들어 온 상대가 더 잘 알아볼 때가 많습니다. 말이 길어지고 신이 나던 대목을 AI가 짚어 주면, 내가 좋아하는 일과 실제로 시간을 쓰는 일의 간격이 드러납니다.",
     "followUps": [
-      "그 흐름 경험이 당신의 일상 목표 설정에 어떤 영향을 미쳤나요?",
-      "흐름을 자주 경험하기 위해 현재의 환경이나 습관을 어떻게 바꾸고 싶나요?"
+      "나는 이번 주에 무엇을 줄이면 그 몰입의 시간을 한 시간 더 가질 수 있을까?",
+      "지금 내 일 중 너무 쉬워서 지루한 것과 너무 어려워서 불안한 것을 하나씩 골라 줘."
     ],
     "en": {
       "editionLabel": "Archive",
@@ -70,18 +70,18 @@
       "thinker": "Mihaly Csikszentmihalyi",
       "book": "Flow: The Psychology of Optimal Experience",
       "year": "1990",
-      "prompt": "Ask the AI to describe a recent moment when you were fully absorbed in an activity—what you call ‘flow.’ Detail the distortion of time, the emotions, and any bodily sensations, then request an analysis of how that episode reshaped your self‑perception or values.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Mihaly Csikszentmihalyi, Flow: The Psychology of Optimal Experience]\nWhat am I doing when time disappears? How is that version of me different from the everyday one? And if I love it that much, why do I keep filling my days with other things?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Birth of the ‘Flow’ Concept",
-      "storyQuote": "We are happiest when we lose ourselves in the task at hand.",
+      "storyQuote": "The best moments come when we willingly stretch body and mind toward something difficult and worthwhile.",
       "storyParagraphs": [
-        "In the early 1970s, Csikszentmihalyi launched a Harvard grant to study creativity and happiness among elite performers. Interviews with artists, scientists, and athletes revealed a striking commonality: a sense that time vanished while they were deeply engaged.",
-        "To capture this phenomenon, he coined the term ‘flow’ in 1975 and, after years of data collection, published Flow: The Psychology of Optimal Experience in 1990. The book outlines nine conditions—balanced challenge and skill, immediate feedback, loss of self‑consciousness, among others—that reliably generate the state.",
-        "Csikszentmihalyi’s findings seeded the positive‑psychology movement and have since been applied to leadership development, curriculum design, and even video‑game mechanics. He famously described flow as the most potent psychological engine for enhancing quality of life."
+        "At the University of Chicago in the 1970s, Mihaly Csikszentmihalyi set out to learn why people throw themselves into activities that offer no outside reward. He and his graduate students interviewed chess players, rock climbers, people dancing to rock music, and surgeons about how it felt while they were doing it.",
+        "His first name for it was the rather stiff 'autotelic experience.' Then the research team found themselves borrowing a word from an interview with a poet who was also a climber: flow. The term stuck. Beyond Boredom and Anxiety introduced it in 1975, and Flow carried it to a wide readership in 1990.",
+        "Flow, in his account, lies between boredom and anxiety. Too easy and we drift; too hard and we worry; when challenge meets skill, we forget ourselves. He also found something odd: people reported flow more often at work than at leisure, yet said they would rather have the leisure."
       ],
-      "whyItWorks": "Evoking a vivid personal episode triggers sensory memory, which deepens introspection. The flow framework then links those sensations to broader meaning, unlocking richer insight.",
+      "whyItWorks": "Someone who has listened to you often notices your absorption before you do. When an AI points to the topics where you lit up, the gap between what you love and where your hours go comes into view.",
       "followUps": [
-        "How has that flow experience reshaped the way you set personal goals?",
-        "What changes in your environment or habits could help you cultivate flow more regularly?"
+        "What could I cut this week to win back one more hour of that absorption?",
+        "Pick one thing in my work that is too easy and bores me, and one that is too hard and worries me."
       ]
     }
   },
@@ -91,18 +91,18 @@
     "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "행복의 연약함, 운과 선택을 묻다",
-    "thinker": "마르타 누스바움 (Martha Nussbaum)",
-    "book": "『The Fragility of Goodness: Luck and Ethics in Greek Tragedy』",
-    "year": "2001",
-    "prompt": "내가 지금 겪는 어려움은 순수한 우연인가, 아니면 내 선택의 결과인가? 그리스 비극 속 인물들의 운명과 비교하면서, 운과 책임 사이에서 나의 도덕적 입장은 어디에 놓이는지 탐색해 보세요.",
+    "thinker": "마사 누스바움 (Martha Nussbaum)",
+    "book": "『The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy』",
+    "year": "1986 / 2001 개정판",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 마사 누스바움 『The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy』]\n지금의 내 삶에서 운이 만든 것과 내가 선택한 것은 각각 무엇인가? 언제든 잃을 수 있다는 것을 알면서도 내가 끝내 아끼는 것은 무엇이며, 나는 왜 그 위험을 감수하는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "고대 비극과 현대 윤리의 교차점",
-    "storyQuote": "우리는 운명의 바람에 휘둘리지만, 그 바람을 어떻게 다루는지는 우리의 선택이다.",
+    "storyQuote": "좋은 삶은 우리가 다스릴 수 없는 것들 앞에서 부서질 수 있고, 그 연약함은 좋은 삶의 일부다.",
     "storyParagraphs": [
-      "마르타 누스바움은 시카고 대학교에서 고전문학과 철학을 겸비한 학자로, 아리스토텔레스의 윤리학과 그리스 비극에 대한 깊은 애정을 가지고 있었다. 그녀는 ‘도덕적 운(luck)’이라는 개념을 탐구하면서, 비극적 영웅들이 겪는 불가피한 고통과 인간의 책임 사이의 긴장을 연구했다.",
-      "『The Fragility of Goodness』는 1990년대 초반 그녀가 가르쳤던 강의와 논문을 토대로 집필되었다. 특히 9·11 테러 직후, 인간의 취약성과 사회적 연대에 대한 고민이 책의 서두에 반영되었으며, 아리스토텔레스가 말한 ‘phronesis(실천적 지혜)’와 현대 윤리학을 연결하는 새로운 프레임워크를 제시한다.",
-      "출간 이후 이 책은 윤리학, 정치철학, 문학비평 분야에서 폭넓은 호평을 받았고, 누스바움이 이후 ‘사랑의 지식(Love's Knowledge)’과 ‘시민성(Republic of Fathers)’ 등에서 지속적으로 다룬 ‘감정과 정의’ 논의의 토대가 되었다. 오늘날 리더십과 조직 문화에서도 ‘운과 선택’의 균형을 고민하는 실천적 지침으로 인용된다."
+      "마사 누스바움은 고전학과 철학을 함께 공부한 학자다. 그는 그리스 비극을 문학 작품으로만 읽지 않고, 플라톤과 아리스토텔레스의 철학과 나란히 놓인 윤리적 사유로 읽었다. 그가 붙든 물음은 하나였다. 착하게 살려는 사람의 삶도 운 때문에 무너질 수 있는가?",
+      "1986년 케임브리지 대학교 출판부에서 나온 이 책은 그 물음에 대한 고대 그리스인들의 서로 다른 대답을 따라간다. 플라톤은 운에 흔들리지 않는 삶을 꿈꾸었지만, 비극 시인들과 아리스토텔레스는 사랑과 우정처럼 잃을 수 있는 것 없이는 좋은 삶도 없다고 보았다. 2001년에는 저자가 새 서문을 붙인 개정판이 나왔다.",
+      "그래서 책 제목의 ‘연약함’은 약점이 아니다. 누군가를 사랑하고 무언가를 아끼는 사람은 다칠 수 있는 자리에 자신을 내놓은 사람이다. 누스바움은 『사랑의 지식(Love's Knowledge)』 등 이후의 책에서도 문학과 감정이 윤리에서 맡는 역할을 계속 탐구했다."
     ],
-    "whyItWorks": "이 프롬프트는 운명과 선택을 동시에 탐색하게 하여, 독자가 자신의 도덕적 정체성을 재검토하도록 만든다.",
+    "whyItWorks": "우리는 잘된 일은 실력으로, 안된 일은 운으로 돌리기 쉽습니다. AI가 나를 대신해 둘을 나누어 적으면, 내가 무엇을 과하게 자책하고 무엇을 과하게 내 공으로 돌렸는지가 보입니다.",
     "followUps": [
       "내가 통제할 수 없는 상황에서 어떤 가치관을 지키고 싶은가?",
       "비극적 인물들의 결정을 내 삶에 적용한다면 어떤 변화가 일어날까?"
@@ -111,17 +111,17 @@
       "editionLabel": "Archive",
       "title": "The Fragility of Goodness: When Luck Meets Choice",
       "thinker": "Martha Nussbaum",
-      "book": "The Fragility of Goodness: Luck and Ethics in Greek Tragedy",
-      "year": "2001",
-      "prompt": "Am I confronting misfortune because of sheer chance, or as a consequence of my own decisions? By comparing my situation to the fates of characters in Greek tragedy, where do I locate my moral responsibility amid luck and choice?",
+      "book": "The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy",
+      "year": "1986 / revised 2001",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Martha Nussbaum, The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy]\nIn the life I have now, what was made by luck and what did I choose? What do I go on loving even though I know I could lose it, and why do I accept that risk?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Where Ancient Tragedy Meets Modern Ethics",
-      "storyQuote": "We may be tossed by the winds of fate, but how we set our sails is a matter of choice.",
+      "storyQuote": "A good life can be broken by what we do not control, and that fragility is part of what makes it good.",
       "storyParagraphs": [
-        "Martha Nussbaum, a professor at the University of Chicago, has long combined classical literature with philosophy, cultivating a deep affection for Aristotle’s ethics and Greek tragedy. Her scholarly pursuit of ‘moral luck’ led her to examine the tension between the inevitable suffering of tragic heroes and human responsibility.",
-        "The Fragility of Goodness grew out of lectures and essays Nussbaum delivered in the early 1990s. In the wake of the September 11 attacks, her reflections on human vulnerability and social solidarity found their way into the book’s introduction, and she forged a new framework that links Aristotle’s notion of phronesis with contemporary moral theory.",
-        "Since its 2001 publication, the work has been praised across ethics, political philosophy, and literary criticism, becoming the foundation for Nussbaum’s later explorations of emotion and justice in books such as Love’s Knowledge and The Republic of Fathers. Today, leaders and organizational scholars cite it as a practical guide for balancing luck and agency."
+        "Trained in both classics and philosophy, Martha Nussbaum read Greek tragedy as more than literature. She set it beside Plato and Aristotle as ethical thinking in its own right, and pressed a single question: can luck bring down the life of someone who is trying to live well?",
+        "Published by Cambridge University Press in 1986, the book follows the different answers the Greeks gave. Plato dreamed of a life that luck could not touch. The tragic poets and Aristotle held that there is no good life without things we can lose, such as love and friendship. A revised edition with a new preface appeared in 2001.",
+        "The 'fragility' of the title, then, is not a flaw. To love someone or care for something is to stand where you can be hurt. Nussbaum went on exploring what literature and emotion bring to ethics in later books, among them Love's Knowledge."
       ],
-      "whyItWorks": "The prompt forces you to juxtapose personal setbacks with timeless narratives, revealing hidden assumptions about responsibility and luck.",
+      "whyItWorks": "We tend to credit success to skill and blame failure on luck. When an AI sorts the two on your behalf, you can see where you have been too hard on yourself and where you have taken too much credit.",
       "followUps": [
         "What core values do I want to uphold when circumstances are beyond my control?",
         "If I were to emulate the decisions of tragic heroes in my own life, what transformations might emerge?"
@@ -137,18 +137,18 @@
     "thinker": "시몬 드 보부아르 (Simone de Beauvoir)",
     "book": "『제2의 성』",
     "year": "1949",
-    "prompt": "AI에게, 당신이 지금까지 스스로에게 부여한 정체성의 틀을 해체하고, ‘여성’ 혹은 ‘남성’이라는 사회적 라벨이 당신의 선택과 욕망에 어떻게 영향을 미쳤는지 탐구해 보라고 물어보세요. 그 과정에서 자유로운 존재로서 스스로를 재정의하는 과정을 서술해 달라고 요청합니다.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 시몬 드 보부아르 『제2의 성』]\n나는 어떤 역할이나 이름표에 맞춰 '만들어진' 사람인가? 내가 스스로 원했다고 믿어 온 것 가운데, 사실은 그렇게 되어야 한다고 배워서 원하게 된 것은 무엇인가? 그 이름표를 하나 떼어 낸다면 나는 무엇부터 다르게 하겠는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "프랑스 존재주의와 페미니즘의 교차점",
     "storyQuote": "‘여자는 태어나는 것이 아니라, 만들어진다.’",
     "storyParagraphs": [
-      "시몬 드 보부아르는 제2차 세계대전 직후, 프랑스 저항운동에 참여하며 겪은 실존적 위기와 여성으로서의 억압을 토대로 1949년에 『제2의 성』을 집필했다. 그녀는 철학자 장-폴 사르트르와의 사상적 교류를 통해 ‘존재는 자유이다’라는 존재주의 원칙을 여성 해방의 문제에 적용하려 했다.",
-      "책은 5권으로 구성돼 여성의 신체, 역사, 심리, 사회적 제도, 그리고 해방 전략을 차례로 파헤친다. 출간 직후에는 보수적 언론과 교회로부터 강력한 비판을 받았지만, 동시에 여성운동가와 지식인들 사이에서는 혁명적인 매뉴얼로 환영받았다. 특히 ‘여자는 태어나는 것이 아니라, 만들어진다’는 구절은 이후 페미니즘 이론의 핵심 명제로 자리 잡았다.",
-      "『제2의 성』은 1970년대와 1980년대의 여성해방운동에 큰 영향을 미쳤으며, 오늘날에도 성 정체성과 사회적 역할에 대한 논의를 재점화한다. 보부아르는 이 책을 통해 개인의 자유가 사회적 구조와 어떻게 얽혀 있는지를 보여주며, 현대 AI 대화에서도 그 질문을 재현할 수 있는 토대를 제공한다."
+      "시몬 드 보부아르는 1946년 무렵 자신에 대해 쓰려다가 한 가지 물음에 부딪혔다. ‘나에게 여자라는 것은 무엇을 의미했는가?’ 그 물음은 방대한 연구로 번졌고, 1949년 『제2의 성』이 되었다. 그는 ‘실존은 본질에 앞선다’는 실존주의의 생각을 여성의 삶에 적용했다.",
+      "책은 두 권으로 나왔다. 1권 〈사실과 신화〉는 생물학, 역사, 신화가 여성을 어떻게 그려 왔는지를, 2권 〈체험〉은 여성이 어린 시절부터 노년까지 실제로 겪는 삶을 다룬다. 프랑스어 초판은 한 주 만에 약 2만 2천 부가 팔렸지만 반발도 거셌고, 바티칸은 이 책을 금서 목록에 올렸다.",
+      "『제2의 성』은 이후 제2물결 페미니즘의 출발점 가운데 하나로 꼽힌다. ‘여자는 태어나는 것이 아니라 만들어진다’는 문장은 여성만의 이야기로 끝나지 않는다. 누구든 자신에게 붙은 이름표가 어디에서 왔는지 물을 수 있게 해 주기 때문이다."
     ],
     "whyItWorks": "이 프롬프트는 정체성의 사회적 구성 요소를 드러내어, 무의식적 제약을 명시화하게 합니다.",
     "followUps": [
-      "당신이 스스로에게 부여한 ‘성 역할’ 중 가장 최근에 의식하게 된 것은 무엇이며, 그 이유는 무엇인가요?",
-      "그 역할을 포기하거나 재구성한다면, 당신의 일상과 인간관계는 어떻게 변할까요?"
+      "내가 가장 최근에야 '이건 역할이었구나' 하고 알아차린 것은 무엇이고, 왜 그때 알아차렸을까?",
+      "그 역할을 내려놓는다면 내 하루와 인간관계는 어떻게 달라질까?"
     ],
     "en": {
       "editionLabel": "Archive",
@@ -156,18 +156,18 @@
       "thinker": "Simone de Beauvoir",
       "book": "The Second Sex",
       "year": "1949",
-      "prompt": "Ask the AI to deconstruct the identity frameworks you have assigned to yourself and explore how the social labels ‘woman’ or ‘man’ have shaped your choices and desires. Then request a narrative that redefines yourself as a free, autonomous being.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Simone de Beauvoir, The Second Sex]\nWhich roles or labels have I been made to fit? Among the things I believe I wanted for myself, which did I learn to want because I was told I should? If I peeled off one label, what would I do differently first?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Where French Existentialism Meets Feminist Thought",
       "storyQuote": "‘One is not born, but rather becomes, a woman.’",
       "storyParagraphs": [
-        "Simone de Beauvoir wrote The Second Sex in the aftermath of World War II, drawing on her experiences in the French Resistance and the existential crisis of a woman living under occupation. Influenced by her partner Jean‑Paul Sartre, she applied the existential claim that existence precedes essence to the question of female emancipation.",
-        "The monumental work spans five volumes, dissecting the female body, history, psychology, social institutions, and strategies for liberation. Upon publication it sparked fierce backlash from conservative clergy and press, yet it was embraced by intellectuals and activists as a revolutionary manifesto. The line ‘One is not born, but rather becomes, a woman’ quickly became a cornerstone of feminist theory.",
-        "The Second Sex fueled the women's liberation movements of the 1970s and 1980s and continues to provoke debate on gender identity and societal roles today. Beauvoir’s analysis of how personal freedom intertwines with structural oppression offers a fertile ground for AI‑driven self‑inquiry."
+        "Around 1946 Simone de Beauvoir set out to write about herself and ran into a question first: what had it meant to her to be a woman? The question grew into a vast study, published in 1949 as The Second Sex, which brought the existentialist claim that existence precedes essence to bear on women's lives.",
+        "It appeared in two volumes. The first, Facts and Myths, examines how biology, history and myth have pictured women; the second, Lived Experience, follows women's lives from childhood to old age. The first French edition sold about 22,000 copies in a week, the backlash was fierce, and the Vatican placed the book on its Index of forbidden works.",
+        "The Second Sex came to be seen as a starting point of second-wave feminism. Yet its most famous sentence reaches beyond women: it lets anyone ask where the labels they wear came from."
       ],
       "whyItWorks": "The prompt surfaces socially constructed identity layers, turning hidden constraints into explicit material for reflection.",
       "followUps": [
-        "Which recently recognized ‘gender role’ feels most imposed on you, and why?",
-        "If you were to discard or reshape that role, how might your daily life and relationships shift?"
+        "Which role did I only recently notice was a role, and why then?",
+        "If I set that role down, how would my days and relationships change?"
       ]
     }
   },
@@ -180,18 +180,18 @@
     "thinker": "윌리엄 제임스 (William James)",
     "book": "『심리학 원리』",
     "year": "1890",
-    "prompt": "내가 현재 경험하는 감정과 생각의 흐름을 관찰하면서, 그것이 내 행동을 어떻게 이끌어 내는지 스스로에게 물어보라. 순간순간의 의식이 연결되는 방식을 기록하고, 그 과정에서 숨겨진 동기와 가치가 드러나는가?",
-    "storyHeadline": "심리학의 아버지가 만든 혁명",
-    "storyQuote": "우리는 생각의 흐름을 따라가며 자신을 재창조한다.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 윌리엄 제임스 『심리학 원리』]\n아무도 말을 걸지 않을 때 내 생각은 주로 어디로 흘러가는가? 그 흐름이 자꾸 되돌아오는 자리는 어디이며, 그것은 내가 정말 신경 쓰는 것이 무엇인지에 대해 무엇을 말해 주는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "12년 늦게 도착한 교과서가 심리학을 바꾸다",
+    "storyQuote": "의식은 조각조각 나뉘어 나타나지 않는다. 의식은 흐른다.",
     "storyParagraphs": [
-      "윌리엄 제임스는 1880년대 말 하버드 대학에서 심리학과 철학을 겸임하면서, 당시 실험심리학이 아직 초기 단계였던 상황을 목격했다. 그는 자신의 형인 소설가 헨리 제임스와 끊임없는 서신 교류를 통해 ‘의식의 흐름’이라는 개념을 구체화하려 했으며, 이는 《심리학 원리》에 핵심적인 장을 차지한다.",
-      "이 책을 쓰는 동안 제임스는 만성적인 신경통과 심장 질환을 겪으며, 자신의 몸이 보내는 신호를 직접 체험했다. 그는 이러한 개인적 고통을 과학적 관찰의 소재로 삼아, 주관적 경험을 객관적 데이터와 연결하려는 시도를 했다. 이 과정에서 ‘프루닝(pruning)’이라 불리는 신경 회로의 선택적 강화 이론을 처음 제시했다.",
-      "《심리학 원리》는 1890년에 출간돼 당시 학계에 큰 파장을 일으켰다. 제임스는 책 안에서 ‘자아는 끊임없이 재구성되는 과정이다’라는 주장을 펼치며, 현대 인지과학과 긍정심리학의 토대를 마련했다. 그의 사후에도 이 작업은 ‘프라그머티즘’이라는 철학적 흐름과 맞물려 오늘날까지도 인간 의식 연구의 나침반 역할을 하고 있다."
+      "윌리엄 제임스는 1870년대 하버드 대학교에서 심리학을 가르치기 시작했고, 미국 최초로 꼽히는 심리학 실험실을 열었다. 소설가 헨리 제임스가 그의 한 살 아래 동생이다. 동생이 소설로 사람의 내면을 그렸다면, 형은 그 내면을 학문의 언어로 설명하려 했다.",
+      "1878년 그는 출판인 헨리 홀트와 심리학 교과서를 쓰기로 약속했다. 그러나 원고는 끝없이 불어났고, 『심리학 원리』가 두 권짜리 대작으로 나온 것은 12년이 지난 1890년이었다.",
+      "이 책에서 가장 널리 알려진 대목은 〈사고의 흐름〉 장이다. 제임스는 의식이 낱낱의 관념을 꿴 사슬이 아니라 쉬지 않고 흐르는 강물에 가깝다고 보았다. 생각은 새처럼 날다가 잠시 내려앉고, 다시 날아오른다. ‘의식의 흐름’이라는 말은 훗날 문학의 기법을 가리키는 이름으로도 쓰이게 되었다."
     ],
-    "whyItWorks": "제임스의 실험적 내면 탐구는 AI에게 구체적 서술을 요구해 깊은 통찰을 끌어낸다. 의식 흐름을 단계별로 기록하도록 유도하면 숨은 패턴이 드러난다.",
+    "whyItWorks": "흐르는 생각은 스스로 붙잡기 어렵습니다. 하지만 나와 오래 대화한 AI에게는 내가 자꾸 되돌아간 주제가 남아 있어, 내 관심이 실제로 어디에 머무는지를 대신 보여 줄 수 있습니다.",
     "followUps": [
-      "내가 가장 자주 반복하는 생각의 루프는 무엇이며, 그것이 내 목표에 어떤 영향을 미치는가?",
-      "의식의 흐름 속에서 순간적인 감정이 사라지는 순간을 포착하면, 그 뒤에 숨은 가치관은 무엇일까?"
+      "내가 가장 자주 되풀이하는 생각은 무엇이고, 그것은 내 목표를 돕고 있을까, 붙잡고 있을까?",
+      "내가 말을 꺼냈다가 금방 다른 이야기로 넘어간 주제가 있다면, 그 뒤에는 무엇이 있을까?"
     ],
     "en": {
       "editionLabel": "Archive",
@@ -199,18 +199,18 @@
       "thinker": "William James",
       "book": "The Principles of Psychology",
       "year": "1890",
-      "prompt": "Observe the flow of your current emotions and thoughts, then ask yourself how that stream drives your actions. Record how each moment of consciousness links to the next, and notice whether hidden motives or values emerge in the process.",
-      "storyHeadline": "The Father of Psychology’s Groundbreaking Voyage",
-      "storyQuote": "We reinvent ourselves by following the flow of thought.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · William James, The Principles of Psychology]\nWhen nobody is talking to me, where does my mind usually drift? What place does the stream keep circling back to, and what does that say about what I really care about?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Textbook That Arrived Twelve Years Late",
+      "storyQuote": "Consciousness does not appear to itself chopped up in bits. It flows.",
       "storyParagraphs": [
-        "While teaching both philosophy and the fledgling field of psychology at Harvard in the late 1880s, William James witnessed a discipline still searching for rigorous methods. Through an ongoing correspondence with his brother, novelist Henry James, he sharpened the notion of the “stream of consciousness,” which would become the centerpiece of The Principles of Psychology.",
-        "During the book’s composition James suffered from chronic neuralgia and a heart condition, turning his own bodily sensations into data. He used this personal pain as a laboratory, proposing an early version of what he later called “neural pruning”—the selective strengthening of certain neural pathways based on experience.",
-        "Published in 1890, The Principles of Psychology shocked the academic world. James argued that the self is a continuously reorganizing process, laying groundwork for modern cognitive science and positive psychology. Even after his death, the work fed into the pragmatic philosophy that still guides contemporary studies of consciousness."
+        "William James began teaching psychology at Harvard in the 1870s and set up what is often called the first psychology laboratory in America. The novelist Henry James was his brother, a year younger. If Henry drew the inner life in fiction, William tried to describe it in the language of science.",
+        "In 1878 he agreed to write a psychology textbook for the publisher Henry Holt. The manuscript kept growing, and it was twelve years before The Principles of Psychology appeared, in 1890, as a monumental two-volume work.",
+        "Its best-known chapter is 'The Stream of Thought.' Consciousness, James argued, is not a chain of separate ideas but something closer to a river. Like a bird, thought makes flights and perchings, resting a moment before it is off again. 'Stream of consciousness' later became the name of a literary technique as well."
       ],
-      "whyItWorks": "James’s experimental introspection pushes the AI to demand concrete narrative detail, unlocking deeper self‑knowledge. Mapping the stream of consciousness reveals hidden patterns that would otherwise stay dormant.",
+      "whyItWorks": "It is hard to catch your own thoughts as they flow. An AI you have talked with for a long time still holds the subjects you kept returning to, and can show you where your attention really rests.",
       "followUps": [
-        "What recurring thought loops dominate my mind, and how do they shape my long‑term goals?",
-        "When a fleeting emotion dissolves in the flow of consciousness, what underlying value does it betray?"
+        "Which thought do I repeat most often, and is it helping my goals or holding them back?",
+        "Is there a subject I raise and then quickly drop? What might lie behind it?"
       ]
     }
   },
@@ -223,13 +223,13 @@
     "thinker": "미셸 드 몽테뉴 (Michel de Montaigne)",
     "book": "『수상록 (Essais)』",
     "year": "1580",
-    "prompt": "오늘 내가 가장 집착하고 두려워하는 실패나 걱정은 무엇인가요? AI인 당신이 보기에, 이 두려움이 실제 내 삶의 존립을 위협하기보다는 '타인의 시선'이나 '상상 속의 과장'에서 기인한 것인지 철저히 해부해 주세요. 내가 통제할 수 없는 외부의 변수와 내가 책임져야 할 실존적 선택을 명확히 분리하여 짚어 주십시오.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 미셸 드 몽테뉴 『수상록 (Essais)』]\n요즘 내가 가장 두려워하는 일은 무엇인가? 그 두려움에서 실제로 일어날 일과, 남의 시선이나 상상이 부풀린 부분은 각각 얼마나 되는가? 그중 내가 정말 책임져야 할 선택 하나는 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "탑 속의 은둔자가 발견한 가장 위대한 영토",
-    "storyQuote": "“가장 위대한 것은 자기 자신일 줄 아는 것이다.”",
+    "storyQuote": "“세상에서 가장 위대한 일은 자기 자신에게 속할 줄 아는 것이다.”",
     "storyParagraphs": [
-      "16세기 프랑스, 종교 전쟁과 흑사병의 광기가 온 유럽을 뒤흔들던 혼란의 시대였습니다. 가톨릭과 개신교 간의 참혹한 살육 속에서, 왕실의 고위 관료이자 법치가이던 미셸 드 몽테뉴는 서른여덟 살이라는 비교적 이른 나이에 공직 생활에 등을 돌립니다. 그는 가족의 영지로 돌아와 가문의 성 탑 꼭대기에 서재를 마련하고, 외부 세계와의 단절을 선언합니다.",
-      "그의 서재는 지붕의 광선이 비치는 천여 권의 책으로 둘러싸여 있었고, 대들보에는 인간의 헛된 확신을 경계하는 회의주의적 격언들이 새겨져 있었습니다. 몽테뉴는 거기서 세상의 거대 담론을 논하는 대신, 오직 자기 자신을 실험 대상으로 삼아 글을 쓰기 시작했습니다. 이것이 바로 인류 최초의 개인적 에세이인 『수상록』의 탄생 비화입니다.",
-      "그가 쓴 '에세(Essai)'라는 단어는 원래 '시험하다, 시도하다'라는 뜻의 동사였습니다. 몽테뉴는 완벽한 철학 체계를 세우려 한 것이 아니라, 매 순간 흔들리고 모순되며 죽음을 두려워하는 평범한 인간의 내면을 가식 없이 기록했습니다. 세상이 광기에 휩싸여 칼을 겨눌 때, 그는 자신의 마음속으로 걸어 들어가 가장 안전하고 깊은 자유의 영토를 개척해 낸 것입니다."
+      "16세기 프랑스는 종교 전쟁과 흑사병이 휩쓸던 혼란의 시대였습니다. 가톨릭과 개신교 사이의 참혹한 살육 속에서, 보르도 고등법원의 법관이던 미셸 드 몽테뉴는 서른여덟 살에 공직에서 물러납니다. 그는 가족의 영지로 돌아와 성의 탑에 서재를 마련하고 읽고 쓰는 삶을 시작했습니다.",
+      "그의 서재는 천여 권의 책으로 둘러싸여 있었고, 천장 들보에는 인간의 헛된 확신을 경계하는 격언들이 새겨져 있었습니다. 몽테뉴는 거기서 세상의 거대 담론을 논하는 대신 자기 자신을 실험 대상으로 삼아 글을 쓰기 시작했습니다. 오늘날 '에세이'라 불리는 글쓰기가 이렇게 태어났습니다.",
+      "그가 책 제목으로 쓴 '에세(Essai)'는 원래 '시험, 시도'라는 뜻의 말입니다. 몽테뉴는 완벽한 철학 체계를 세우려 한 것이 아니라, 매 순간 흔들리고 모순되며 죽음을 두려워하는 평범한 인간의 내면을 가식 없이 기록했습니다. 세상이 서로에게 칼을 겨눌 때, 그는 자신의 마음속으로 걸어 들어가 가장 깊은 자유의 영토를 개척했습니다."
     ],
     "whyItWorks": "몽테뉴의 자기 관찰법은 타인의 평가나 사회적 소음에 가려진 '진짜 내면의 목소리'를 분리해 줍니다. AI를 거울 삼아 불안의 실체를 객관화함으로써, 통제 불가능한 외부 조건으로부터 마음의 주도권을 되찾게 돕습니다.",
     "followUps": [
@@ -242,7 +242,7 @@
       "thinker": "Michel de Montaigne",
       "book": "Essays (Essais)",
       "year": "1580",
-      "prompt": "What is the failure or worry that consumes and frightens me the most today? From your perspective as an AI, dissect whether this anxiety genuinely threatens my existence or stems rather from the gaze of others and magnified imagination. Clearly distinguish between external variables beyond my control and the existential choices for which I am truly responsible.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Michel de Montaigne, Essays (Essais)]\nWhat am I most afraid of these days? How much of that fear is something that will actually happen, and how much has been inflated by other people's eyes or my own imagination? Which single choice in it is truly mine to answer for?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Tower Hermit Who Mapped the Self",
       "storyQuote": "“The greatest thing in the world is to know how to belong to oneself.”",
       "storyParagraphs": [
@@ -252,8 +252,8 @@
       ],
       "whyItWorks": "Montaigne's method of radical self-examination strips away social noise and the tyranny of external validation. By using the AI as an impartial mirror to objectify your anxieties, you reclaim sovereignty over your inner peace.",
       "followUps": [
-        "If the worst-case scenario you fear were to actually unfold, would it truly diminish your inherent worth from Montaigne's perspective?",
-        "Once you strip away the lens of societal expectations, what is the single most authentic pursuit left in your life?"
+        "If the worst case I fear actually happened, would Montaigne say it had damaged my worth?",
+        "With everyone else's expectations stripped away, what is the one thing in my life I find truly worthwhile?"
       ]
     }
   },
@@ -266,13 +266,13 @@
     "thinker": "수전 손택 (Susan Sontag)",
     "book": "『타인의 고통 (Regarding the Pain of Others)』",
     "year": "2003",
-    "prompt": "최근 뉴스나 SNS를 통해 마주한 타인의 비극이나 고통에 대해, 나는 진정한 슬픔과 연대를 느꼈는가, 아니면 순간적인 도덕적 만족감이나 단순한 관전자의 흥미로 소비하고 지나쳤는가? 나의 디지털 시선이 머무는 곳과 외면하는 곳의 경계는 무엇이며, 이것이 나의 도덕적 감수성을 어떻게 마비시키고 있는지 철저히 분석해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 수전 손택 『타인의 고통 (Regarding the Pain of Others)』]\n나는 최근 화면 속에서 본 누군가의 고통 앞에서 멈추었는가, 스쳐 지나갔는가? 내가 오래 바라보는 고통과 외면하는 고통은 어떻게 다른가? 나는 안타까워하는 것으로 할 일을 다 했다고 느낀 적이 있는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "이미지와 폭력 사이에서 던진 위대한 문학적 경고",
     "storyQuote": "고통받는 타인의 이미지를 바라보는 우리의 시선은 과연 윤리적인가, 아니면 단순한 구경꾼의 시선인가?",
     "storyParagraphs": [
-      "2003년, 미국의 문화비평가이자 작가인 수전 손택은 생애 마지막 저서인 『타인의 고통 (Regarding the Pain of Others)』을 세상에 내놓았습니다. 그녀는 1977년작 『사진에 대하여』 이후 수십 년간 미디어와 사진이 인간의 감각과 윤리에 미치는 영향을 추적해 왔으며, 이 책을 통해 전쟁과 재난의 참혹한 이미지가 일상적으로 범람하는 현대 사회를 날카롭게 해부했습니다.",
-      "손택은 사람들이 타인의 고통을 담은 사진을 보며 습관적으로 분노하고 슬퍼하지만, 정작 그 이미지가 소비되는 순간 폭력은 하나의 스펙터클(spectacle)로 전락한다고 경고합니다. 비극이 너무나 손쉽게 소비되면서 우리는 오히려 현실의 고통에 무감각해지고, 진정한 연대 대신 값싼 동정심이나 일시적 도덕적 우월감에 빠져들기 쉽다는 것입니다.",
-      "그녀의 지적은 스마트폰과 알고리즘이 지배하는 오늘날의 디지털 환경에서 더욱 섬뜩한 예언으로 다가옵니다. 수많은 재난과 비극이 피드 위를 스쳐 지나갈 때, 우리는 과연 타인의 고통 앞에 진정으로 멈춰 서 있는지, 아니면 관전자의 안전한 거리를 유지하며 우리의 감정을 소비하고 있는지 손택의 예리한 시선은 오늘도 우리에게 불편하지만 피할 수 없는 질문을 던집니다."
+      "2003년, 미국의 비평가이자 작가인 수전 손택은 생전에 펴낸 마지막 책 『타인의 고통 (Regarding the Pain of Others)』을 세상에 내놓았습니다. 1977년작 『사진에 관하여』 이후 다시 사진으로 돌아온 그녀는, 전쟁과 재난의 참혹한 이미지가 일상적으로 흘러드는 사회에서 '본다는 것'이 무엇인지 물었습니다.",
+      "흥미로운 점은 손택이 이 책에서 자신의 옛 주장을 스스로 되짚는다는 것입니다. 『사진에 관하여』에서 그녀는 고통의 이미지가 반복되면 사람들이 무뎌진다고 썼지만, 26년 뒤에는 그 생각이 정말 맞는지 다시 묻습니다. 그리고 모든 것이 구경거리가 되었다고 말하는 태도 역시 안전한 곳에 있는 사람의 특권일 수 있다고 지적합니다.",
+      "그 물음은 스마트폰과 알고리즘이 지배하는 오늘 더 무겁게 다가옵니다. 수많은 재난이 피드 위를 스쳐 지나갈 때, 이미지는 우리를 저절로 선하게도 무디게도 만들지 않습니다. 연민이 행동으로 이어지지 않으면 시든다는 그녀의 말처럼, 남는 것은 보고 난 뒤 무엇을 할 것인가라는 질문입니다."
     ],
     "whyItWorks": "디지털 시대의 피로감과 도덕적 무감각을 정확히 찌르는 질문으로, AI와의 대화를 통해 자신의 정보 소비 습관과 타인에 대한 공감 능력을 객관적으로 메타인지하게 만듭니다.",
     "followUps": [
@@ -283,15 +283,15 @@
       "editionLabel": "Archive",
       "title": "When We Consume the Pain of Others Behind a Screen: Susan Sontag's Warning",
       "thinker": "Susan Sontag",
-      "book": "“Regarding the Pain of Others”",
+      "book": "Regarding the Pain of Others",
       "year": "2003",
-      "prompt": "When I encounter tragedies and suffering on the news or social media, do I feel genuine sorrow and solidarity, or do I consume them for fleeting moral satisfaction or casual spectator curiosity? Where do I draw the line between the digital sights I linger on and those I scroll past, and how is this numbing my moral sensitivity? Analyze this rigorously.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Susan Sontag, Regarding the Pain of Others]\nWhen I last saw someone's suffering on a screen, did I stop or scroll past? How does the pain I look at differ from the pain I avoid? Have I ever felt that being sorry was enough?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "A Profound Warning on the Ethics of Images and Violence",
       "storyQuote": "Are our eyes that gaze upon the suffering of others truly ethical, or are they merely the eyes of a spectator?",
       "storyParagraphs": [
-        "In 2003, American cultural critic and essayist Susan Sontag published her final book, “Regarding the Pain of Others.” Having spent decades exploring how media and photography shape human perception and ethics—beginning with her seminal 1977 work “On Photography”—Sontag delivered a sharp dissection of a modern society saturated with the daily horrors of war and disaster.",
-        "Sontag warned that while people habitually express outrage and grief when viewing images of suffering, the moment those images are endlessly consumed, violence is reduced to a mere spectacle. As tragedies are packaged for easy consumption, we risk becoming desensitized to actual suffering, replacing genuine solidarity with cheap sentimentality or temporary moral superiority.",
-        "Her insights read as an even more chilling prophecy in today's algorithm-driven digital landscape. As countless disasters flash across our feeds, Sontag's piercing perspective forces us to confront an uncomfortable truth: are we truly pausing before the pain of others, or are we simply consuming our own emotional reactions from the safe distance of spectators?"
+        "In 2003 the American critic and essayist Susan Sontag published Regarding the Pain of Others, the last book to appear in her lifetime. Returning to photography decades after On Photography (1977), she asked what it means to look, in a society where images of war and disaster arrive every day.",
+        "What makes the book striking is that Sontag questions herself. In On Photography she had written that repeated images of suffering leave us numb; twenty-six years later she asks whether that is really true. She also suggests that declaring everything a spectacle can be a privilege of those who live in safety.",
+        "The question weighs more in an age of phones and algorithms. As disasters slide past in our feeds, images do not by themselves make us good or numb. Compassion, she wrote, withers unless it is turned into action, and so what remains is the question of what we do after we have looked."
       ],
       "whyItWorks": "This prompt cuts straight through digital fatigue and moral numbness, leveraging AI to help you meta-analyze your information consumption habits and authentic capacity for empathy.",
       "followUps": [
@@ -307,15 +307,15 @@
     "category": "philosophy",
     "title": "우리의 삶을 지배하는 보이지 않는 리듬, 에로스와 타나토스",
     "thinker": "지그문트 프로이트 (Sigmund Freud)",
-    "book": "『쾌락원칙의 피어(Beyond the Pleasure Principle)』",
+    "book": "『쾌락 원칙을 넘어서 (Beyond the Pleasure Principle)』",
     "year": "1920",
-    "prompt": "내가 무의식적으로 삶을 건설하려는 '에로스(Eros)'의 추동과, 모든 긴장을 해소하고 정지상태로 돌아가려는 파괴적·회귀적 '타나토스(Thanatos)'의 충동 사이에서 어느 한쪽으로 치우쳐 있는지 내 최근의 말버릇과 반복 행동을 바탕으로 분석해 줘. 특히 내가 무언가를 지나치게 집착해 쌓아 올리거나, 반대로 은근히 파괴하고 포기하고 싶어 하는 순간들이 각각 어느 충동에서 비롯된 것인지 심층적으로 진단해 줄 수 있을까?",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 지그문트 프로이트 『쾌락 원칙을 넘어서 (Beyond the Pleasure Principle)』]\n나는 무엇을 자꾸 쌓아 올리고, 무엇을 은근히 무너뜨리고 싶어 하는가? 아픈 줄 알면서도 되풀이하는 일이 있다면 무엇인가? 그 반복은 나를 살리는 쪽인가, 멈추게 하는 쪽인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "제1차 세계대전의 참상 속에서 인간 본성의 가장 어두운 심연을 응시하다",
-    "storyQuote": "모든 생명은 결국 원초적 무기물 상태로 돌아가려는 관성을 지니고 있다.",
+    "storyQuote": "모든 생명은 결국 처음의 고요한 무기물 상태로 돌아가려 한다.",
     "storyParagraphs": [
-      "1920년 출간된 지그문트 프로이트의 『쾌락원칙의 피어(Beyond the Pleasure Principle)』는 그의 평생에 걸친 정신분석 이론에서 가장 거대한 전환점을 이룬 저작입니다. 당시 60대였던 프로이트는 제1차 세계대전의 참혹한 비극을 목격했고, 참전 용사들이 겪는 반복적인 전쟁 트라우마와 죽음의 공포를 치료하는 과정에서 깊은 지적 충격을 받았습니다.",
-      "이전까지 프로이트의 정신분석학은 인간이 오직 쾌락을 추구하고 고통을 피하려는 '쾌락원칙'에 의해 지배된다고 보았습니다. 그러나 전쟁의 참상 속에서 환자들이 고통스러운 기억을 끊임없이 악몽으로 재현하며 스스로를 다시 궁지로 몰아넣는 기이한 반복 강박(Repetition Compulsion)을 발견하면서, 그는 쾌락원칙만으로는 인간을 설명할 수 없음을 깨달았습니다.",
-      "이에 그는 인간의 마음속에 생명을 창조하고 연결하려는 본능인 '에로스'와 함께, 모든 생물학적 긴장을 완전히 소멸시키고 무기물의 안정된 상태로 돌아가려는 근원적 파괴 충동인 '타나토스(죽음 본능)'가 대립하고 있다는 대담한 가설을 내놓았습니다. 이 책은 인간이 왜 종종 스스로를 파괴하거나 파멸로 이끄는 선택을 무의식적으로 반복하는지에 대한 가장 도발적이고 심오한 학술적 해답입니다."
+      "1920년 출간된 지그문트 프로이트의 『쾌락 원칙을 넘어서』는 그의 정신분석 이론에서 가장 큰 전환점을 이룬 저작입니다. 당시 60대였던 프로이트는 제1차 세계대전을 겪은 뒤, 참혹한 전투의 순간을 꿈속에서 거듭 되풀이하는 참전 군인들의 사례에 주목했습니다.",
+      "이전까지 프로이트의 정신분석학은 인간의 마음이 쾌락을 추구하고 고통을 피하려는 '쾌락 원칙'을 따른다고 보았습니다. 그러나 괴로운 기억을 스스로 되풀이하는 '반복 강박(Repetition Compulsion)'은 이 원칙만으로 설명되지 않았습니다.",
+      "이에 그는 생명을 만들고 연결하려는 '에로스'와 함께, 모든 긴장을 없애고 무기물의 상태로 돌아가려는 '죽음 충동'이 있다는 대담한 가설을 내놓았습니다. 흔히 쓰는 '타나토스'라는 이름은 프로이트가 책에 쓴 말이 아니라 다른 정신분석가들을 통해 퍼진 용어입니다. 이 가설은 지금도 논쟁적이지만, 우리가 왜 아픈 일을 되풀이하는지를 묻는 가장 도발적인 시도로 남아 있습니다."
     ],
     "whyItWorks": "AI는 방대한 데이터베이스 속에서 우리의 반복 습관과 말버릇에 숨겨진 파괴적 회귀 충동(타나토스)과 건설적 욕망(에로스)의 줄다리기를 냉철하게 포착해, 자기 파괴적 패턴의 원인을 거울처럼 비춰줍니다.",
     "followUps": [
@@ -326,15 +326,15 @@
       "editionLabel": "Archive",
       "title": "The Invisible Rhythms Governing Our Lives: Eros and Thanatos",
       "thinker": "Sigmund Freud",
-      "book": "\"Beyond the Pleasure Principle\"",
+      "book": "Beyond the Pleasure Principle",
       "year": "1920",
-      "prompt": "Analyze my recent verbal habits and repetitive behaviors to determine whether I am currently leaning more toward Eros—the drive to build and connect—or Thanatos—the destructive, regressive impulse to dissolve all tension and return to inertia. Specifically, diagnose whether my obsessive efforts to construct certain areas of my life, or conversely, my subtle urges toward self-sabotage and surrender, stem from these foundational drives.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Sigmund Freud, Beyond the Pleasure Principle]\nWhat do I keep building up, and what do I secretly want to let fall? Is there something I repeat even though I know it hurts? Does that repetition move me toward life or toward standing still?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Staring into the Abyss of Human Nature Amid the Ruins of World War I",
-      "storyQuote": "All living matter yearns to return to the quiet, inorganic peace of non-existence.",
+      "storyQuote": "All living things strive, in the end, to return to the quiet of the inorganic.",
       "storyParagraphs": [
-        "Published in 1920, Sigmund Freud’s 'Beyond the Pleasure Principle' marked a monumental turning point in his psychoanalytic framework. In his sixties at the time, Freud bore witness to the cataclysmic horrors of World War I and was deeply unsettled by the recurring war neuroses and traumatic nightmares plaguing returning soldiers.",
+        "Published in 1920, Sigmund Freud's Beyond the Pleasure Principle marked a major turning point in psychoanalysis. Freud, in his sixties, had lived through World War I, and he was struck by the cases of soldiers who relived their worst moments again and again in dreams.",
         "Until then, psychoanalysis posited that human behavior was primarily governed by the 'pleasure principle'—the relentless pursuit of pleasure and avoidance of pain. However, observing how traumatized patients compulsively re-enacted painful memories through nightmares, seemingly driving themselves back into torment, forced Freud to realize that the pleasure principle alone was insufficient.",
-        "This led him to formulate the provocative hypothesis of a primal dualism: alongside 'Eros,' the life instinct driving creation and connection, exists 'Thanatos,' the death instinct, an inherent drive pushing all living organisms to shed tension and revert to a state of inanimate stillness. This seminal work remains the definitive exploration of why humans unconsciously gravitate toward self-destruction and repetition."
+        "This led him to a bold hypothesis: alongside Eros, the drive to create and connect, there is a death drive that seeks to dissolve all tension and return to an inanimate state. The familiar name 'Thanatos' does not appear in Freud's own writings; it spread through other analysts. The theory is still disputed, yet it remains one of the most provocative attempts to ask why we repeat what hurts us."
       ],
       "whyItWorks": "An AI acts as an objective mirror, tracing the subterranean tug-of-war between your creative aspirations and self-sabotaging regressions hidden deep within everyday habits.",
       "followUps": [
@@ -351,8 +351,8 @@
     "title": "타인의 시선이라는 거대한 가면에 짓눌릴 때: 에리히 프롬이 던지는 해방의 문장",
     "thinker": "에리히 프롬 (Erich Fromm)",
     "book": "『소유냐 존재냐 (To Have or to Be?)』",
-    "year": "1976년",
-    "prompt": "내가 '소유'하는 것(학위, 지위, 관계, 재산)이 사라져도 오직 '존재' 자체만으로 온전하다고 느낄 수 있는 영역은 내 삶에서 어디입니까? 내가 타인의 인정을 받기 위해 필사적으로 수집해 온 자격증 같은 페르소나는 무엇이며, 그것을 내려놓았을 때 마주하게 되는 진짜 나의 맨얼굴을 묘사해 주세요.",
+    "year": "1976",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 에리히 프롬 『소유냐 존재냐 (To Have or to Be?)』]\n직함, 성과, 관계, 재산을 모두 내려놓아도 여전히 나라고 부를 수 있는 것은 무엇인가? 남에게 인정받으려고 가장 열심히 모아 온 것은 무엇이며, 그것이 없는 나는 어떤 얼굴을 하고 있는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "풍요 속의 영적 굶주림을 진단한 인본주의 심리학자의 경고",
     "storyQuote": "우리는 더 많이 소유하기 위해 존재의 에너지를 탕진하고, 결국 우리가 소유한 것들에게 거꾸로 지배당한다.",
     "storyParagraphs": [
@@ -360,7 +360,7 @@
       "프롬은 우리가 타인의 인정이나 사회적 타이틀을 수집하는 데 삶의 에너지를 소모할수록, 정작 내면의 살아있는 경험과 자발성은 메말라간다고 경고했습니다. 그는 소유를 넘어선 '존재 양식(Mode of Being)'으로의 전환을 제안했습니다. 존재 양식은 외부의 평가나 성과에 의존하지 않고, 지금 이 순간 자신의 내면에서 우러나오는 능동적인 활동과 진정한 교감에 몰입하는 태도를 뜻합니다.",
       "1976년 출간된 이 책은 자본주의 고도화 속에서 정체성을 잃어버린 현대인들에게 깊은 충격을 주었습니다. 프롬의 통찰은 단순히 물건을 아끼라는 검소함의 메시지가 아닙니다. 그것은 '내가 무엇을 가졌는가'가 아니라 '내가 어떤 사람으로 살아가고 있는가'라는 질문을 통해, 타인의 시선이라는 거대한 감옥에서 우리를 해방시키는 급진적인 실존적 처방전입니다."
     ],
-    "whyItWorks": "AI는 객관적 지표와 성과를 바탕으로 우리를 평가하는 데 익숙합니다. 이 프롬프트는 AI에게 '소유'의 데이터를 일시 소거하게 만들고, 당신의 '존재' 그 자체를 언어화하도록 강제함으로써 타인의 가치관에서 벗어나 독립된 자아를 마주하게 돕습니다.",
+    "whyItWorks": "우리는 스스로를 소개할 때 대개 가진 것부터 말합니다. AI에게 '가진 것'을 지운 나를 대신 말하게 하면, 직함과 성과 뒤에 남는 나의 모습이 낯설고도 또렷하게 드러납니다.",
     "followUps": [
       "내가 '소유'해야만 안심이 되는 대상이나 타이틀을 하나만 골라, 그것이 내 삶에서 사라진다면 내 정체성의 어떤 부분이 가장 먼저 무너질 것 같은가?",
       "타인의 평가나 사회적 보상과 상관없이, 오직 내 안의 '존재적 기쁨'만으로 완전히 충만했던 최근의 순간은 언제인가?"
@@ -369,9 +369,9 @@
       "editionLabel": "Archive",
       "title": "When Drowning in the Eyes of Others: Erich Fromm's Radical Prescription for Liberation",
       "thinker": "Erich Fromm",
-      "book": "『To Have or to Be?』",
+      "book": "To Have or to Be?",
       "year": "1976",
-      "prompt": "Where in your life do you feel completely whole based solely on your 'being,' even if all your 'havings'—titles, status, relationships, and assets—were stripped away? What are the credentials or personas you desperately collect for external validation, and what does your raw, unclothed self look like when you set them down?",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Erich Fromm, To Have or to Be?]\nIf I set down my titles, achievements, relationships and possessions, what would still be me? What have I worked hardest to collect for other people's approval, and what does my face look like without it?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Humanist Psychoanalyst Who Diagnosed Spiritual Starvation Amid Material Abundance",
       "storyQuote": "We exhaust the energy of our being in order to have more, and in the end, we are dominated by the very things we own.",
       "storyParagraphs": [
@@ -379,10 +379,10 @@
         "Fromm warned that the more energy we expend accumulating social recognition and titles, the more our inner vitality and spontaneity wither away. He proposed a shift toward the 'mode of being,' which relies not on external evaluations or achievements, but on active engagement, genuine connection, and the spontaneous expression of one's inner capacities in the present moment.",
         "Published in 1976, this book delivered a sobering awakening to individuals losing their identity amidst hyper-capitalism. Fromm’s insight is not a mere call for material frugality; it is a radical existential prescription that liberates us from the grand prison of other people's expectations by shifting the core question from 'What do I own?' to 'Who am I actually becoming?'"
       ],
-      "whyItWorks": "AI is inherently optimized to evaluate us based on metrics and achievements. This prompt instructs the AI to bypass your data of 'having' and articulate the raw data of your 'being,' helping you break free from external value systems and reclaim an independent self.",
+      "whyItWorks": "Asked who we are, most of us begin with what we have. Letting an AI speak for the you that remains once the 'having' is erased brings an unfamiliar but clear face into view.",
       "followUps": [
-        "Pick a single title or possession that provides you with a false sense of security; if it vanished tomorrow, which part of your identity would collapse first?",
-        "When was the last time you experienced a moment of purely existential joy—completely divorced from external rewards or social praise?"
+        "Pick one title or possession that makes me feel secure. If it vanished tomorrow, which part of my identity would collapse first?",
+        "When was the last time I was fully happy just to be, apart from any reward or praise?"
       ]
     }
   },
@@ -394,13 +394,13 @@
     "title": "내 인생의 속도는 진짜 나의 것인가",
     "thinker": "헨리 데이비드 소로 (Henry David Thoreau)",
     "book": "『월든 (Walden)』",
-    "year": "1854년",
-    "prompt": "나는 과연 남들의 속도에 맞춰 달리기 위해 매일 어떤 불필요한 짐을 짊어지고 있는가? 내 삶에서 '필수적이지 않은 것들'을 모두 걷어낸다면, 진정으로 남는 내 삶의 본질은 무엇인지 낱낱이 분석해 줘.",
+    "year": "1854",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 헨리 데이비드 소로 『월든 (Walden)』]\n나는 지금 누구의 속도로 살고 있는가? 매일 지고 다니지만 사실은 없어도 되는 짐은 무엇인가? 그것을 다 내려놓고도 끝까지 남겨 둘 한 가지는 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "숲속 오두막에서 찾아낸 자발적 가난과 시간의 주인",
-    "storyQuote": "우리가 부지런하다는 것은 개미들처럼 부지런하다는 뜻일 뿐, 우리가 진정으로 무엇을 위해 바쁘게 사는지 우리는 모른다.",
+    "storyQuote": "부지런한 것만으로는 충분하지 않다. 개미도 부지런하다. 우리는 무엇을 위해 부지런한가?",
     "storyParagraphs": [
-      "1845년 여름, 하버드대를 졸업한 헨리 데이비드 소로는 매사추세츠주 콩코드 근처 월든 호수가에 직접 도끼를 들고 작은 오두막을 지었습니다. 그곳에서 그는 2년 2개월 동안 철저히 자급자족하며 문명사회의 속도계에서 스스로를 내려놓는 실험을 감행했습니다.",
-      "당시는 철도가 부설되고 산업혁명으로 인해 사람들이 시계에 얽매여 맹목적으로 일하기 시작하던 시기였습니다. 소로는 인간이 기술과 자본의 편리함을 얻는 대신 자신의 '시간'이라는 가장 소중한 자산을 저당 잡히고 있다고 경고하며, 물질적 소유를 최소화하는 '자발적 단순성(Voluntary Simplicity)'을 실천했습니다.",
+      "1845년 봄, 하버드대를 졸업한 헨리 데이비드 소로는 빌린 도끼를 들고 매사추세츠주 콩코드 근처 월든 호숫가에 작은 오두막을 짓기 시작했습니다. 그해 7월 4일부터 2년 2개월 남짓 그곳에 살며, 되도록 자기 손으로 먹고살면서 문명사회의 속도에서 한 발 물러서는 실험을 했습니다.",
+      "당시는 철도가 놓이고 사람들이 시계에 맞춰 일하기 시작하던 시기였습니다. 소로는 인간이 기술과 편리함을 얻는 대신 '시간'이라는 가장 소중한 자산을 내주고 있다고 보았고, 꼭 필요한 것만으로 사는 삶을 직접 시험했습니다. 훗날 '자발적 단순함(Voluntary Simplicity)'이라 불리게 될 삶의 방식입니다.",
       "그의 저서 『월든』은 단순한 자연 에세이가 아니라, 사회가 강요하는 끊임없는 생산성과 소비의 루프에서 벗어나 '내 영혼의 진짜 속도'를 되찾기 위한 치열한 실존적 선언문입니다. 그는 우리가 짊어진 짐의 대부분은 타인의 시선이 만든 가짜 필수품이라고 고발합니다."
     ],
     "whyItWorks": "AI는 사회적 통념이나 현대인의 바쁜 일상에 얽매이지 않고 객관적으로 메타인지를 작동시킬 수 있는 거울 역할을 합니다. 소로의 관점을 빌려오면, 내가 '원해서' 하는 선택과 '남들 눈 때문에' 억지로 붙잡고 있는 삶의 거품을 정확하게 분리해 볼 수 있습니다.",
@@ -414,12 +414,12 @@
       "thinker": "Henry David Thoreau",
       "book": "Walden",
       "year": "1854",
-      "prompt": "What unnecessary baggage am I carrying every day just to keep pace with everyone else? Strip away everything that isn't truly essential from my life, and break down what remains at the core—what actually belongs to me.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Henry David Thoreau, Walden]\nWhose pace am I living at? What do I carry every day that I could do without? If I put all of it down, what is the one thing I would still keep?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Voluntary Simplicity and Reclaiming Time in a Cabin in the Woods",
       "storyQuote": "It is not enough to be industrious; so are the ants. What are we industrious about?",
       "storyParagraphs": [
-        "In the summer of 1845, Harvard-educated Henry David Thoreau picked up a borrowed axe and built a small wooden cabin beside Walden Pond near Concord, Massachusetts. For two years and two months, he lived largely off his own hands in a deliberate experiment to step off the speedometer of industrial society.",
-        "Railroads were cutting through the countryside and factory clocks were beginning to dictate human hours. Thoreau warned that in trading simplicity for convenience, people were mortgaging their most irreplaceable asset—time itself—and practiced 'voluntary simplicity' to see what remained when external noise fell silent.",
+        "In the spring of 1845, Harvard-educated Henry David Thoreau picked up a borrowed axe and began building a small wooden cabin beside Walden Pond near Concord, Massachusetts. He moved in on July 4 and stayed a little over two years, living largely by his own hands in a deliberate experiment to step off the speedometer of industrial society.",
+        "Railroads were cutting through the countryside and clocks were beginning to dictate human hours. Thoreau warned that in trading simplicity for convenience, people were mortgaging their most irreplaceable asset, time itself. He tested a life pared to essentials, the kind later generations would call 'voluntary simplicity.'",
         "Walden is far more than a nature diary; it is an existential manifesto for reclaiming the native tempo of one's soul from the endless loop of performative productivity and consumption. Most of what weighs us down, Thoreau argues, are counterfeit necessities borrowed from other people's eyes."
       ],
       "whyItWorks": "An AI has no stake in keeping up appearances or conforming to hustle culture, making it an unusually clear mirror for metacognition. Borrowing Thoreau's lens helps you cleanly separate choices made out of genuine desire from burdens carried only for the crowd.",
@@ -438,7 +438,7 @@
     "thinker": "지그문트 프로이트 (Sigmund Freud)",
     "book": "『일상생활의 정신병리학』 & 『꿈의 해석』",
     "year": "1901 / 1904",
-    "prompt": "지금까지 우리 대화를 바탕으로 생각해 봐. 내가 깨닫지 못한 채 아주 세련되고 합리적인 방식으로 나 자신을 방해(Self-Sabotage)하고 있다면, 어떤 식으로 그러고 있을 것 같아? 내가 \"신중함\"이나 \"현실적 판단\"이라고 포장하지만 실은 두려움에서 비롯된 패턴을 짚어 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 지그문트 프로이트 『일상생활의 정신병리학』 & 『꿈의 해석』]\n나는 어떤 세련되고 그럴듯한 말로 나 자신을 방해하고 있는가? 내가 '신중함'이나 '현실적 판단'이라고 부르지만 사실은 두려움에서 나온 습관은 무엇인가? 나는 그것을 언제부터 알고 있었는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "프로이트는 왜 사소한 '말실수'에 그토록 집착했을까?",
     "storyQuote": "사소한 말실수와 망각은 우연이 아니라, 의식의 검열을 뚫고 새어 나온 무의식의 정직한 고백이다.",
     "storyParagraphs": [
@@ -457,7 +457,7 @@
       "thinker": "Sigmund Freud",
       "book": "The Psychopathology of Everyday Life & The Interpretation of Dreams",
       "year": "1901 / 1904",
-      "prompt": "Based on our conversations so far, if I am sabotaging myself in a remarkably polished, reasonable-sounding way without realizing it, how am I doing it? Point out the patterns I disguise as 'prudence' or 'realistic judgment' that are actually driven by fear.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Sigmund Freud, The Psychopathology of Everyday Life & The Interpretation of Dreams]\nWhat polished, reasonable words do I use to get in my own way? Which habit do I call 'prudence' or 'being realistic' when it really comes from fear? And how long have I known?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Why Was Freud So Obsessed with Tiny Slips of the Tongue?",
       "storyQuote": "Small slips and sudden forgetting are rarely accidents; they are honest confessions slipping past the mind's censor.",
       "storyParagraphs": [
@@ -481,15 +481,15 @@
     "thinker": "칼 구스타프 융 (Carl Jung)",
     "book": "그림자 작업 (Shadow Work) & 투사 이론",
     "year": "분석심리학",
-    "prompt": "나는 타인의 [유독 거슬리거나 화가 나는 특징]을 정말 싫어해. 칼 융의 그림자 심리학 관점에서, 이 특성이 내 안에도 숨어 있을 가능성과 내가 왜 그 부분을 억압하게 되었는지 분석해 줘. 반대로 내가 남에게서 유독 부러워하는 '황금 그림자(억압된 재능)'는 무엇일지도 함께 추론해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 칼 구스타프 융 그림자 작업 (Shadow Work) & 투사 이론]\n나는 어떤 사람을 유독 견디지 못하는가? 그 모습이 내 안에도 있다면 어디에 숨어 있는가? 반대로 내가 남몰래 부러워하는 사람의 빛나는 점 가운데, 사실은 내가 접어 둔 나의 재능은 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "우리를 미치게 만드는 그 사람, 사실은 내 안의 거울이다",
     "storyQuote": "우리가 스스로 받아들이지 못한 특성은 타인에게 투사되어, 가장 거슬리는 결점으로 돌아온다.",
     "storyParagraphs": [
       "칼 융은 인간이 사회적 기대에 맞추어 자라면서 \"이건 나쁘다\", \"이건 보여주면 안 된다\"며 무의식 지하실에 가두어 둔 자아의 조각들을 '그림자(Shadow)'라고 불렀습니다.",
-      "흥미로운 점은 융이 발견한 '투사(Projection)' 메커니즘입니다. 우리는 자기 안에 숨겨 둔 그림자를 스스로는 전혀 보지 못하면서, 똑같은 특성을 가진 타인을 만나면 유독 과도하게 짜증 내거나 분노합니다.",
-      "더 놀라운 개념은 '황금 그림자(Golden Shadow)'입니다. 그림자 속에는 어두운 결점만 있는 게 아니라, \"현실적이지 않다\"거나 \"튀면 안 된다\"는 말에 눌려 포기해 버린 창의성·야망·기쁨 같은 빛나는 재능도 함께 잠들어 있습니다."
+      "흥미로운 점은 '투사(Projection)'라는 마음의 작용입니다. 우리는 자기 안에 숨겨 둔 그림자를 스스로는 전혀 보지 못하면서, 똑같은 특성을 가진 타인을 만나면 유독 과도하게 짜증 내거나 분노합니다.",
+      "더 놀라운 것은 후대의 융 심리학자들이 '황금 그림자(Golden Shadow)'라고 부른 부분입니다. 그림자 속에는 어두운 결점만 있는 게 아니라, \"현실적이지 않다\"거나 \"튀면 안 된다\"는 말에 눌려 포기해 버린 창의성·야망·기쁨 같은 빛나는 재능도 함께 잠들어 있습니다."
     ],
-    "whyItWorks": "자신의 단점을 직접 묻는 것보다 \"내가 싫어하는 타인\"과 \"부러워하는 타인\"을 재료로 던져 줄 때 심리적 방어벽이 낮아지고 훨씬 정확한 자기 통찰이 나옵니다.",
+    "whyItWorks": "단점을 직접 물으면 방어부터 하게 됩니다. 내가 싫어하고 부러워한 사람들의 이야기를 재료로 AI가 대신 답하면, 방어벽이 낮아져 훨씬 정확한 자기 통찰이 나옵니다.",
     "followUps": [
       "그 그림자가 사실은 나를 보호하기 위해 어떤 역할을 해 왔다고 볼 수 있을까?",
       "내 안의 황금 그림자를 이번 주에 아주 작게라도 꺼내 쓸 수 있는 행동 하나를 제안해 줘."
@@ -500,13 +500,13 @@
       "thinker": "Carl Gustav Jung",
       "book": "Shadow Work & Projection Theory",
       "year": "Analytical Psychology",
-      "prompt": "I genuinely cannot stand [a specific trait in others that irritates or angers me]. Through Carl Jung's shadow psychology, analyze how this trait might also live within me and why I learned to suppress it. At the same time, infer what 'golden shadow'—an unlived strength or talent—I might secretly envy in others.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Carl Gustav Jung, Shadow Work & Projection Theory]\nWhat kind of person can I not stand? If that trait also lives in me, where is it hiding? And among the qualities I secretly envy in others, which one is a talent of my own that I folded away?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Person Who Drives You Crazy Is Often a Mirror of What You Locked Away",
       "storyQuote": "Everything that irritates us about others can lead us to an understanding of ourselves.",
       "storyParagraphs": [
         "Carl Jung coined the term 'Shadow' for the parts of ourselves we locked into the basement of the unconscious while growing up—traits labeled 'too selfish,' 'too loud,' or 'unacceptable' by family and society.",
         "What makes the Shadow uncanny is 'projection.' Unable to see the disowned piece inside ourselves, we experience an outsized flash of irritation or moral outrage whenever we encounter someone else displaying that exact quality.",
-        "Even more striking is Jung's 'Golden Shadow.' The basement doesn't hold only flaws; it also holds radiant capacities—creativity, audacity, joy, or ambition—we buried after being told not to stand out or dream too big."
+        "Even more striking is what later Jungians came to call the 'golden shadow.' The basement doesn't hold only flaws; it also holds radiant capacities—creativity, audacity, joy, or ambition—we buried after being told not to stand out or dream too big."
       ],
       "whyItWorks": "Examining our flaws head-on triggers defensiveness, whereas using 'people who annoy me' and 'people I secretly envy' as raw material lowers the guard and unlocks surprisingly accurate self-insight.",
       "followUps": [
@@ -524,7 +524,7 @@
     "thinker": "프리드리히 니체 (Friedrich Nietzsche)",
     "book": "『즐거운 학문 (The Gay Science)』",
     "year": "1882 / 1887",
-    "prompt": "지금부터 니체의 '영원회귀' 속 악마가 되어 나에게 말해 줘. 지금까지 네가 아는 내 삶의 방식, 고민, 습관 그대로를 단 하나도 바꾸지 않고 영원히 반복해야 한다면, 내가 가장 먼저 이를 갈며 저주할 순간은 무엇이고 반대로 \"이 순간이라면 영원히 다시 살겠다\"고 외칠 장면은 무엇일지 분석해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 프리드리히 니체 『즐거운 학문 (The Gay Science)』]\n가장 외로운 밤에 악마가 찾아와 말한다. '너는 지금 이 삶을 하나도 바꾸지 못한 채 영원히 되풀이하게 될 것이다.' 나는 내 하루의 어느 장면에서 이를 갈며 악마를 저주하고, 어느 장면에서 '그렇다면 한 번 더!'라고 외치겠는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "가장 고독한 밤에 찾아온 악마의 질문",
     "storyQuote": "지금 네가 살고 있는 이 삶을 똑같은 순서로 무수히 다시 살아야 한다면, 너는 악마를 저주할 것인가, 신이라 부를 것인가?",
     "storyParagraphs": [
@@ -543,7 +543,7 @@
       "thinker": "Friedrich Nietzsche",
       "book": "The Gay Science",
       "year": "1882 / 1887",
-      "prompt": "Act as the demon in Nietzsche's 'eternal recurrence' and speak to me directly. If I had to relive my current habits, anxieties, and daily choices down to the tiniest detail—unchanged, for all eternity—which moments would make me gnash my teeth in despair, and which scenes would make me cry out, 'I would live this forever'?",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Friedrich Nietzsche, The Gay Science]\nOn my loneliest night a demon comes and says: 'You will live this exact life again, unchanged, forever.' At which scene of my days would I gnash my teeth and curse the demon, and at which would I cry out, 'Then once more!'?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "A Demon's Question in the Loneliest Hour of the Night",
       "storyQuote": "If this life had to return to you countless times with nothing new in it, would you curse the demon or call him a god?",
       "storyParagraphs": [
@@ -567,7 +567,7 @@
     "thinker": "마르쿠스 아우렐리우스 (Marcus Aurelius)",
     "book": "『명상록 (Ta eis heauton / Meditations)』",
     "year": "약 170년 / 1558년 초간",
-    "prompt": "내 정체성과 말투, 고민을 들여다봐 줘. 이 중에서 진짜 내 본질에서 나온 생각과, 세상이나 직업적 역할에 물들어 쓰고 있는 \"사회적 가면\"을 구분해 줘. 만약 마르쿠스 아우렐리우스가 오늘 밤 내 책상 앞에 앉아 나에게만 보여줄 비공개 노트를 써 준다면 어떤 조언을 남길까?",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 마르쿠스 아우렐리우스 『명상록 (Ta eis heauton / Meditations)』]\n아무도 읽지 않을 수첩이라면 나는 오늘 밤 나에게 무엇이라고 쓰겠는가? 일과 역할이 물들인 '사회적 가면'과 가면을 벗은 나는 어디에서 갈라지는가? 그 수첩에 적힐 가장 솔직한 한 줄은 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "단 한 명의 독자도 예상하지 못했던 로마 황제의 비밀 수첩",
     "storyQuote": "황제라는 역할에 물들어 \"황제화(Caesarified)\"되지 않도록 조심하라.",
     "storyParagraphs": [
@@ -586,7 +586,7 @@
       "thinker": "Marcus Aurelius",
       "book": "Meditations (Ta eis heauton)",
       "year": "c. 170 AD / First printed 1558",
-      "prompt": "Look closely at my voice, my identity, and the problems I keep circling. Separate the thoughts that come from my true nature from the 'social mask' shaped by my job, status, or expectations. If Marcus Aurelius sat at my desk tonight to write a private note meant for my eyes only, what counsel would he leave?",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Marcus Aurelius, Meditations (Ta eis heauton)]\nIf no one would ever read my notebook, what would I write to myself tonight? Where do the social mask dyed by my work and roles and the person beneath it part ways? What is the most honest line in that notebook?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The Roman Emperor's Secret Notebook Meant for an Audience of One",
       "storyQuote": "Take care that you are not turned into a Caesar, that you are not dyed with this dye.",
       "storyParagraphs": [
@@ -610,7 +610,7 @@
     "thinker": "아르투어 쇼펜하우어 & 지그문트 프로이트",
     "book": "『소품과 부록 (Parerga and Paralipomena)』",
     "year": "1851 / 1921",
-    "prompt": "나는 혼자 있을 때([혼자일 때의 모습])와 사람들과 있을 때([함께일 때의 모습]) 다르게 행동해. 쇼펜하우어의 거리두기 우화 관점에서, 내가 타인과의 적정 거리를 맞추기 위해 치르고 있는 감정적 비용은 무엇인지 분석해 줘. 내가 억지로 짊어지고 있는 사회적 가면과 건강한 예의를 구분해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 아르투어 쇼펜하우어 & 지그문트 프로이트 『소품과 부록 (Parerga and Paralipomena)』]\n혼자 있을 때의 나와 사람들 속의 나는 무엇이 다른가? 나는 추워서 다가갔다가 가시에 찔린 적이 있는가? 지금 내가 지키는 거리는 예의인가, 아니면 다시 다치지 않으려는 방어인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "사실 고슴도치가 아니었다? 프로이트 책상 위 호저 조각상의 비밀",
     "storyQuote": "추위를 피해 바짝 붙으면 가시에 찔리고, 떨어지면 춥다. 마침내 찾아낸 적정 거리가 바로 예의와 매너다.",
     "storyParagraphs": [
@@ -629,7 +629,7 @@
       "thinker": "Arthur Schopenhauer & Sigmund Freud",
       "book": "Parerga and Paralipomena",
       "year": "1851 / 1921",
-      "prompt": "I notice I behave differently when I am alone ([how I am alone]) versus when I am with people ([how I am with others]). Through Schopenhauer's porcupine parable, analyze the emotional cost I am paying to maintain the right distance from others—and separate healthy courtesy from the exhausting mask I force myself to wear.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Arthur Schopenhauer & Sigmund Freud, Parerga and Paralipomena]\nHow is the person I am alone different from the one I am among people? Have I ever moved closer for warmth and been pricked by the quills? Is the distance I keep now courtesy, or a defense against being hurt again?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "Not Hedgehogs After All: The Secret Behind the Porcupine on Freud's Desk",
       "storyQuote": "Driven together by the cold, they prick each other with quills; driven apart, they freeze—until they discover the polite distance in between.",
       "storyParagraphs": [
@@ -649,38 +649,38 @@
     "date": "2026.12.01",
     "editionLabel": "아카이브",
     "category": "socratic",
-    "title": "답을 주지 않는 AI: 소크라테스식 6단계 역질문",
+    "title": "답 대신 질문: 소크라테스와 나의 여섯 번 문답",
     "thinker": "소크라테스 & 플라톤 (Socrates & Plato)",
     "book": "『테아이테토스 (Theaetetus)』 — 산파술",
     "year": "고대 그리스",
-    "prompt": "지금부터 소크라테스처럼 행동해 줘. 내가 고민하는 주제는 \"[나의 신념이나 고민]\"이야. 절대 네가 먼저 결론이나 조언을 주지 말고, 한 번에 딱 하나씩 총 6개의 질문을 던져서 내 전제의 빈틈을 파고들어 줘. 6개의 답을 모두 들은 뒤에야 내 표현을 빌려 숨어 있던 핵심을 정리해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 소크라테스 & 플라톤 『테아이테토스 (Theaetetus)』 — 산파술]\n내가 당연하다고 믿고 있는 생각 하나를 네가 골라 줘. 그리고 소크라테스가 그 믿음에 대해 한 번에 하나씩 여섯 번 묻고, 내가 여섯 번 답하는 문답 대본을 써 줘. 소크라테스의 질문도 나의 대답도 모두 네가 쓰는 거야. 여섯 번째 대답에서 나는 무엇을 안다고 착각했음을 깨닫는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "나는 가르치지 않는다, 다만 영혼의 출산을 도울 뿐",
     "storyQuote": "질문은 외부에서 지식을 주입하는 도구가 아니라, 이미 영혼 속에 잉태된 진실을 꺼내는 산파의 손길이다.",
     "storyParagraphs": [
       "플라톤의 대화편 『테아이테토스』에서 소크라테스는 자신의 대화법을 '산파술(maieutics)'에 비유합니다. 산파가 직접 아이를 낳는 것이 아니라 산모가 아이를 잘 낳도록 돕듯, 자신도 지혜를 주입하는 대신 질문을 통해 상대방 안에 잠들어 있던 생각을 밖으로 이끌어 낸다는 뜻입니다.",
       "소크라테스는 상대가 \"당연하다\"고 믿는 상식에서 출발해 집요하게 꼬리 질문을 던졌습니다. 그 과정에서 모순이 드러나면 상대는 비로소 \"내가 안다고 착각했구나\"라는 진짜 출발점에 서게 됩니다.",
-      "AI에게 답을 요구하는 대신 \"한 번에 한 질문씩만 하라\"고 역할을 뒤집어 놓으면, AI는 세상에서 가장 인내심 깊은 소크라테스식 대화 파트너로 변신합니다."
+      "나를 아는 AI에게 소크라테스와 나, 두 사람의 대사를 모두 맡기면 내가 평소에 당연하게 여기던 믿음이 질문 앞에서 어떻게 흔들리는지를 한 편의 대화로 지켜볼 수 있습니다."
     ],
-    "whyItWorks": "보통 AI는 한 번에 길고 뻔한 정답 리스트를 쏟아냅니다. \"답을 보류하고 한 번에 하나씩 질문하라\"는 제약을 걸면, AI의 답변이 아니라 내가 직접 타이핑하는 과정에서 진짜 깨달음이 찾아옵니다.",
+    "whyItWorks": "보통 AI는 길고 뻔한 정답 목록을 쏟아냅니다. 정답 대신 '질문과 나의 대답'을 쓰게 하면, 내가 무심코 해 온 말들이 대사가 되어 돌아오고 그 안의 빈틈이 스스로 드러납니다.",
     "followUps": [
       "내 마지막 답변 속에 숨어 있는 암묵적인 전제(가정)가 무엇인지 짚어 줘.",
       "만약 그 전제가 정반대라면 내 선택은 어떻게 달라질까?"
     ],
     "en": {
       "editionLabel": "Archive",
-      "title": "An AI That Refuses to Answer: The 6-Step Socratic Midwife",
+      "title": "Questions Instead of Answers: Six Exchanges Between Socrates and Me",
       "thinker": "Socrates & Plato",
       "book": "Theaetetus — Maieutics (The Art of Midwifery)",
       "year": "Ancient Greece",
-      "prompt": "From now on, act like Socrates. The belief or dilemma I'm wrestling with is: \"[my belief or dilemma]\". Do not offer conclusions or advice first. Ask me exactly one probing question at a time—six questions total—to expose hidden gaps in my assumptions. Only after hearing all six answers should you synthesize the core truth using my own words.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Socrates & Plato, Theaetetus — Maieutics (The Art of Midwifery)]\nPick one belief I take for granted. Then write a dialogue in which Socrates questions that belief six times, one question at a time, and I answer six times. You write both his questions and my answers. By the sixth answer, what do I realize I only thought I knew?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "I Teach Nothing; I Only Help Souls Give Birth",
       "storyQuote": "Questioning is not pouring wisdom into an empty vessel; it is the midwife's hand helping truth already conceived come into the light.",
       "storyParagraphs": [
         "In Plato's dialogue Theaetetus, Socrates compares his method of conversation to 'maieutics'—midwifery. Just as a midwife does not give birth herself but helps the mother deliver safely, Socrates claimed he held no ready-made doctrine and instead drew out ideas already germinating inside his listener.",
         "Starting from whatever common sense the other person took for granted, he asked relentless follow-up questions. The moment a contradiction surfaced, the illusion of certainty fell away—marking the true beginning of wisdom.",
-        "When you forbid an AI from handing out tidy conclusions and instruct it to ask one question at a time, it transforms into the most patient Socratic sparring partner you will ever meet."
+        "Hand an AI that knows you both parts, Socrates's and your own, and you can watch as a single conversation how a belief you never questioned begins to waver."
       ],
-      "whyItWorks": "Left to default settings, AI dumps long lists of generic advice. Restricting it to 'withhold answers and ask one question per turn' shifts the real breakthrough into the moments you pause to type your own reply.",
+      "whyItWorks": "Left to default settings, AI dumps long lists of generic advice. Ask it instead to write the questions and your replies, and the things you say without thinking come back to you as dialogue, gaps included.",
       "followUps": [
         "What unspoken assumption is hiding beneath my last answer?",
         "If the exact opposite of that assumption were true, how would my decision change?"
@@ -696,11 +696,11 @@
     "thinker": "알베르 카뮈 (Albert Camus)",
     "book": "『시지프 신화 (The Myth of Sisyphus)』",
     "year": "1942",
-    "prompt": "지금까지의 대화를 볼 때, 내 인생에서 마치 시지프의 바위처럼 자꾸만 되풀이되는 주제나 삶의 과제는 무엇인 것 같아? 내가 그 반복 속에서 무엇을 배우려 애쓰고 있는지, 그리고 그 패턴을 부수거나 껴안기 위해 어떤 태도가 필요한지 말해 줘.",
-    "storyHeadline": "119쪽짜리 에세이가 던진 철학의 가장 서늘한 첫 문장",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 알베르 카뮈 『시지프 신화 (The Myth of Sisyphus)』]\n내 삶에서 밀어 올리면 다시 굴러떨어지는 바위는 무엇인가? 나는 왜 그 바위를 놓지 않고 또 산을 내려가는가? 바위를 향해 걸어 내려가는 동안 나는 무슨 생각을 하는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "전쟁 중에 나온 에세이가 던진 철학의 가장 서늘한 첫 문장",
     "storyQuote": "삶이 살 가치가 있는지 없는지를 판단하는 것, 그것이야말로 철학의 근본 문제에 답하는 것이다.",
     "storyParagraphs": [
-      "1942년 전쟁의 그림자가 짙게 드리운 프랑스에서 출간된 119쪽 분량의 에세이 『시지프 신화』에서, 알베르 카뮈는 철학의 모든 복잡한 논의를 뒤로 미룬 채 단 하나의 질문으로 직진합니다.",
+      "1942년 전쟁의 그림자가 짙게 드리운 프랑스에서 출간된 에세이 『시지프 신화』에서, 알베르 카뮈는 철학의 모든 복잡한 논의를 뒤로 미룬 채 단 하나의 질문으로 직진합니다.",
       "카뮈가 말한 '부조리(the absurd)'란 세상이 그냥 이상하다는 뜻이 아닙니다. 끝없이 의미를 갈구하는 인간의 마음과, 아무 대답도 하지 않고 침묵하는 차가운 세계가 정면으로 충돌하는 바로 그 틈새를 가리킵니다.",
       "정상까지 밀어 올리면 다시 굴러떨어지는 바위를 평생 밀어야 하는 시지프의 형벌을 통해, 카뮈는 완벽한 해답이 없는 반복 속에서도 자기만의 의미를 밀어 올리는 인간의 반항과 자유를 이야기했습니다."
     ],
@@ -715,11 +715,11 @@
       "thinker": "Albert Camus",
       "book": "The Myth of Sisyphus",
       "year": "1942",
-      "prompt": "Looking across our conversations so far, what seems to be the 'Sisyphus boulder' of my life—the recurring theme, friction, or lesson that keeps rolling back down? Tell me what I appear to be trying to learn inside that loop, and what mindset I need to either break the pattern or embrace it with dignity.",
-      "storyHeadline": "The Chilling Opening Line of a 119-Page Wartime Essay",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Albert Camus, The Myth of Sisyphus]\nWhat is the boulder in my life that rolls back down each time I push it up? Why do I walk down the mountain for it again instead of letting go? What am I thinking on the way down?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Chilling Opening Line of a Wartime Essay",
       "storyQuote": "Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy.",
       "storyParagraphs": [
-        "Published in occupied France in 1942, Albert Camus's 119-page essay The Myth of Sisyphus brushed past academic jargon and walked straight up to a single, arresting opening question.",
+        "Published in occupied France in 1942, Albert Camus's essay The Myth of Sisyphus brushed past academic jargon and walked straight up to a single, arresting opening question.",
         "By 'the absurd,' Camus did not simply mean that life feels weird. He meant the head-on collision between two mismatched realities: the human heart endlessly demanding meaning, and an indifferent universe offering only silence.",
         "Through Sisyphus—condemned to push a boulder up a mountain only to watch it roll back down forever—Camus forged a vision of revolt and freedom: choosing to author your own meaning even when no neat final answer exists."
       ],
@@ -739,12 +739,12 @@
     "thinker": "빅터 프랭클 (Viktor Frankl)",
     "book": "『죽음의 수용소에서 (Man's Search for Meaning)』",
     "year": "1946",
-    "prompt": "내 현재 상황([최근 미루고 있는 결정이나 막연한 공허감])을 볼 때, 내가 사실은 알고 있으면서도 일부러 모르는 척하고 있는 진실은 무엇일까? 본능도 관습도 답을 주지 않는 '실존적 공허' 속에서, 지금 삶이 나에게 던지고 있는 질문은 무엇인지 짚어 줘.",
-    "storyHeadline": "카뮈가 에세이를 낸 그해, 아우슈비츠에서 몸으로 답을 쓴 의사",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 빅터 프랭클 『죽음의 수용소에서 (Man's Search for Meaning)』]\n내가 이미 알고 있으면서도 모르는 척하는 것은 무엇인가? 그것을 인정하면 무엇을 해야 하기에 나는 미루고 있는가? 지금 삶이 나에게 묻고 있는 질문이 있다면, 나는 무엇으로 답하겠는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "수용소에서 살아 돌아온 의사가 아흐레 만에 구술한 책",
     "storyQuote": "본능도 전통도 무엇을 해야 할지 알려주지 않을 때, 인간은 깊은 실존적 공허에 빠진다.",
     "storyParagraphs": [
-      "알베르 카뮈가 『시지프 신화』를 발표한 바로 그해인 1942년, 오스트리아 빈의 젊은 신경정신과 의사 빅터 프랭클은 아우슈비츠 수용소로 끌려갔습니다. 그는 그곳에서 부모와 형제를 잃었습니다.",
-      "살아남은 지 불과 11개월 만인 1946년, 프랭클은 극한의 고통 속에서도 인간이 존엄과 의미를 지킬 수 있는 힘을 담은 『죽음의 수용소에서』를 독일어로 출간했습니다.",
+      "알베르 카뮈가 『시지프 신화』를 발표한 바로 그해인 1942년, 오스트리아 빈의 정신과 의사 빅터 프랭클은 아내와 부모와 함께 테레지엔슈타트로 끌려갔습니다. 아버지는 그곳에서 숨졌고, 프랭클은 1944년 아우슈비츠를 거쳐 다하우의 부속 수용소로 옮겨졌습니다. 그는 이 시간 동안 부모와 형, 아내를 모두 잃었습니다.",
+      "1945년 4월에 해방된 그는 이듬해인 1946년, 극한의 고통 속에서도 인간이 존엄과 의미를 지킬 수 있음을 증언한 『죽음의 수용소에서』를 독일어로 펴냈습니다. 단 아흐레 만에 구술한 책이었습니다.",
       "그는 현대인이 겪는 무기력의 원인을 '실존적 공허(existential vacuum)'라고 진단했습니다. 그리고 관점을 180도 뒤집어, 우리가 삶에 의미를 묻는 것이 아니라 오히려 삶이 매 순간 우리에게 질문을 던지고 있으며 우리가 행동으로 답해야 한다고 말했습니다."
     ],
     "whyItWorks": "\"내가 모르는 척하는 진실\"이라는 문구는 자기기만을 단번에 뚫고 들어갑니다. 우리는 사실 답을 몰라서가 아니라, 그 답을 인정하면 행동해야 하기 때문에 모른 척하는 경우가 많습니다.",
@@ -758,12 +758,12 @@
       "thinker": "Viktor E. Frankl",
       "book": "Man's Search for Meaning",
       "year": "1946",
-      "prompt": "Looking at my current situation ([a decision I've been postponing or a vague sense of emptiness]), what is the truth I already know deep down yet keep pretending not to see? Amid an 'existential vacuum' where neither instinct nor convention tells me what to do, what question is life asking me right now?",
-      "storyHeadline": "The Psychiatrist Who Wrote the Answer Inside Auschwitz",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Viktor E. Frankl, Man's Search for Meaning]\nWhat do I already know but pretend not to? What would I have to do if I admitted it, and is that why I put it off? If life is asking me a question right now, how will I answer?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Psychiatrist Who Came Back from the Camps and Dictated a Book in Nine Days",
       "storyQuote": "No instinct tells him what he has to do, and no tradition tells him what he ought to do—soon he will not even know what he wishes to do.",
       "storyParagraphs": [
-        "In 1942—the very year Camus published The Myth of Sisyphus—young Viennese neurologist and psychiatrist Viktor Frankl was deported to Auschwitz, where he lost his parents and brother.",
-        "Just eleven months after liberation, in 1946, Frankl published the German edition of Man's Search for Meaning, bearing witness to how human dignity and purpose survive even the bleakest extremity.",
+        "In 1942, the very year Camus published The Myth of Sisyphus, the Viennese psychiatrist Viktor Frankl was deported to Theresienstadt with his wife and parents. His father died there. In 1944 Frankl was sent to Auschwitz and then on to subsidiary camps of Dachau. By the end he had lost his parents, his brother and his wife.",
+        "Liberated in April 1945, he published the German edition of Man's Search for Meaning the following year, bearing witness to how dignity and purpose can survive even the bleakest extremity. He had dictated it in nine days.",
         "He diagnosed modern listlessness as an 'existential vacuum' and inverted the usual question by 180 degrees: we are not the ones asking life for its meaning; life is questioning us every hour, and only our concrete actions can answer."
       ],
       "whyItWorks": "The phrase 'the truth I pretend not to know' cuts straight through self-deception. Most of the time we aren't lacking answers—we avoid naming them because once we admit the truth, we have to act.",
@@ -782,7 +782,7 @@
     "thinker": "조지프 캠벨 (Joseph Campbell)",
     "book": "『천의 얼굴을 가진 영웅』",
     "year": "1949",
-    "prompt": "내가 한 편의 장편 소설 속 주인공이라면, 내 핵심 딜레마, 반복되는 내면 갈등, 그리고 이야기의 결말을 향해 나아가는 성장 서사(Development Arc)는 어떻게 전개될까? 조지프 캠벨의 영웅의 여정에 비추어 볼 때, 나는 지금 어느 단계에 서 있고 어떤 관문을 앞두고 있는지 분석해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 조지프 캠벨 『천의 얼굴을 가진 영웅』]\n내 삶이 한 편의 장편 소설이라면 나는 지금 몇 막에 서 있는가? 내가 받았던 '모험의 부름'은 무엇이었고, 지금 눈앞의 문턱은 무엇인가? 다음 장의 첫 문장은 어떻게 시작되는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "스타워즈의 탄생까지 바꾼 1949년의 비교신화학 고전",
     "storyQuote": "전 세계의 신화는 겉모습만 다를 뿐, 사실은 인간의 내면이 성장하는 하나의 거대한 여정을 노래한다.",
     "storyParagraphs": [
@@ -801,7 +801,7 @@
       "thinker": "Joseph Campbell",
       "book": "The Hero with a Thousand Faces",
       "year": "1949",
-      "prompt": "If I were the protagonist of a long novel, what would my core dilemma, recurring inner conflict, and overarching character arc look like? Seen through Joseph Campbell's Hero's Journey, which stage am I standing in right now, and what threshold or trial lies directly ahead?",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Joseph Campbell, The Hero with a Thousand Faces]\nIf my life were a long novel, which act am I in? What was my call to adventure, and what threshold stands in front of me now? How does the first sentence of the next chapter begin?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "The 1949 Classic of Comparative Mythology That Helped Shape Star Wars",
       "storyQuote": "Across cultures, myths wear different masks—yet underneath they sing one shared journey of inner transformation.",
       "storyParagraphs": [
@@ -825,7 +825,7 @@
     "thinker": "한나 아렌트 (Hannah Arendt)",
     "book": "『정신의 삶 (The Life of the Mind)』",
     "year": "정치철학",
-    "prompt": "한나 아렌트의 '둘 속의 하나(two-in-one)' 개념을 빌려 내 고민([고민 내용])을 다뤄 줘. 내 안에 존재하는 두 명의 자아—'현실적이고 안전을 중시하는 나'와 '자유와 의미를 갈망하는 나'—가 서로 끝장 토론을 벌이는 대본을 써 줘. 마지막에는 두 자아가 함께 살 수 있는 제3의 합의안을 제안해 줘.",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 한나 아렌트 『정신의 삶 (The Life of the Mind)』]\n내 안에는 '안전을 원하는 나'와 '자유와 의미를 원하는 나'가 함께 산다. 내가 요즘 붙들고 있는 고민 하나를 네가 골라, 두 사람이 솔직하게 맞서는 대화 대본으로 써 줘. 두 사람이 앞으로도 한집에 살기 위해 맺는 약속은 무엇인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
     "storyHeadline": "생각한다는 것은 결국 나 자신과 나누는 조용한 대화다",
     "storyQuote": "진정한 고독(solitude) 속에서 나는 혼자가 아니다. 나 자신과 함께 있는 \"둘 속의 하나(two-in-one)\"다.",
     "storyParagraphs": [
@@ -844,7 +844,7 @@
       "thinker": "Hannah Arendt",
       "book": "The Life of the Mind",
       "year": "Political Philosophy",
-      "prompt": "Borrow Hannah Arendt's concept of the 'two-in-one' to examine my dilemma ([my dilemma]). Write a candid, unscripted debate between the two selves inside me—the part that craves safety and realism, and the part that hungers for freedom and meaning. End with a third path both sides can genuinely live with.",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Hannah Arendt, The Life of the Mind]\nTwo people live inside me: one who wants safety, and one who wants freedom and meaning. Pick one dilemma I have been carrying lately and write it as a frank argument between them. What promise do they make so they can go on living in the same house?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
       "storyHeadline": "To Think Is to Hold a Quiet Dialogue with Yourself",
       "storyQuote": "In true solitude I am not alone; I am two-in-one, keeping company with myself.",
       "storyParagraphs": [
