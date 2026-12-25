@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-20-20261225",
+    "date": "2026.12.25",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "존재의 무게를 끌어안다",
+    "thinker": "장 폴 사르트르 (Jean-Paul Sartre)",
+    "book": "『존재와 무함』",
+    "year": "1943",
+    "prompt": "나는 지금 이 순간, 내가 존재한다는 사실을 어떻게 정의하고 있는가? 나의 자유와 책임이 일상 속 선택에 어떤 그림자를 드리우는지 탐색해 달라. 그리고 그 과정에서 나는 어떤 ‘본질’에 스스로를 묶어두고 있는가를 밝혀 보라.",
+    "storyHeadline": "실존주의의 탄생 배경",
+    "storyQuote": "존재는 본질에 선행한다.",
+    "storyParagraphs": [
+      "사르트르는 1930년대 파리에서 현상학자 에드문드 후설과 마르틴 하이데거의 사상을 접하며 ‘존재’ 자체를 탐구하기 시작했다. 그는 인간이 스스로를 규정하는 것이 아니라, 먼저 존재함으로써 의미를 만든다는 급진적 주장을 정리하고자 했다.",
+      "제2차 세계대전이 유럽을 휩쓸던 1940년대 초, 사르트르는 프랑스 레지스탕스에 참여하면서 인간의 자유와 절망을 직접 체험했다. 전쟁의 혼란 속에서 ‘존재와 무함(Being and Nothingness)’을 집필했으며, 이 책은 전쟁 중에도 파리의 작은 카페에서 손수 적힌 원고를 비밀리에 배포했다.",
+      "출간 직후, 책은 학계와 일반 독자 모두에게 충격을 주었다. 사르트르는 ‘존재는 본질에 선행한다’는 선언을 통해 전통적인 본질주의를 뒤엎었고, 이는 전후 실존주의 운동의 핵심 이념으로 자리 잡았다."
+    ],
+    "whyItWorks": "이 프롬프트는 존재와 자유라는 근원적 질문을 구체화하도록 유도해, AI가 개인의 삶을 구조적으로 재해석하도록 만든다.",
+    "followUps": [
+      "내가 스스로 만든 ‘본질’이 현재의 선택을 어떻게 제한하고 있나요?",
+      "자유로운 선택이 불가능해 보일 때, 나는 어떤 ‘무함(무의식)’을 경험하고 있나요?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Embracing the Weight of Existence",
+      "thinker": "Jean‑Paul Sartre",
+      "book": "Being and Nothingness",
+      "year": "1943",
+      "prompt": "I ask myself how I define the fact that I exist in this very moment. Explore how my freedom and responsibility cast shadows over my everyday choices, and reveal what “essence” I may be unconsciously binding myself to.",
+      "storyHeadline": "The Birth of Existentialism",
+      "storyQuote": "Existence precedes essence.",
+      "storyParagraphs": [
+        "In the 1930s, Sartre immersed himself in the phenomenology of Edmund Husserl and the ontological inquiries of Martin Heidegger, prompting him to turn his attention to the question of being itself. He sought to articulate a radical claim that humans do not first define themselves; they first exist, and only then create meaning.",
+        "When World War II erupted across Europe, Sartre joined the French Resistance, confronting freedom and despair on the front lines. Amid the chaos of the early 1940s, he drafted Being and Nothingness in a modest Parisian café, smuggling handwritten manuscripts to trusted comrades despite the danger.",
+        "Upon publication, the work shocked both scholars and lay readers. By declaring that existence precedes essence, Sartre overturned traditional essentialist philosophy and laid the cornerstone for the post‑war existentialist movement."
+      ],
+      "whyItWorks": "The prompt forces the user to articulate a foundational existential dilemma, prompting the AI to map personal narratives onto Sartre’s framework of freedom and responsibility.",
+      "followUps": [
+        "What “essence” have I unconsciously constructed that limits my present choices?",
+        "When true freedom feels unattainable, what form of “nothingness” am I experiencing?"
+      ]
+    }
+  },
+  {
     "id": "edition-19-20261224",
     "date": "2026.12.24",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "흐름 속에 숨은 나: 몰입 경험을 탐구하는 질문",
     "thinker": "미하이 칙센트미하이 (Mihaly Csikszentmihalyi)",
@@ -22,7 +65,7 @@
       "흐름을 자주 경험하기 위해 현재의 환경이나 습관을 어떻게 바꾸고 싶나요?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Into the Flow: Probing the Self Through Optimal Experience",
       "thinker": "Mihaly Csikszentmihalyi",
       "book": "Flow: The Psychology of Optimal Experience",
