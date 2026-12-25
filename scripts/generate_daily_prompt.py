@@ -350,7 +350,7 @@ def save_social_draft(edition: dict, social_drafts: dict, today_str: str) -> Non
             "",
             threads_text,
             "",
-            f"👉 오늘의 프롬프트 복사하기: {edition_url}?utm_source=threads",
+            f"👉 오늘의 프롬프트 복사하기: {edition_url}&utm_source=threads",
             "",
         ])
     if linkedin_text:
@@ -359,7 +359,7 @@ def save_social_draft(edition: dict, social_drafts: dict, today_str: str) -> Non
             "",
             linkedin_text,
             "",
-            f"[첫 댓글용 링크] {edition_url}?utm_source=linkedin",
+            f"[첫 댓글용 링크] {edition_url}&utm_source=linkedin",
             "",
         ])
 
