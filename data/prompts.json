@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-21-20261226",
+    "date": "2026.12.26",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "사랑과 의지: 존재의 갈증을 품은 심리학",
+    "thinker": "롤로 메이 (Rollo May)",
+    "book": "『사랑과 의지』",
+    "year": "1969",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 롤로 메이 『사랑과 의지』]\n나는 일상에서 타인에게 기대는 순간이 언제인가? 그때 나는 진정한 연결을 원하고 있는가, 아니면 불안감을 메우려는 것인가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "존재와 사랑을 탐구한 메이의 여정",
+    "storyQuote": "사랑은 세상과 관계를 맺고자 하는 욕구다.",
+    "storyParagraphs": [
+      "롤로 메이는 제2차 세계대전 중 군의관으로 복무하면서 인간 존재의 근원적인 고통과 회복력에 대한 깊은 통찰을 얻었다. 전후 미국 정신의학계에 돌아와 그는 전통적인 정신분석을 비판하고, 인간이 스스로의 자유와 책임을 직면할 때 비로소 진정한 성장에 이른다고 주장했다.",
+      "1960년대 후반, 메이는 자신의 임상 경험과 존재주의 철학(키에르케고르, 하이데거) 사이의 연결 고리를 찾고자 『사랑과 의지』를 집필했다. 그는 사랑을 단순한 감정이 아니라, 존재가 세계와 관계를 맺고자 하는 근본적인 욕구로 정의했고, 의지는 그 관계를 실현하려는 인간의 행동력으로 제시했다.",
+      "출간 직후 『사랑과 의지』는 심리치료 현장에서 큰 반향을 일으켰다. 특히 1970년대 인본주의 심리학과 인간중심 치료가 부상하던 시기에 메이의 존재적 접근은 많은 상담가와 일반 독자에게 ‘삶의 의미’를 탐색하는 새로운 도구로 받아들여졌다."
+    ],
+    "whyItWorks": "존재적 갈등을 구체적 감정으로 전환해 스스로를 들여다볼 수 있게 한다.",
+    "followUps": [
+      "나는 내 불안이 사랑에 대한 기대와 어떻게 얽혀 있는가?",
+      "내가 스스로에게 의지를 부여하는 방식은 어떤 모습인가?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Love and Will: An Existential Lens on Connection",
+      "thinker": "Rollo May",
+      "book": "Love and Will",
+      "year": "1969",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Rollo May, Love and Will]\nWhen do I find myself leaning on others in everyday life? In those moments, am I seeking genuine connection, or am I trying to soothe my own anxiety?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "May’s Quest to Unite Existence and Affection",
+      "storyQuote": "Love is the desire to be in relation to the world.",
+      "storyParagraphs": [
+        "Rollo May served as a medical officer during World War II, an experience that exposed him to the raw edges of human suffering and the resilient capacity for meaning‑making. After the war he returned to the United States, where he began to critique the prevailing Freudian model and argue that authentic growth emerges only when individuals confront their freedom and responsibility.",
+        "In the late 1960s, drawing on his clinical work and the existential philosophy of Kierkegaard and Heidegger, May wrote Love and Will. He defined love not merely as an emotion but as the fundamental drive to relate to the world, and he cast will as the purposeful action that makes that relationship possible.",
+        "Upon publication, the book resonated deeply with the burgeoning humanistic psychology movement of the 1970s. Therapists and lay readers alike embraced May’s existential framing as a fresh tool for exploring the meaning of life and the dynamics of intimate connection."
+      ],
+      "whyItWorks": "By linking the abstract tension of existence to the concrete feeling of love, the prompt invites deep self‑reflection.",
+      "followUps": [
+        "How does my anxiety intertwine with my expectations of love?",
+        "In what ways do I exercise will toward myself?"
+      ]
+    }
+  },
+  {
     "id": "edition-20-20261225",
     "date": "2026.12.25",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "존재의 무게를 끌어안다",
     "thinker": "장 폴 사르트르 (Jean-Paul Sartre)",
@@ -22,7 +65,7 @@
       "'어쩔 수 없었다'고 말했지만 사실은 다른 선택도 할 수 있었던 장면을 하나 짚어 줘."
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Embracing the Weight of Existence",
       "thinker": "Jean-Paul Sartre",
       "book": "Being and Nothingness",
