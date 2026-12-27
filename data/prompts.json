@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-22-20261227",
+    "date": "2026.12.27",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "욕구의 사다리를 오르는 나",
+    "thinker": "아브라함 매슬로우 (Abraham Maslow)",
+    "book": "『동기와 인격』",
+    "year": "1954",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 아브라함 매슬로우 『동기와 인격』]\n나는 매일 뭔가를 성취했는지 스스로 평가한다. 그 기준이 내 안의 어느 욕구에서 비롯된 걸까? 그 욕구가 충족되지 않을 때 나는 어떻게 반응하는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "인간주의 심리학의 탄생 배경",
+    "storyQuote": "What a man can be, he must be.",
+    "storyParagraphs": [
+      "1940년대 초, 매슬로우는 브루클린 대학에서 심리학 교수로 재직하며 학생들의 행동을 관찰했다. 그는 당시 심리학이 주로 병리학적 접근에 머물고 있다는 점에 회의감을 느꼈고, 인간의 잠재적 성장에 초점을 맞춘 연구를 시작했다.",
+      "1954년, 매슬로우는 『Motivation and Personality』를 출간하면서 인간의 기본 욕구를 5단계 계층 구조로 제시했다. 이론은 전후 미국 사회의 물질적 풍요와 개인주의적 가치관 속에서 큰 반향을 일으켰으며, 이후 ‘자기실현(self‑actualization)’이라는 최상위 단계가 추가되었다.",
+      "한국어 번역본 『동기와 인격』은 1970년대 초에 출간돼 한국 상담·교육 현장에 인간주의 심리학을 도입하는 데 기여했다. 매슬로우는 말년에 ‘피크 경험(peak experiences)’을 강조하며, 인간이 일시적으로 자신을 초월하는 순간을 연구했으며, 이는 오늘날 조직 문화와 개인 성장 프로그램에서도 인용된다."
+    ],
+    "whyItWorks": "자신의 욕구를 구체화하면 무의식적 동기를 명확히 볼 수 있다.",
+    "followUps": [
+      "내가 아직 충족되지 않은 욕구는 무엇이며, 그것이 현재 행동에 어떻게 영향을 미치는가?",
+      "내가 스스로 설정한 성공 기준이 타인의 기대와 어떻게 다른가?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Climbing My Own Hierarchy of Needs",
+      "thinker": "Abraham Maslow",
+      "book": "Motivation and Personality",
+      "year": "1954",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Abraham Maslow, Motivation and Personality]\nI often gauge my day by whether I’ve achieved something. Which of my underlying needs is driving that metric, and how do I react when that need feels unmet?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Birth of Humanistic Psychology",
+      "storyQuote": "What a man can be, he must be.",
+      "storyParagraphs": [
+        "In the early 1940s, Maslow taught at Brooklyn College, where he began closely observing his students’ behavior. Disillusioned with the dominant pathology‑focused psychology of the era, he turned his attention to what drives human growth and fulfillment.",
+        "When he published Motivation and Personality in 1954, Maslow introduced a five‑tier hierarchy of human needs. The model resonated powerfully in post‑war America’s climate of material abundance and emerging individualism, and later he added self‑actualization as the pinnacle of the structure.",
+        "The Korean translation, 동기와 인격, appeared in the early 1970s, bringing humanistic psychology into Korean counseling and education. In his later years Maslow emphasized “peak experiences,” fleeting moments when individuals transcend ordinary consciousness—a concept still cited in contemporary organizational culture and personal development programs."
+      ],
+      "whyItWorks": "Naming your own needs makes hidden motivations visible, allowing deeper self‑reflection.",
+      "followUps": [
+        "What unmet needs linger inside me, and how do they shape my present choices?",
+        "How does the success metric I set for myself differ from external expectations?"
+      ]
+    }
+  },
+  {
     "id": "edition-21-20261226",
     "date": "2026.12.26",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "사랑과 의지: 존재의 갈증을 품은 심리학",
     "thinker": "롤로 메이 (Rollo May)",
@@ -22,7 +65,7 @@
       "내가 스스로에게 의지를 부여하는 방식은 어떤 모습인가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Love and Will: An Existential Lens on Connection",
       "thinker": "Rollo May",
       "book": "Love and Will",
