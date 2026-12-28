@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-23-20261228",
+    "date": "2026.12.28",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "비합리적 나를 재구성하기",
+    "thinker": "앨버트 엘리스 (Albert Ellis)",
+    "book": "『합리적 정서 행동 치료』",
+    "year": "1970",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '나'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 앨버트 엘리스 『합리적 정서 행동 치료』]\n나는 스트레스를 받을 때 스스로에게 어떤 비합리적인 믿음을 부여하고 있는가? 그 믿음이 내 행동을 어떻게 제한하고 있는지 살펴보면 무엇이 드러나는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "이론의 탄생 배경",
+    "storyQuote": "사람은 사건에 의해 괴로워하는 것이 아니라, 그 사건에 대한 해석에 의해 괴로한다.",
+    "storyParagraphs": [
+      "앨버트 엘리스는 1950년대 초반, 워싱턴 대학교에서 심리학 교수로 재직하면서 전통적인 정신분석 치료에 회의감을 품었다. 그는 인간의 고통이 외부 사건이 아니라 그 사건에 대한 비합리적 믿음에서 비롯된다고 주장하며, 직접적인 대화와 논리적 도전을 통한 치료법을 구상했다.",
+      "1970년, 엘리스는 자신의 이론을 체계화한 『A Guide to Rational Living』을 출간했다. 이 책은 일상 생활에서 흔히 마주치는 비합리적 사고—‘나는 반드시 성공해야 한다’, ‘다른 사람이 나를 비난하면 나는 무가치해진다’—를 식별하고, 이를 합리적인 관점으로 재구성하는 구체적인 연습을 제시한다. 한국어 번역본은 1995년에 출간되어 국내 상담 현장에 큰 영향을 미쳤다.",
+      "출간 이후 엘리스의 REBT(합리적 정서 행동 치료)는 전 세계 수많은 치료사와 일반인에게 자기 인식과 감정 조절의 도구로 자리 잡았다. 그는 자신이 만든 ‘ABCDE 모델’이 일상적인 자기 대화에 적용될 수 있음을 강조하며, “우리는 사건이 아니라 그 해석에 의해 괴로워한다”는 명제를 반복했다."
+    ],
+    "whyItWorks": "비합리적 신념을 직접 들여다보면, 자동적으로 반복되는 부정적 행동 패턴을 깨뜨릴 실마리를 얻는다.",
+    "followUps": [
+      "내가 가장 자주 사용하는 비합리적 사고는 무엇이며, 그것을 합리적으로 바꾸려면 어떤 질문을 스스로에게 던져야 할까?",
+      "이런 사고를 바꾸는 과정에서 감정적 저항이 나타난다면, 그 저항을 어떻게 다루어야 할까?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Reconstructing the Irrational Self",
+      "thinker": "Albert Ellis",
+      "book": "A Guide to Rational Living",
+      "year": "1970",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Albert Ellis, A Guide to Rational Living]\nWhen I feel stressed, what irrational belief do I impose on myself? If I examine how that belief limits my actions, what emerges?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Birth of a Therapeutic Theory",
+      "storyQuote": "People are not disturbed by events, but by the views they take of them.",
+      "storyParagraphs": [
+        "Albert Ellis, while teaching at the University of Washington in the early 1950s, grew skeptical of traditional psychoanalytic approaches. He argued that human suffering stems not from external events but from the irrational beliefs people hold about those events, and he began shaping a therapy that used direct dialogue and logical challenges.",
+        "In 1970, Ellis published A Guide to Rational Living, the first systematic presentation of his ideas. The book catalogues common everyday irrational thoughts—\"I must succeed at everything,\" \"If someone criticizes me, I am worthless\"—and offers concrete exercises for reframing them rationally. A Korean translation appeared in 1995 and quickly became a staple in counseling circles across the country.",
+        "Since its release, Ellis’s Rational Emotive Behavior Therapy (REBT) has equipped therapists and laypeople worldwide with tools for self‑awareness and emotional regulation. He emphasized that his ABCDE model could be applied to daily self‑talk, repeatedly stressing the core insight that \"we are not disturbed by events, but by the interpretations we give them.\""
+      ],
+      "whyItWorks": "Spotting irrational beliefs gives readers a concrete entry point to break habitual negative patterns and cultivate more rational responses.",
+      "followUps": [
+        "What is the most frequent irrational thought I use, and what question can I ask myself to transform it into a rational one?",
+        "If emotional resistance arises while reshaping these thoughts, how should I work with that resistance?"
+      ]
+    }
+  },
+  {
     "id": "edition-22-20261227",
     "date": "2026.12.27",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "욕구의 사다리를 오르는 나",
     "thinker": "아브라함 매슬로우 (Abraham Maslow)",
@@ -22,7 +65,7 @@
       "내가 스스로 설정한 성공 기준이 타인의 기대와 어떻게 다른가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Climbing My Own Hierarchy of Needs",
       "thinker": "Abraham Maslow",
       "book": "Motivation and Personality",
