@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-26-20261231",
+    "date": "2026.12.31",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "나를 온전히 받아들이는 순간",
+    "thinker": "칼 로저스 (Carl Rogers)",
+    "book": "『존재가 되는 과정』",
+    "year": "1961",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '내'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 칼 로저스 『존재가 되는 과정』]\n나는 스스로를 비판할 때마다 어떤 감정이 떠오르는가? 그 감정이 내 행동을 어떻게 방해하고 있는지 살펴보면, 나는 어떻게 스스로를 더 친절하게 대할 수 있을까?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "클라이언트 중심 치료의 탄생",
+    "storyQuote": "나는 있는 그대로의 나를 받아들일 때, 비로소 변화할 수 있다.",
+    "storyParagraphs": [
+      "1902년 미국 일리노이 주 오크파크에서 태어난 칼 로저스는 처음에 농업을 공부했지만, 인간 행동에 대한 깊은 호기심으로 심리학으로 전향했다. 위스콘신 대학교에서 심리학을 전공하면서 윌리엄 제임스와 존 듀이는 그의 사유에 큰 영향을 미쳤으며, 그는 인간이 스스로 성장하려는 내재적 경향을 가지고 있다고 믿었다.",
+      "1940년대 로저스는 기존 정신분석적 접근에 반발하여 ‘클라이언트 중심 치료’를 고안했다. 1951년 《Client‑Centered Therapy》를 발표한 뒤, 1961년 《On Becoming a Person》(한국어 번역 『존재가 되는 과정』)에 무조건적 긍정적 관심, 공감, 진정성이라는 세 가지 핵심 조건을 정리했다. 그는 치료자가 내담자를 판단하지 않고 있는 그대로 받아들일 때, 내담자는 스스로 변화를 이끌어낼 수 있다고 주장했다.",
+      "이 접근법은 인간주의 심리학을 확립하는 데 결정적 역할을 했으며, 교육, 조직 개발, 상담 실무 전반에 걸쳐 널리 적용되었다. 로저스는 이후 《Freedom to Learn》(1969) 등에서 인간 중심의 학습 환경을 강조했으며, 그의 사상은 오늘날 코칭과 리더십 개발에서도 핵심 원칙으로 자리 잡고 있다."
+    ],
+    "whyItWorks": "로저스의 무조건적 수용은 자기비판을 멈추게 하고, 내면의 진정한 욕구를 들여다보게 만든다.",
+    "followUps": [
+      "나는 스스로에게 무조건적인 긍정적 관심을 제공하려면 어떤 구체적인 행동을 할 수 있을까?",
+      "내가 타인에게 보여주는 친절함을 내 자신에게도 확장한다면, 일상의 어떤 순간이 달라질까?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "When I Embrace My Whole Self",
+      "thinker": "Carl Rogers",
+      "book": "On Becoming a Person",
+      "year": "1961",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · Carl Rogers, On Becoming a Person]\nWhat feelings arise when I catch myself criticizing my own actions? If I examine how those feelings block my behavior, how might I learn to treat myself with greater kindness?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Birth of Client‑Centered Therapy",
+      "storyQuote": "When I accept myself just as I am, then I can change.",
+      "storyParagraphs": [
+        "Born in 1902 in Oak Park, Illinois, Carl Rogers began his academic journey in agriculture before turning to psychology, driven by a deep curiosity about human behavior. At the University of Wisconsin he was shaped by the ideas of William James and John Dewey, and he came to believe that every person possesses an innate tendency toward growth and fulfillment.",
+        "In the 1940s Rogers broke with the dominant psychoanalytic paradigm and devised client‑centered therapy. After publishing *Client‑Centered Therapy* in 1951, he distilled his approach in the 1961 classic *On Becoming a Person* (Korean edition 『존재가 되는 과정』), outlining three core conditions—unconditional positive regard, empathy, and congruence—arguing that a therapist’s non‑judgmental acceptance enables clients to initiate genuine change.",
+        "The method cemented humanistic psychology as a distinct movement and spread into education, organizational development, and counseling practice. Rogers later expanded his ideas in works such as *Freedom to Learn* (1969), emphasizing learner‑centered environments; his principles continue to underpin modern coaching and leadership models."
+      ],
+      "whyItWorks": "Rogers' principle of unconditional acceptance invites us to quiet self‑judgment, opening space for authentic growth.",
+      "followUps": [
+        "What concrete practices can I adopt to offer myself unconditional positive regard?",
+        "If I extend the kindness I reserve for others to myself, how would my daily routines shift?"
+      ]
+    }
+  },
+  {
     "id": "edition-25-20261230",
     "date": "2026.12.30",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "philosophy",
     "title": "집중의 무게, 나의 은총",
     "thinker": "시몬 드 보울 (Simone Weil)",
@@ -22,7 +65,7 @@
       "다른 사람의 고통을 볼 때, 나의 몸과 감정은 어떤 반응을 보이는가?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "The Weight of Attention, My Grace",
       "thinker": "Simone Weil",
       "book": "Gravity and Grace",
