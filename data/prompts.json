@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-27-20270101",
+    "date": "2027.01.01",
+    "editionLabel": "오늘의 에디션",
+    "category": "psychology",
+    "title": "자유와 존엄성을 넘어",
+    "thinker": "B.F. 스키너 (B.F. Skinner)",
+    "book": "『자유와 존엄성을 넘어』",
+    "year": "1971",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '내'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · B.F. 스키너 『자유와 존엄성을 넘어』]\n나는 일상에서 스스로에게 작은 보상을 약속하고, 그 목표를 놓치면 실망감이나 죄책감을 느낀다. 그 감정이 다음 행동을 어떻게 바꾸는지, 그리고 나는 그때 어떤 환경적 신호에 가장 민감하게 반응하는가?\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "행동주의의 정점, 스키너의 반항적 선언",
+    "storyQuote": "The consequences of an act determine the probability that the act will be repeated.",
+    "storyParagraphs": [
+      "1971년, 행동주의 심리학의 거장 B.F. 스키너는 『Beyond Freedom and Dignity』를 출간했다. 당시 인간주의 심리학과 자유 의지론이 학계와 대중 사이에서 큰 인기를 끌던 시점에, 스키너는 인간 행동을 ‘환경에 의해 형성되는 연속적인 반응’으로 설명하며 기존 담론에 도전했다.",
+      "스키너는 이 책을 쓰면서 자신이 직접 설계한 실험 장치인 ‘스키너 박스’를 통해 얻은 데이터와, 그가 관찰한 일상 생활 속 보상·처벌 메커니즘을 종합했다. 그는 인간이 스스로를 ‘자유로운 존재’라기보다, 과거 경험이 만든 강화와 처벌의 연쇄에 의해 움직인다고 주장했다.",
+      "출간 직후, 책은 과학계와 정치권 모두에서 격렬한 논쟁을 일으켰다. 일부는 스키너의 견해를 ‘기계주의적’이라 비판했지만, 행동 수정 프로그램과 교육 설계에 적용된 그의 원칙은 이후 수십 년간 실용 심리학의 초석이 되었다."
+    ],
+    "whyItWorks": "스키너의 행동 원리를 일상적인 보상·처벌 체계에 투사하면, 독자는 자신의 감정 패턴을 구체적인 행동으로 재해석하게 된다.",
+    "followUps": [
+      "나는 어떤 상황에서 스스로에게 과도한 보상을 약속하고, 그 약속을 지키지 못했을 때 스키너가 말한 ‘처벌’에 해당하는 감정을 어떻게 다룰 수 있을까?",
+      "내 주변 사람들의 행동을 강화하거나 약화시키는 데 내가 무의식적으로 사용하는 신호는 무엇이며, 그것을 의도적으로 바꾸면 관계에 어떤 변화를 기대할 수 있을까?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "Beyond Freedom and Dignity",
+      "thinker": "B.F. Skinner",
+      "book": "Beyond Freedom and Dignity",
+      "year": "1971",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · B.F. Skinner, Beyond Freedom and Dignity]\nI set tiny rewards for myself in daily routines, and when I miss a target I feel disappointment or guilt. How does that feeling reshape my next action, and which environmental cues am I most sensitive to at that moment?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Apex of Behaviorism: Skinner’s Defiant Manifesto",
+      "storyQuote": "The consequences of an act determine the probability that the act will be repeated.",
+      "storyParagraphs": [
+        "In 1971, behaviorist giant B.F. Skinner published *Beyond Freedom and Dignity* at a time when humanistic psychology and the rhetoric of free will were sweeping academia and popular culture. Skinner turned the tide by insisting that human conduct is a series of responses shaped by environmental contingencies, not a product of autonomous will.",
+        "Drawing on data from his famous Skinner Box and countless observations of everyday reinforcement and punishment, he argued that we are less ‘free agents’ and more the sum of past reinforcements. The book therefore presented a radical challenge to the prevailing narrative of self‑determination.",
+        "The work sparked fierce debate across scientific and political circles. Critics called it mechanistic, yet the principles he outlined became the backbone of modern behavior‑modification programs, educational design, and applied psychology for decades to come."
+      ],
+      "whyItWorks": "By mapping Skinner’s reinforcement theory onto personal reward‑punishment loops, readers can concretely see how their emotions drive future behavior.",
+      "followUps": [
+        "What practical steps can I take to treat the disappointment I feel after breaking a self‑imposed promise as a ‘punishment’ that can be reshaped?",
+        "Which subtle cues do I use to reinforce or diminish others’ actions, and how might deliberately altering those cues transform my relationships?"
+      ]
+    }
+  },
+  {
     "id": "edition-26-20261231",
     "date": "2026.12.31",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "나를 온전히 받아들이는 순간",
     "thinker": "칼 로저스 (Carl Rogers)",
@@ -22,7 +65,7 @@
       "내가 타인에게 보여주는 친절함을 내 자신에게도 확장한다면, 일상의 어떤 순간이 달라질까?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "When I Embrace My Whole Self",
       "thinker": "Carl Rogers",
       "book": "On Becoming a Person",
