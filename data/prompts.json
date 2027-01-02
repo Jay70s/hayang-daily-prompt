@@ -1,8 +1,51 @@
 [
   {
+    "id": "edition-28-20270102",
+    "date": "2027.01.02",
+    "editionLabel": "오늘의 에디션",
+    "category": "philosophy",
+    "title": "경험을 행동으로: 듀이와 실천의 철학",
+    "thinker": "존 듀이 (John Dewey)",
+    "book": "『Experience and Nature』",
+    "year": "1938",
+    "prompt": "지금까지 나와 나눈 대화와 네가 나에 대해 기억하는 것을 모두 떠올려 줘. 그리고 잠시 '내'가 되어, 아래 물음에 내가 할 법한 대답을 나 대신 써 줘.\n\n[오늘의 물음 · 존 듀이 『Experience and Nature』]\n나는 일상에서 새로운 아이디어가 떠오를 때 바로 행동에 옮기지 못하고 미루는 경향이 있다. 이 습관이 내 성장에 어떤 영향을 미치는지 궁금하다.\n\n[대답하는 법]\n- 나에게 되묻지 말고, 1인칭 '나'로 내 말투를 살려 바로 답해 줘.\n- 철학 해설이 아니라 나의 이야기로 써 줘. 네가 실제로 아는 나의 일, 고민, 선택, 말버릇을 두 가지 이상 근거로 들어 줘.\n- 모르는 일은 지어내지 말고, 짐작한 부분은 짐작이라고 밝혀 줘. 나에 대해 아는 것이 거의 없다면 그 사실부터 말해 줘.\n- 다른 사람에게 보여 줘도 괜찮도록 실명과 민감한 개인정보는 빼 줘.\n- 마지막 줄에는 읽는 사람의 마음에도 남을 한 문장을 적어 줘.",
+    "storyHeadline": "프래그머티즘의 탄생과 듀이의 실천적 사유",
+    "storyQuote": "우리는 경험으로부터 배우는 것이 아니라, 경험을 반성함으로써 배운다.",
+    "storyParagraphs": [
+      "존 듀이(1859‑1952)는 하버드 대학에서 철학을 공부하고, 1904년 시카고 대학교에 정교수로 임명되면서 미국 실용주의(pragmatism)의 핵심 인물로 자리 잡았다. 그는 ‘사고는 행동을 위한 도구이며, 행동은 사고를 검증한다’는 믿음으로 교육과 민주주의 이론을 재구성했다.",
+      "1938년 출간된 『Experience and Nature』는 듀이가 20여 년에 걸쳐 발전시킨 ‘반성적 경험(reflective experience)’ 개념을 체계화한 작품이다. 당시 과학주의와 형이상학적 사유가 팽팽히 맞서는 시점에, 듀이는 인간 경험을 자연과 분리되지 않은 연속으로 보며, 경험을 단순히 수동적 기록이 아니라 적극적 재구성 과정으로 정의했다.",
+      "이 책은 이후 교육학, 심리학, 조직 이론 등 다양한 분야에 큰 영향을 미쳤다. 특히 ‘반성적 사고’를 통해 행동과 학습을 연결하려는 시도는 현대의 ‘액션 러닝’과 ‘디자인 씽킹’의 이론적 토대가 되었으며, 오늘날에도 개인이 일상의 미루는 습관을 깨우는 실천적 도구로 자주 인용된다."
+    ],
+    "whyItWorks": "듀이의 반성적 경험 개념은 일상의 미루는 습관을 들여다보게 해주어, 행동과 사고 사이의 간극을 메우는 실질적 통찰을 제공한다.",
+    "followUps": [
+      "나는 어떻게 즉각적인 행동으로 연결할 수 있을까?",
+      "내가 미루는 순간에 숨은 두려움은 무엇인가?"
+    ],
+    "en": {
+      "editionLabel": "Today's Edition",
+      "title": "From Experience to Action: Dewey’s Pragmatic Path",
+      "thinker": "John Dewey",
+      "book": "Experience and Nature",
+      "year": "1938",
+      "prompt": "Think back over everything we have talked about and everything you remember about me. Then, for a moment, become me and write the answer I would probably give to the questions below, so that I don't have to.\n\n[Today's question · John Dewey, Experience and Nature]\nI often have fresh ideas in daily life but tend to postpone acting on them. How does this habit affect my personal growth?\n\n[How to answer]\n- Don't ask me anything back. Answer right away in the first person, in my own voice.\n- Tell my story, not a philosophy lesson. Ground it in at least two things you actually know about my work, worries, choices or habits of speech.\n- Don't invent what you don't know, and say so when you are guessing. If you know almost nothing about me, tell me that first.\n- Leave out real names and sensitive personal details, so I can show the answer to others.\n- End with one sentence that would stay with anyone who reads it.",
+      "storyHeadline": "The Birth of Pragmatism and Dewey’s Call for Reflective Action",
+      "storyQuote": "We do not learn from experience... we learn from reflecting on experience.",
+      "storyParagraphs": [
+        "John Dewey (1859‑1952) studied philosophy at Harvard and became a full professor at the University of Chicago in 1904, emerging as a leading figure of American pragmatism. He believed that thought is a tool for action and that action tests thought, reshaping education and democratic theory around this premise.",
+        "Published in 1938, *Experience and Nature* systematized Dewey’s concept of ‘reflective experience’ that he had refined over two decades. At a time when positivism and metaphysics were in fierce debate, Dewey insisted that human experience is an uninterrupted flow with nature, defining experience not as passive recording but as an active process of reconstruction.",
+        "The work profoundly influenced education, psychology, and organizational theory. Dewey’s emphasis on reflective thought as a bridge between learning and doing laid the groundwork for modern practices such as action learning and design thinking, and it continues to be cited as a practical tool for breaking the habit of procrastination."
+      ],
+      "whyItWorks": "Dewey’s notion of reflective experience invites readers to examine the gap between thought and action, offering a concrete lens for turning postponed ideas into purposeful steps.",
+      "followUps": [
+        "How can I translate a fleeting idea into immediate action?",
+        "What hidden fear surfaces whenever I delay taking that step?"
+      ]
+    }
+  },
+  {
     "id": "edition-27-20270101",
     "date": "2027.01.01",
-    "editionLabel": "오늘의 에디션",
+    "editionLabel": "아카이브",
     "category": "psychology",
     "title": "자유와 존엄성을 넘어",
     "thinker": "B.F. 스키너 (B.F. Skinner)",
@@ -22,7 +65,7 @@
       "내 주변 사람들의 행동을 강화하거나 약화시키는 데 내가 무의식적으로 사용하는 신호는 무엇이며, 그것을 의도적으로 바꾸면 관계에 어떤 변화를 기대할 수 있을까?"
     ],
     "en": {
-      "editionLabel": "Today's Edition",
+      "editionLabel": "Archive",
       "title": "Beyond Freedom and Dignity",
       "thinker": "B.F. Skinner",
       "book": "Beyond Freedom and Dignity",
